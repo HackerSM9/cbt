@@ -1212,6 +1212,9 @@
       examStartedAt = new Date().toISOString();
       $("#exam-display-name").textContent = paper.exam.examTitle || "JEE-Main";
       $("#exam-subject-display").textContent = paper.exam.examId || "3001_JEE MAIN DEMO";
+      const container = $("#exam-layout-container");
+      container.classList.remove("collapsed", "mobile-palette-open");
+      updatePaletteToggleArrow();
       showScreen("screen-exam");
       renderQuestion();
       startTimer();
@@ -1258,6 +1261,21 @@
       }
     });
 
+    function isMobileExamView() {
+      return window.matchMedia("(max-width: 768px)").matches;
+    }
+
+    function updatePaletteToggleArrow() {
+      const container = $("#exam-layout-container");
+      const btn = $("#btn-toggle-palette");
+      if (!container || !btn) return;
+      if (isMobileExamView()) {
+        btn.textContent = container.classList.contains("mobile-palette-open") ? ">" : "<";
+      } else {
+        btn.textContent = container.classList.contains("collapsed") ? "<" : ">";
+      }
+    }
+
     // Palette Click
     $("#palette-sections").addEventListener("click", (e) => {
       const btn = e.target.closest(".palette-btn");
@@ -1265,15 +1283,26 @@
       const idx = Number(btn.dataset.index);
       if (Number.isInteger(idx)) {
         commitAndNavigate({ saveAnswer: false, moveDir: idx - currentIndex });
+        if (isMobileExamView()) {
+          const container = $("#exam-layout-container");
+          container.classList.remove("mobile-palette-open");
+          updatePaletteToggleArrow();
+        }
       }
     });
 
     // Toggle Side Palette
     $("#btn-toggle-palette").addEventListener("click", () => {
       const container = $("#exam-layout-container");
-      container.classList.toggle("collapsed");
-      $("#btn-toggle-palette").textContent = container.classList.contains("collapsed") ? "<" : ">";
+      if (isMobileExamView()) {
+        container.classList.toggle("mobile-palette-open");
+      } else {
+        container.classList.toggle("collapsed");
+      }
+      updatePaletteToggleArrow();
     });
+
+    window.addEventListener("resize", updatePaletteToggleArrow);
 
     // Submit Modal Events
     $("#btn-submit-exam").addEventListener("click", openSubmitModal);
