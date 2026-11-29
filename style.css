@@ -2078,8 +2078,56 @@ button {
 }
 
 @media (max-width: 768px) {
-  .exam-layout { grid-template-columns: 1fr; }
-  .palette-pane { display: none; }
-  .exam-layout.collapsed .palette-pane { display: block; }
+  .exam-layout,
+  .exam-layout.collapsed {
+    position: relative;
+    grid-template-columns: 1fr;
+  }
+
+  .question-pane {
+    border-right: none;
+  }
+
+  /* Closed state on mobile: palette content is turned off on the rightmost edge,
+     keeping only the middle toggle tab visible like desktop collapsed view */
+  .palette-pane {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: 0;
+    min-width: 0;
+    padding: 0;
+    border: none;
+    z-index: 20;
+  }
+
+  .palette-pane > *:not(.palette-toggle-btn) {
+    display: none !important;
+  }
+
+  /* Open state on mobile: palette completely overlaps the question page */
+  .exam-layout.mobile-palette-open .palette-pane {
+    left: 0;
+    right: 0;
+    width: 100%;
+    padding: 12px 12px 12px 28px;
+    overflow: hidden;
+  }
+
+  .exam-layout.mobile-palette-open .palette-pane > *:not(.palette-toggle-btn) {
+    display: flex !important;
+  }
+
+  .exam-layout.mobile-palette-open .palette-sections {
+    display: block !important;
+  }
+
+  /* Keep the toggle button vertically centered; flip inside the left edge when overlapping full-width */
+  .exam-layout.mobile-palette-open .palette-toggle-btn {
+    left: 0;
+    border-radius: 0 4px 4px 0;
+  }
+
   .theme-toggle { top: 10px; right: 10px; width: 38px; height: 38px; }
 }
