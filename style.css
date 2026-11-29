@@ -1710,6 +1710,7 @@ button {
   display: flex;
   flex-direction: column;
   gap: 8px;
+  flex-shrink: 0;
 }
 
 .legend-row {
@@ -1732,6 +1733,8 @@ button {
 
 .palette-sections {
   flex: 1;
+  min-height: 0;
+  overflow-x: hidden;
   overflow-y: auto;
   -webkit-overflow-scrolling: touch; /* native momentum scroll on iOS */
   overscroll-behavior: contain;      /* stop scroll chaining to the page */
@@ -2115,11 +2118,11 @@ button {
     overflow: hidden;
   }
 
-  .exam-layout.mobile-palette-open .palette-pane > *:not(.palette-toggle-btn) {
+  .exam-layout.mobile-palette-open .palette-pane > .palette-legend-box {
     display: flex !important;
   }
 
-  .exam-layout.mobile-palette-open .palette-sections {
+  .exam-layout.mobile-palette-open .palette-pane > .palette-sections {
     display: block !important;
   }
 
