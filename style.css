@@ -693,6 +693,12 @@ button {
   margin-bottom: 4px;
 }
 
+#qd-explanation-text {
+  line-height: 1.5;
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+}
+
 .review-num-row {
   display: flex;
   gap: 18px;
@@ -1572,6 +1578,7 @@ button {
 
 .option-text {
   flex: 1;
+  white-space: pre-wrap;
 }
 
 .staged-badge {
