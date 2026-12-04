@@ -36,15 +36,11 @@
           <h2>Load Examination Paper</h2>
           <p class="muted">Import a fixed JSON v1.0 paper. Answers stay hidden until final submission.</p>
           <div class="import-tabs" role="tablist">
-            <button type="button" class="tab active" data-tab="paste">Paste JSON</button>
-            <button type="button" class="tab" data-tab="upload">Upload File</button>
+            <button type="button" class="tab active" data-tab="upload">Upload File</button>
+            <button type="button" class="tab" data-tab="paste">Paste JSON</button>
             <button type="button" class="tab" data-tab="sample">Sample Paper</button>
           </div>
-          <div id="panel-paste" class="import-panel active">
-            <label class="field-label" for="json-input">JSON payload</label>
-            <textarea id="json-input" spellcheck="false" placeholder='{"schemaVersion":"1.0","appName":"SM9 CBT","exam":{...},"questions":[...]}'></textarea>
-          </div>
-          <div id="panel-upload" class="import-panel">
+          <div id="panel-upload" class="import-panel active">
             <label class="dropzone" id="dropzone" for="file-input">
               <input type="file" id="file-input" accept=".json,application/json" hidden />
               <span class="drop-icon">⬆</span>
@@ -52,6 +48,10 @@
               <span class="drop-sub">or click to browse</span>
               <span id="file-name" class="file-name"></span>
             </label>
+          </div>
+          <div id="panel-paste" class="import-panel">
+            <label class="field-label" for="json-input">JSON payload</label>
+            <textarea id="json-input" spellcheck="false" placeholder='{"schemaVersion":"1.0","appName":"SM9 CBT","exam":{...},"questions":[...]}'></textarea>
           </div>
           <div id="panel-sample" class="import-panel">
             <div class="sample-box">
