@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <title>SM9 CBT</title>
-  <link rel="stylesheet" href="style.css?v=1.2.5" />
+  <link rel="stylesheet" href="style.css?v=1.2.6" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -318,27 +318,29 @@
         </header>
 
         <div class="report-body-container">
-          <!-- Card 1: Test Summary -->
-          <div class="report-card">
-            <div class="card-head-title"><span class="card-icon">📅</span> Test Summary</div>
-            <div class="card-table-rows">
-              <div class="card-row"><span class="lbl">📅 Date</span><span class="val" id="r-stat-date">—</span></div>
-              <div class="card-row"><span class="lbl">🕒 Result Timings</span><span class="val" id="r-stat-time">—</span></div>
-              <div class="card-row"><span class="lbl">⏱ Duration</span><span class="val" id="r-stat-duration">—</span></div>
-              <div class="card-row"><span class="lbl">⌛ Time taken</span><span class="val" id="r-stat-timetaken">—</span></div>
-              <div class="card-row"><span class="lbl">⚡ Mode</span><span class="val"><span class="badge-online">online</span></span></div>
+          <div class="report-top-cards-grid">
+            <!-- Card 1: Test Summary -->
+            <div class="report-card">
+              <div class="card-head-title"><span class="card-icon">📅</span> Test Summary</div>
+              <div class="card-table-rows">
+                <div class="card-row"><span class="lbl">📅 Date</span><span class="val" id="r-stat-date">—</span></div>
+                <div class="card-row"><span class="lbl">🕒 Result Timings</span><span class="val" id="r-stat-time">—</span></div>
+                <div class="card-row"><span class="lbl">⏱ Duration</span><span class="val" id="r-stat-duration">—</span></div>
+                <div class="card-row"><span class="lbl">⌛ Time taken</span><span class="val" id="r-stat-timetaken">—</span></div>
+                <div class="card-row"><span class="lbl">⚡ Mode</span><span class="val"><span class="badge-online">online</span></span></div>
+              </div>
             </div>
-          </div>
 
-          <!-- Card 2: Test Results -->
-          <div class="report-card">
-            <div class="card-head-title"><span class="card-icon">📊</span> Test Results</div>
-            <div class="card-table-rows">
-              <div class="card-row"><span class="lbl"><span class="row-icon blue">🎯</span> Total Marks</span><strong class="val score-highlight" id="r-res-score">0/300</strong></div>
-              <div class="card-row"><span class="lbl"><span class="row-icon green">✓</span> Correct Question</span><span class="val txt-green" id="r-res-correct">0</span></div>
-              <div class="card-row"><span class="lbl"><span class="row-icon red">✗</span> Incorrect Question</span><span class="val txt-red" id="r-res-incorrect">0</span></div>
-              <div class="card-row"><span class="lbl"><span class="row-icon orange">⏭</span> Skipped Question</span><span class="val txt-orange" id="r-res-skipped">0</span></div>
-              <div class="card-row"><span class="lbl"><span class="row-icon purple">🎯</span> Accuracy</span><strong class="val" id="r-res-accuracy">0%</strong></div>
+            <!-- Card 2: Test Results -->
+            <div class="report-card">
+              <div class="card-head-title"><span class="card-icon">📊</span> Test Results</div>
+              <div class="card-table-rows">
+                <div class="card-row"><span class="lbl"><span class="row-icon blue">🎯</span> Total Marks</span><strong class="val score-highlight" id="r-res-score">0/300</strong></div>
+                <div class="card-row"><span class="lbl"><span class="row-icon green">✓</span> Correct Question</span><span class="val txt-green" id="r-res-correct">0</span></div>
+                <div class="card-row"><span class="lbl"><span class="row-icon red">✗</span> Incorrect Question</span><span class="val txt-red" id="r-res-incorrect">0</span></div>
+                <div class="card-row"><span class="lbl"><span class="row-icon orange">⏭</span> Skipped Question</span><span class="val txt-orange" id="r-res-skipped">0</span></div>
+                <div class="card-row"><span class="lbl"><span class="row-icon purple">🎯</span> Accuracy</span><strong class="val" id="r-res-accuracy">0%</strong></div>
+              </div>
             </div>
           </div>
 
