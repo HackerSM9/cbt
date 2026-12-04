@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <title>SM9 CBT</title>
-  <link rel="stylesheet" href="style.css?v=1.2.6" />
+  <link rel="stylesheet" href="style.css?v=1.2.7" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -318,6 +318,62 @@
         </header>
 
         <div class="report-body-container">
+          <!-- Card 0: JEE Main Percentile & Rank (Shown ONLY for 75-question PCM mocks: 25 Physics, 25 Chemistry, 25 Maths) -->
+          <div id="r-jee-standing-card" class="report-card jee-standing-card" hidden>
+            <div class="jee-card-header">
+              <div class="card-head-title jee-card-title">
+                <span class="card-icon">🏆</span>
+                <span>Expected Percentile &amp; Rank</span>
+                <span class="jee-pool-pill" id="r-jee-pool-pill">15,38,468 Competitors</span>
+              </div>
+              <div class="shift-difficulty-toggle" id="r-jee-shift-toggle" role="group" aria-label="Paper difficulty level">
+                <button type="button" class="shift-pill" data-shift="tough">Tough</button>
+                <button type="button" class="shift-pill active" data-shift="moderate">Moderate</button>
+                <button type="button" class="shift-pill" data-shift="easy">Easy</button>
+              </div>
+            </div>
+
+            <div class="jee-metrics-grid">
+              <div class="jee-metric-tile">
+                <div class="jee-metric-lbl"><span class="row-icon purple">📈</span> Predicted Percentile</div>
+                <div class="jee-metric-val jee-val-accent" id="r-jee-percentile">—</div>
+                <div class="jee-metric-sub" id="r-jee-percentile-range">Shift range: —</div>
+              </div>
+
+              <div class="jee-metric-tile">
+                <div class="jee-metric-lbl"><span class="row-icon blue">🏅</span> Predicted AIR (CRL)</div>
+                <div class="jee-metric-val jee-val-rank" id="r-jee-rank">—</div>
+                <div class="jee-metric-sub" id="r-jee-rank-range">Shift range: —</div>
+              </div>
+
+              <div class="jee-metric-tile">
+                <div class="jee-metric-lbl"><span class="row-icon green">👥</span> Competitor Standing</div>
+                <div class="jee-metric-val jee-val-standing" id="r-jee-top-pct">—</div>
+                <div class="jee-metric-sub">
+                  <span id="r-jee-cutoff-badge" class="jee-cutoff-badge">—</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="jee-meter-wrap" aria-hidden="true">
+              <div class="jee-meter-track">
+                <div class="jee-meter-fill" id="r-jee-meter-fill" style="width: 0%"></div>
+                <div class="jee-meter-cutoff" style="left: 93.41%" title="JEE Adv. 2026 UR Cutoff: 93.41%ile"></div>
+              </div>
+              <div class="jee-meter-scale">
+                <span>0%ile</span>
+                <span>50%ile</span>
+                <span class="jee-meter-cutoff-lbl">UR Cutoff · 93.41%</span>
+                <span>100%ile</span>
+              </div>
+            </div>
+
+            <div class="jee-card-footnote">
+              <span id="r-jee-source-status" class="jee-source-status">JEE Main 2026 NTA Normalisation (19 Shifts)</span>
+              <span id="r-jee-beaten" class="jee-beaten-txt">—</span>
+            </div>
+          </div>
+
           <div class="report-top-cards-grid">
             <!-- Card 1: Test Summary -->
             <div class="report-card">
@@ -431,6 +487,6 @@
     </div>
   </div>
 
-  <script src="app.js?v=1.1.4"></script>
+  <script src="app.js?v=1.1.5"></script>
 </body>
 </html>
