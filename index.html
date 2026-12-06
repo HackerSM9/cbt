@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <title>SM9 CBT</title>
-  <link rel="stylesheet" href="style.css?v=1.3.4" />
+  <link rel="stylesheet" href="style.css?v=1.2.9" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -157,12 +157,6 @@
             Please note all questions will appear in your default language. You can change language later if needed.
           </div>
 
-          <div class="nta-instr-note nta-instr-note-alert">
-            <strong>Proctored examination:</strong> once you press PROCEED the paper is live. Going back,
-            switching apps, backgrounding the screen or closing the page ends the attempt — a warning is
-            shown first, and any repeat of that action submits the paper immediately.
-          </div>
-
           <div class="nta-declaration-box">
             <label class="nta-check-label">
               <input type="checkbox" id="agree-check" />
@@ -299,37 +293,6 @@
       </div>
     </div>
 
-    <!-- PROCTORING WARNING MODAL (fullscreen, above everything else).
-         Fires when the candidate tries to leave the exam: BACK navigation,
-         backgrounding / switching apps, back-swipe, screenshot / screen record.
-         Only the two buttons here can dismiss it — the tab itself is frozen. -->
-    <div id="modal-exam-lock" class="modal exam-lock-modal" role="alertdialog"
-         aria-modal="true" aria-labelledby="exam-lock-title" aria-describedby="exam-lock-msg" hidden>
-      <div class="modal-backdrop"></div>
-      <div class="modal-card exam-lock-card">
-        <div class="exam-lock-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/>
-            <line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/>
-          </svg>
-        </div>
-        <h2 id="exam-lock-title">Leave the examination?</h2>
-        <p id="exam-lock-msg" class="exam-lock-msg">
-          You are still writing the paper. Going back, switching apps, opening another
-          screen or closing the browser <strong>submits your paper immediately</strong> —
-          the attempt cannot be resumed afterwards.
-        </p>
-        <div class="exam-lock-note">
-          <span class="exam-lock-dot" aria-hidden="true"></span>
-          <span id="exam-lock-tip">This attempt has been flagged to the invigilator.</span>
-        </div>
-        <div class="modal-actions exam-lock-actions">
-          <button type="button" id="btn-lock-continue" class="btn btn-primary">Stay in Exam</button>
-          <button type="button" id="btn-lock-submit" class="btn btn-submit">Submit Paper Now</button>
-        </div>
-      </div>
-    </div>
-
     <!-- TIME UP MODAL -->
     <div id="modal-timeup" class="modal" hidden>
       <div class="modal-backdrop"></div>
@@ -356,23 +319,10 @@
           </div>
           <div class="nav-right-actions">
             <button type="button" id="btn-new-test" class="btn btn-ghost btn-sm">Load Another Paper</button>
-            <button type="button" id="btn-submit-from-result" class="btn btn-primary btn-sm">
-              <span class="btn-ic" aria-hidden="true">⬇</span> Submit Paper
-            </button>
           </div>
         </header>
 
         <div class="report-body-container">
-          <!-- Proctoring notice — only rendered when the paper was submitted by
-               the exam lock (leave attempt / app switch / capture attempt). -->
-          <div id="r-proctor-banner" class="proctor-banner" role="status" hidden>
-            <span class="proctor-banner-ic" aria-hidden="true">⚠</span>
-            <div>
-              <strong>Paper submitted by exam proctoring</strong>
-              <span id="r-proctor-reason">The examination was left before it was completed.</span>
-            </div>
-          </div>
-
           <!-- Card 0: JEE Main Percentile & Rank (Shown ONLY for 75-question PCM mocks: 25 Physics, 25 Chemistry, 25 Maths) -->
           <div id="r-jee-standing-card" class="report-card jee-standing-card" hidden>
             <div class="jee-card-header">
@@ -542,6 +492,6 @@
     </div>
   </div>
 
-  <script src="app.js?v=1.2.3"></script>
+  <script src="app.js?v=1.2.1"></script>
 </body>
 </html>

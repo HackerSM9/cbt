@@ -347,15 +347,6 @@
   let activeAnswerKeySubject = "";
   let activeJeeShift = "moderate";
   let jeeRankReqToken = 0;
-  // Proctoring: the paper is live, a leave-warning is currently up, and the
-  // reason the candidate was interrupted (shown inside the warning).
-  let examLocked = false;
-  let examLockReason = "";
-  let examLockEscalated = false;
-  // Blur is ignored for a moment after the session is armed or after a
-  // fullscreen transition: the browser fires window blur while it animates in /
-  // out of fullscreen, and that is not the candidate leaving the exam.
-  let blurGraceUntil = 0;
 
   // ─────────────────────────────────────────────────────────────
   // DOM helpers
@@ -465,9 +456,6 @@
   // browser notice) is triggered.
   function handleFullscreenChange() {
     applyImmersiveLayout();
-    // Fullscreen transitions move the browser window around; don't mistake the
-    // resulting blur for an app switch.
-    blurGraceUntil = Date.now() + 1200;
   }
 
   function bindFullscreenEvents() {
@@ -479,162 +467,7 @@
     applyImmersiveLayout();
   }
 
-  // ─────────────────────────────────────────────────────────────
-  // Exam lock — leave / background / capture detection
-  // ─────────────────────────────────────────────────────────────
-  // While the paper is live the exam is a closed session:
-  //   • BACK navigation (history) is intercepted instead of leaving the page,
-  //   • backgrounding the tab — app switch, another window, screen off, the
-  //     Android back-swipe preview — raises the warning,
-  //   • screenshot / screen-recording attempts are flagged,
-  //   • the page freezes (see .exam-lock) while the warning is on screen.
-  // The first interruption is a warning the candidate can dismiss; any repeat
-  // (or the Submit action) finalises the paper through the normal submit path,
-  // so the result is graded and rendered exactly like a manual submission.
-  const EXAM_LOCK_TIPS = {
-    back: "Navigation away from the paper was blocked. This attempt has been flagged to the invigilator.",
-    visibility: "Leaving the exam window during the test is recorded as unfair means. This attempt has been flagged to the invigilator.",
-    blur: "The exam window lost focus. Switching windows or apps during the test is recorded as unfair means.",
-    repeat: "Repeated attempts to leave the paper. The paper is submitted and cannot be resumed.",
-    capture: "Screen capture during the examination is prohibited and has been recorded.",
-  };
-
-  function isExamLive() {
-    return phase === "exam" && !!paper && !resultData;
-  }
-
-  function setHistoryGuard(on) {
-    const state = window.history.state;
-    // One extra history entry while the paper is live: a BACK press pops this
-    // entry (we re-push it) instead of unloading the examination page.
-    if (on && !(state && state.sm9ExamGuard)) {
-      window.history.pushState(Object.assign({}, state || {}, { sm9ExamGuard: true }), "");
-    } else if (!on && state && state.sm9ExamGuard) {
-      window.history.replaceState(Object.assign({}, state, { sm9ExamGuard: false }), "");
-    }
-  }
-
-  function armExamLock() {
-    if (examLocked) return;
-    examLocked = true;
-    examLockReason = "";
-    examLockEscalated = false;
-    blurGraceUntil = Date.now() + 1500;
-    setHistoryGuard(true);
-  }
-
-  function disarmExamLock() {
-    examLocked = false;
-    examLockReason = "";
-    examLockEscalated = false;
-    hideExamLockWarning();
-    setHistoryGuard(false);
-  }
-
-  function isExamLockWarningOpen() {
-    const el = $("#modal-exam-lock");
-    return !!el && !el.hidden;
-  }
-
-  function showExamLockWarning(reason) {
-    if (!examLocked) return;
-    // Any repeat interruption after the warning escalated submits immediately.
-    if (examLockEscalated) {
-      submitExamOnExit();
-      return;
-    }
-    examLockReason = reason || examLockReason || "visibility";
-    $("#exam-lock-tip").textContent = EXAM_LOCK_TIPS[reason] || EXAM_LOCK_TIPS.visibility;
-    $("#modal-exam-lock").hidden = false;
-    document.documentElement.classList.add("exam-lock");
-    const stay = $("#btn-lock-continue");
-    if (stay) stay.focus({ preventScroll: true });
-  }
-
-  function hideExamLockWarning() {
-    const el = $("#modal-exam-lock");
-    if (el) el.hidden = true;
-    document.documentElement.classList.remove("exam-lock");
-  }
-
-  // Warning dismissed — the candidate stays in the exam. This is the only way
-  // back, and from here on the paper is on its last strike: the next leave
-  // attempt (back, app switch, capture) submits the paper on the spot.
-  function resumeExamFromLock() {
-    hideExamLockWarning();
-    examLockEscalated = true;
-    // Whatever took focus may also have popped our guard entry (Android back
-    // during the switch) — make sure the next BACK is still intercepted.
-    if (examLockReason !== "capture") setHistoryGuard(true);
-  }
-
-  // The candidate chose Submit (or kept trying to leave): finalise the paper
-  // through the regular submit flow and flag it as proctor-submitted.
-  function submitExamOnExit() {
-    if (!isExamLive()) return;
-    examLocked = false;
-    hideExamLockWarning();
-    setHistoryGuard(false);
-    if ($("#modal-submit")) $("#modal-submit").hidden = true;
-    finalizeSubmission(false, { reason: EXAM_LOCK_TIPS[examLockReason] || EXAM_LOCK_TIPS.repeat });
-  }
-
-  function handleHistoryGuard() {
-    if (!examLocked || !isExamLive()) return;
-    // Re-push so the next BACK is intercepted as well, then warn (or submit).
-    setHistoryGuard(true);
-    showExamLockWarning("back");
-  }
-
-  function handleVisibilityChange() {
-    if (!examLocked || !isExamLive()) return;
-    if (document.visibilityState === "hidden") showExamLockWarning("visibility");
-  }
-
-  function handleWindowBlur() {
-    if (!examLocked || !isExamLive() || isExamLockWarningOpen()) return;
-    if (Date.now() < blurGraceUntil) return;
-    showExamLockWarning("blur");
-  }
-
-  function bindExamLockEvents() {
-    window.addEventListener("popstate", handleHistoryGuard);
-    document.addEventListener("visibilitychange", handleVisibilityChange);
-    window.addEventListener("blur", handleWindowBlur);
-    // Screen capture / printing of a live paper: flag it, keep the exam open.
-    const flagCapture = (evt) => {
-      if (!isExamLive()) return;
-      evt.preventDefault();
-      evt.stopPropagation();
-      showExamLockWarning("capture");
-    };
-    document.addEventListener("keyup", (e) => {
-      if (e.key === "PrintScreen" || e.keyCode === 44) flagCapture(e);
-    }, true);
-    document.addEventListener("keydown", (e) => {
-      if ((e.metaKey || e.ctrlKey) && e.shiftKey && (e.key === "S" || e.key === "s" || e.key === "4")) flagCapture(e);
-    }, true);
-    window.addEventListener("beforeprint", flagCapture);
-    // Closing / reloading the tab cannot submit a paper from JS — no page is
-    // alive to do it — so the browser's own "Leave site?" confirmation is the
-    // last line of defence against an accidental swipe-to-refresh losing the
-    // attempt without the candidate noticing.
-    const LEAVE_WARNING_TEXT = "Your paper is still in progress. Leaving this page ends the attempt.";
-    window.addEventListener("beforeunload", (evt) => {
-      if (!examLocked || !isExamLive()) return;
-      evt.preventDefault();
-      evt.returnValue = LEAVE_WARNING_TEXT; // legacy engines read this string
-      return LEAVE_WARNING_TEXT;
-    });
-  }
-
   function showScreen(id) {
-    // A live paper can only end through the submit flow. Anything else that
-    // tries to change screens mid-exam is a leave attempt → lock, not navigate.
-    if (phase === "exam" && id !== "screen-exam" && isExamLive()) {
-      showExamLockWarning("back");
-      return;
-    }
     $$(".screen").forEach((s) => s.classList.remove("active"));
     const el = document.getElementById(id);
     if (el) el.classList.add("active");
@@ -1763,15 +1596,12 @@
     $("#modal-submit").hidden = true;
   }
 
-  function finalizeSubmission(fromTimeUp, opts = {}) {
-    // Leaving the exam stage ends the proctored session.
-    disarmExamLock();
+  function finalizeSubmission(fromTimeUp) {
     stopTimer();
     closeSubmitModal();
     examEndedAt = new Date().toISOString();
     if (!examStartedAt) examStartedAt = examEndedAt;
     resultData = computeResults();
-    resultData.submitReason = opts.reason || "";
     activeJeeShift = "moderate";
     phase = "result";
     renderResultDashboard();
@@ -1781,64 +1611,11 @@
     }
   }
 
-  // Hand the submitted paper over as a file (offline-friendly: the candidate
-  // owns the copy, nothing is uploaded anywhere).
-  function downloadPaperFile() {
-    if (!paper || !questions.length) return;
-    const counts = countStatuses();
-    const payload = {
-      schema: "sm9-cbt-submission/1.0",
-      appName: (paper.appName || "SM9 CBT"),
-      exam: paper.exam,
-      submittedAt: examEndedAt || new Date().toISOString(),
-      startedAt: examStartedAt || null,
-      result: resultData || null,
-      submitReason: (resultData && resultData.submitReason) || "",
-      statusCounts: counts,
-      answers: questions.map((q) => {
-        const resp = responses[q.id] || {};
-        return {
-          id: q.id,
-          number: q.number,
-          section: q.section,
-          type: q.type,
-          response: q.type === "integer_numerical" ? (resp.numerical || "") : (resp.selectedKeys || []),
-          marked: !!resp.marked,
-          timeSpentSec: resp.timeSpentSec || 0,
-        };
-      }),
-    };
-    const stamp = new Date().toISOString().replace(/[:.]/g, "-").slice(0, 19);
-    const safeTitle = String(paper.exam.examTitle || "paper")
-      .replace(/[^a-z0-9]+/gi, "_")
-      .replace(/^_+|_+$/g, "")
-      .slice(0, 40) || "paper";
-    const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement("a");
-    a.href = url;
-    a.download = `SM9-CBT_${safeTitle}_${stamp}.json`;
-    document.body.appendChild(a);
-    a.click();
-    a.remove();
-    setTimeout(() => URL.revokeObjectURL(url), 4000);
-  }
-
   // ─────────────────────────────────────────────────────────────
   // Render Result Dashboard & Answer Key
   // ─────────────────────────────────────────────────────────────
   function renderResultDashboard() {
     if (!resultData || !paper) return;
-
-    // Proctoring banner — shown only when the paper was ended by the exam lock
-    // (leave attempt, app switch / background, capture attempt), so a submitted
-    // attempt is never presented as if the candidate chose to finish.
-    const proctorBanner = $("#r-proctor-banner");
-    if (proctorBanner) {
-      const reason = resultData.submitReason || "";
-      proctorBanner.hidden = !reason;
-      if (reason) $("#r-proctor-reason").textContent = reason;
-    }
 
     $("#report-exam-title-head").textContent = paper.exam.examTitle || "JEE MAIN TEST_DEMO";
 
@@ -2135,9 +1912,6 @@
       const container = $("#exam-layout-container");
       container.classList.remove("collapsed", "mobile-palette-open");
       updatePaletteToggleArrow();
-      // Arm proctoring BEFORE the stage switches: this adds the extra history
-      // entry that intercepts BACK and starts visibility/blur/capture checks.
-      armExamLock();
       showScreen("screen-exam");
       renderQuestion();
       startTimer();
@@ -2235,13 +2009,6 @@
     $("#btn-cancel-submit").addEventListener("click", closeSubmitModal);
     $("#btn-confirm-submit").addEventListener("click", () => finalizeSubmission(false));
 
-    // Proctoring warning: the only two ways out of a live exam.
-    $("#btn-lock-continue").addEventListener("click", resumeExamFromLock);
-    $("#btn-lock-submit").addEventListener("click", submitExamOnExit);
-
-    // Result screen: hand the submitted paper back to the candidate as a file.
-    $("#btn-submit-from-result").addEventListener("click", downloadPaperFile);
-
     $("#btn-timeup-ok").addEventListener("click", () => {
       $("#modal-timeup").hidden = true;
       showScreen("screen-result");
@@ -2303,7 +2070,6 @@
   // ─────────────────────────────────────────────────────────────
   function boot() {
     bindFullscreenEvents();
-    bindExamLockEvents();
     bindEvents();
     showScreen("screen-load");
   }
