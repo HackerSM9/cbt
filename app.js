@@ -365,16 +365,13 @@
   //    browsers without the Fullscreen API (iOS Safari, in-app browsers) and it
   //    never produces any browser UI.
   //
-  // 2. Native fullscreen (NATIVE_FULLSCREEN_SCREENS) — the Fullscreen API, the
-  //    only way to hide the address bar / tabs. Requested for the exam only:
-  //    Chrome on Android paints its own "To exit full screen, drag from the top
-  //    and touch the back button" notice every time a page enters fullscreen.
-  //    That notice belongs to the browser window (no page can style it away),
-  //    so the request is made exactly once — when the exam actually starts —
-  //    instead of on the instructions page, where the layout can fill the
-  //    screen on its own.
+  // 2. Native fullscreen — the only way to hide browser address bars and tabs.
+  //    Request it once from the click that opens instructions, then retain the
+  //    same session for the exam. Browser-owned fullscreen notices cannot be
+  //    suppressed by the page. If fullscreen is denied or unavailable, the
+  //    immersive layout remains usable as a fallback.
   const IMMERSIVE_SCREENS = new Set(["instructions", "exam"]);
-  const NATIVE_FULLSCREEN_SCREENS = new Set(["exam"]);
+  const NATIVE_FULLSCREEN_SCREENS = new Set(["instructions"]);
 
   // Class applied to <html> while an immersive stage is open.
   const FULLSCREEN_CLASS = "fs-immersive";
@@ -1848,10 +1845,8 @@
       $("#instr-duration-text").textContent = result.data.exam.durationMinutes || 180;
       $("#agree-check").checked = false;
       $("#btn-begin-exam").disabled = true;
-      // Instructions fill the screen through the immersive layout only; the
-      // native fullscreen request is deferred to PROCEED, so the browser's
-      // "drag from the top to exit full screen" notice is not shown here.
       showScreen("screen-instructions");
+      ensureFullscreenForScreen("instructions");
     });
 
     // Validate JSON Button
@@ -1885,15 +1880,14 @@
       $("#instr-duration-text").textContent = result.data.exam.durationMinutes || 180;
       $("#agree-check").checked = false;
       $("#btn-begin-exam").disabled = true;
-      // Immersive layout only — see note above the sample-paper handler.
       showScreen("screen-instructions");
+      ensureFullscreenForScreen("instructions");
     });
 
     $("#btn-error-back").addEventListener("click", () => showScreen("screen-load"));
 
     // BACK from the instructions screen really leaves the exam stage: drop the
     // immersive layout and any active fullscreen session, then show the loader.
-    // The next PROCEED is a fresh user gesture, so a fresh session.
     $("#btn-instr-back").addEventListener("click", () => {
       exitFullscreen();
       showScreen("screen-load");
@@ -1915,11 +1909,6 @@
       showScreen("screen-exam");
       renderQuestion();
       startTimer();
-      // The exam is the one stage that asks for native fullscreen. The PROCEED
-      // click is a user gesture, which is exactly what the Fullscreen API
-      // requires — and because the request happens once, here, its browser
-      // notice is shown once instead of on every entry into the instructions.
-      ensureFullscreenForScreen("exam");
     });
 
     // Option Selection
