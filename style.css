@@ -492,27 +492,6 @@ button {
   overflow: hidden;
 }
 
-/* ---------- Immersive exam layout (CSS fallback for fullscreen) ----------
-   `html.fs-immersive` is toggled by app.js while the instructions / exam
-   stage is open. It keeps the stage viewport-sized and disables page-level
-   scrolling/rubber-banding, so:
-   • the layout already fills the screen when the Fullscreen API is missing
-     (iOS Safari, some in-app browsers) or was declined;
-   • leaving fullscreen (hardware BACK, swipe from the top, ESC) can never
-     drag, bounce or blur the exam page around — only the inner panes scroll. */
-html.fs-immersive,
-html.fs-immersive body {
-  height: 100%;
-  overflow: hidden;
-  overscroll-behavior: none;
-}
-
-html.fs-immersive #app {
-  height: 100%;
-  min-height: 0;
-  overflow: hidden;
-}
-
 /* ---------- Global Theme Toggle (visible on every stage) ---------- */
 .theme-toggle {
   position: fixed;
