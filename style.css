@@ -1770,6 +1770,22 @@ button {
   place-content: center;       /* keep both layers centred if the button is wider */
 }
 
+/* ---------- Result Celebration Confetti ---------- */
+/* Fixed full-viewport overlay. Sits above the page (including the floating
+   theme toggle) but below modals, and never intercepts clicks or scrolling. */
+.confetti-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 95;
+  pointer-events: none;
+}
+
+.confetti-canvas[hidden] {
+  display: none !important;
+}
+
 /* ---------- Report & Results Screen ---------- */
 .report-app-shell {
   min-height: 100dvh;
