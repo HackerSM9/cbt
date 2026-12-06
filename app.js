@@ -357,111 +357,48 @@
   // ─────────────────────────────────────────────────────────────
   // Fullscreen Management
   // ─────────────────────────────────────────────────────────────
-  // Two separate layers, on purpose:
-  //
-  // 1. Immersive layout (IMMERSIVE_SCREENS) — a CSS-only "full screen look":
-  //    the stage fills the viewport, the page itself never scrolls and
-  //    rubber-banding is disabled. It needs no permission, so it also works on
-  //    browsers without the Fullscreen API (iOS Safari, in-app browsers) and it
-  //    never produces any browser UI.
-  //
-  // 2. Native fullscreen — the only way to hide browser address bars and tabs.
-  //    Request it once from the click that opens instructions, then retain the
-  //    same session for the exam. Browser-owned fullscreen notices cannot be
-  //    suppressed by the page. If fullscreen is denied or unavailable, the
-  //    immersive layout remains usable as a fallback.
-  const IMMERSIVE_SCREENS = new Set(["instructions", "exam"]);
-  const NATIVE_FULLSCREEN_SCREENS = new Set(["instructions"]);
-
-  // Class applied to <html> while an immersive stage is open.
-  const FULLSCREEN_CLASS = "fs-immersive";
-
-  // A page that is already chrome-less (installed / standalone PWA) gains
-  // nothing from a native fullscreen request — it would only earn the browser
-  // notice — so the request is skipped there.
-  function isStandaloneDisplay() {
-    try {
-      return !!(window.matchMedia && (
-        window.matchMedia("(display-mode: fullscreen)").matches ||
-        window.matchMedia("(display-mode: standalone)").matches
-      )) || window.navigator.standalone === true;
-    } catch (_) { return false; }
-  }
+  // Screens that should be in fullscreen mode (like watching a video fullscreen —
+  // hides browser tabs, address bar, bookmarks bar etc. for distraction-free exam).
+  const FULLSCREEN_SCREENS = new Set(["instructions", "exam"]);
 
   function isFullscreenActive() {
     return !!(document.fullscreenElement || document.webkitFullscreenElement || document.mozFullScreenElement || document.msFullscreenElement);
   }
 
-  function isFullscreenSupported() {
-    const el = document.documentElement;
-    return !!(el.requestFullscreen || el.webkitRequestFullscreen || el.mozRequestFullScreen || el.msRequestFullscreen);
-  }
-
   function requestFullscreen() {
     const el = document.documentElement;
     try {
-      let p = null;
-      if (el.requestFullscreen) p = el.requestFullscreen({ navigationUI: "hide" });
-      else if (el.webkitRequestFullscreen) p = el.webkitRequestFullscreen();
-      else if (el.mozRequestFullScreen) p = el.mozRequestFullScreen();
-      else if (el.msRequestFullscreen) p = el.msRequestFullscreen();
-      // A rejected promise (no user gesture, framed page without
-      // allowfullscreen, browser policy) must not surface as a console error.
-      if (p && typeof p.catch === "function") p.catch(() => {});
+      if (el.requestFullscreen) return el.requestFullscreen();
+      if (el.webkitRequestFullscreen) return el.webkitRequestFullscreen();
+      if (el.mozRequestFullScreen) return el.mozRequestFullScreen();
+      if (el.msRequestFullscreen) return el.msRequestFullscreen();
     } catch (_) { /* fullscreen denied — silently continue without it */ }
     return Promise.resolve();
   }
 
   function exitFullscreen() {
     try {
-      let p = null;
-      if (document.exitFullscreen) p = document.exitFullscreen();
-      else if (document.webkitExitFullscreen) p = document.webkitExitFullscreen();
-      else if (document.mozCancelFullScreen) p = document.mozCancelFullScreen();
-      else if (document.msExitFullscreen) p = document.msExitFullscreen();
-      if (p && typeof p.catch === "function") p.catch(() => {});
+      if (document.exitFullscreen) return document.exitFullscreen();
+      if (document.webkitExitFullscreen) return document.webkitExitFullscreen();
+      if (document.mozCancelFullScreen) return document.mozCancelFullScreen();
+      if (document.msExitFullscreen) return document.msExitFullscreen();
     } catch (_) { /* ignore */ }
     return Promise.resolve();
-  }
-
-  // Keep the CSS immersive layout in sync with the current stage.
-  function applyImmersiveLayout() {
-    const root = document.documentElement;
-    if (IMMERSIVE_SCREENS.has(phase)) root.classList.add(FULLSCREEN_CLASS);
-    else root.classList.remove(FULLSCREEN_CLASS);
   }
 
   // Called when entering a fullscreen-eligible screen. Must be triggered from a
   // user gesture (click handler) because browsers block programmatic fullscreen.
   function ensureFullscreenForScreen(screenName) {
-    if (!NATIVE_FULLSCREEN_SCREENS.has(screenName)) return;
-    if (isFullscreenActive()) return;
-    if (!isFullscreenSupported() || isStandaloneDisplay()) return;
-    requestFullscreen();
+    if (FULLSCREEN_SCREENS.has(screenName) && !isFullscreenActive()) {
+      requestFullscreen();
+    }
   }
 
   // Called when leaving a fullscreen screen to go back to load / error / result.
   function ensureExitFullscreenForScreen(screenName) {
-    if (IMMERSIVE_SCREENS.has(screenName)) return;
-    if (isFullscreenActive()) exitFullscreen();
-  }
-
-  // The browser can leave fullscreen on its own (Android hardware / gesture
-  // BACK, swipe from the top, ESC). Never fight it: the app does not re-request
-  // fullscreen, it only keeps the immersive layout in sync, so the exam page
-  // cannot be dragged, bounced or blurred and no second request (and second
-  // browser notice) is triggered.
-  function handleFullscreenChange() {
-    applyImmersiveLayout();
-  }
-
-  function bindFullscreenEvents() {
-    ["fullscreenchange", "webkitfullscreenchange", "mozfullscreenchange", "MSFullscreenChange"]
-      .forEach((evt) => document.addEventListener(evt, handleFullscreenChange));
-    // Entering / leaving fullscreen changes the usable viewport height, so keep
-    // the immersive layout (and the mobile-only UI) in sync.
-    window.addEventListener("resize", applyImmersiveLayout);
-    applyImmersiveLayout();
+    if (!FULLSCREEN_SCREENS.has(screenName) && isFullscreenActive()) {
+      exitFullscreen();
+    }
   }
 
   function showScreen(id) {
@@ -472,7 +409,6 @@
     // Every stage starts at the top — never land mid-scroll (e.g. on results).
     window.scrollTo(0, 0);
     applyStageTheme();
-    applyImmersiveLayout();
     // Handle fullscreen entry/exit based on the new screen
     ensureExitFullscreenForScreen(phase);
   }
@@ -1846,6 +1782,7 @@
       $("#agree-check").checked = false;
       $("#btn-begin-exam").disabled = true;
       showScreen("screen-instructions");
+      // Enter fullscreen (must be triggered from user gesture)
       ensureFullscreenForScreen("instructions");
     });
 
@@ -1881,17 +1818,12 @@
       $("#agree-check").checked = false;
       $("#btn-begin-exam").disabled = true;
       showScreen("screen-instructions");
+      // Enter fullscreen (must be triggered from user gesture)
       ensureFullscreenForScreen("instructions");
     });
 
     $("#btn-error-back").addEventListener("click", () => showScreen("screen-load"));
-
-    // BACK from the instructions screen really leaves the exam stage: drop the
-    // immersive layout and any active fullscreen session, then show the loader.
-    $("#btn-instr-back").addEventListener("click", () => {
-      exitFullscreen();
-      showScreen("screen-load");
-    });
+    $("#btn-instr-back").addEventListener("click", () => showScreen("screen-load"));
 
     $("#agree-check").addEventListener("change", (e) => {
       $("#btn-begin-exam").disabled = !e.target.checked;
@@ -1909,6 +1841,8 @@
       showScreen("screen-exam");
       renderQuestion();
       startTimer();
+      // Ensure fullscreen is active for exam (re-enter if user exited during instructions)
+      ensureFullscreenForScreen("exam");
     });
 
     // Option Selection
@@ -2058,7 +1992,6 @@
   // Boot
   // ─────────────────────────────────────────────────────────────
   function boot() {
-    bindFullscreenEvents();
     bindEvents();
     showScreen("screen-load");
   }
