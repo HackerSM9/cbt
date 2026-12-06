@@ -172,6 +172,78 @@
   ]);
 
   // ─────────────────────────────────────────────────────────────
+  // JEE Main 2026 subject percentile estimates (per 100 marks).
+  // NTA calculates a separate percentile for each subject within a shift,
+  // but does not publish the complete raw-score distributions needed for
+  // an exact marks-to-percentile conversion. These are illustrative curves,
+  // not official NTA tables. Published 2026 analyses disagree: for example,
+  // Infinity Learn estimates 99 %ile at 55–62 / 63–68 / 47–50 marks
+  // (Physics / Chemistry / Mathematics), while Zollege's shift estimates
+  // span roughly 65–80 / 60–70+ / 35–60. See README for links and limits.
+  // The moderate curves use approximate interpolated anchors (~66 / 69 / 54
+  // at 99 %ile) and the requested general ordering: Maths is least scoring,
+  // Chemistry most scoring. In individual 2026 shifts Physics could be more
+  // scoring than Chemistry. Easy/tough columns are synthetic envelopes, not
+  // measured shift distributions. [marksOutOf100, easy, moderate, tough].
+  // ─────────────────────────────────────────────────────────────
+  const JEE_SUBJECT_PERCENTILE_TABLES = Object.freeze({
+    physics: Object.freeze([
+      [-25,  0.0100,  0.0100,  0.6000],
+      [-15,  0.6000,  1.5000,  3.2000],
+      [ -5,  4.5000, 10.0000, 16.0000],
+      [  0, 18.0000, 26.0000, 34.0000],
+      [ 10, 44.0000, 52.0000, 60.0000],
+      [ 20, 60.6499, 72.0000, 82.2222],
+      [ 30, 78.9862, 87.0000, 90.7061],
+      [ 40, 89.6740, 92.4000, 94.3131],
+      [ 50, 93.7440, 95.4000, 97.0841],
+      [ 60, 96.5376, 98.0000, 99.0409],
+      [ 70, 98.7269, 99.4500, 99.6819],
+      [ 80, 99.6212, 99.7800, 99.9096],
+      [ 90, 99.8706, 99.9600, 99.9864],
+      [100, 100.0000, 100.0000, 100.0000],
+    ]),
+    chemistry: Object.freeze([
+      [-25,  0.0100,  0.0100,  0.5000],
+      [-15,  0.4000,  1.0000,  2.2000],
+      [ -5,  3.0000,  7.0000, 14.0000],
+      [  0, 12.0000, 20.0000, 28.0000],
+      [ 10, 37.0000, 45.0000, 53.0000],
+      [ 20, 53.9990, 66.0000, 75.7800],
+      [ 30, 72.7200, 81.0000, 87.0740],
+      [ 40, 85.2293, 90.0000, 92.8074],
+      [ 50, 91.9931, 94.3000, 96.4999],
+      [ 60, 95.8013, 97.6000, 98.6541],
+      [ 70, 98.3477, 99.1000, 99.4802],
+      [ 80, 99.3739, 99.6500, 99.8509],
+      [ 90, 99.7912, 99.9300, 99.9760],
+      [100, 100.0000, 100.0000, 100.0000],
+    ]),
+    mathematics: Object.freeze([
+      [-25,  0.0100,  0.0100,  1.2000],
+      [-15,  0.8000,  2.0000,  4.0000],
+      [ -5,  6.0000, 12.0000, 20.0000],
+      [  0, 21.0000, 31.0000, 41.0000],
+      [ 10, 50.0000, 59.0000, 68.0000],
+      [ 20, 61.3115, 79.0000, 91.5000],
+      [ 30, 80.5406, 91.5000, 95.6000],
+      [ 40, 92.0844, 95.6000, 98.5000],
+      [ 50, 95.9440, 98.5000, 99.4000],
+      [ 60, 98.6319, 99.4000, 99.7500],
+      [ 70, 99.4485, 99.7500, 99.9300],
+      [ 80, 99.7735, 99.9300, 99.9900],
+      [ 90, 99.9388, 99.9900, 99.9970],
+      [100, 100.0000, 100.0000, 100.0000],
+    ]),
+  });
+
+  const JEE_SUBJECT_LABELS = Object.freeze({
+    physics: "Physics",
+    chemistry: "Chemistry",
+    mathematics: "Mathematics",
+  });
+
+  // ─────────────────────────────────────────────────────────────
   // Sample paper
   // ─────────────────────────────────────────────────────────────
   const SAMPLE_PAPER = {
@@ -347,6 +419,9 @@
   let activeAnswerKeySubject = "";
   let activeJeeShift = "moderate";
   let jeeRankReqToken = 0;
+  // Standing-card mode for the current result: { kind: "full" } or
+  // { kind: "subject", subject, subjectLabel } — null when neither applies.
+  let activeStandingMode = null;
 
   // ─────────────────────────────────────────────────────────────
   // DOM helpers
@@ -719,7 +794,7 @@
 
     const counts = { physics: 0, chemistry: 0, mathematics: 0, other: 0 };
     for (let i = 0; i < qList.length; i++) {
-      const subj = classifyPcmSection(qList[i].section);
+      const subj = classifyPcmSection(qList[i]?.section);
       counts[subj] += 1;
     }
 
@@ -729,6 +804,70 @@
       counts.mathematics === 25 &&
       counts.other === 0
     );
+  }
+
+  // Subject tests may also use labels such as "Organic Chemistry" or
+  // "PHYSICS_SECTION_A". Reject ambiguous labels mentioning two subjects;
+  // the strict full-mock classifier above remains unchanged.
+  function subjectMatches(text) {
+    const clean = String(text || "").replace(/_/g, " ");
+    const matches = [];
+    if (/\bphysics\b/i.test(clean)) matches.push("physics");
+    if (/\bchemistry\b/i.test(clean)) matches.push("chemistry");
+    if (/\b(?:mathematics|maths?)\b/i.test(clean)) matches.push("mathematics");
+    return matches;
+  }
+
+  function classifySubjectLoose(sectionName) {
+    const matches = subjectMatches(sectionName);
+    return matches.length === 1 ? matches[0] : "other";
+  }
+
+  function isGenericSectionLabel(sectionName) {
+    const clean = String(sectionName || "").trim().replace(/_/g, " ");
+    return /^(?:(?:sec(?:tion)?|part)\s*[-–:|]?\s*(?:[ab]|\d+)?|questions?)$/i.test(clean);
+  }
+
+  // Which standing curve applies to this paper?
+  //  - "full":    75Q PCM mock (25-25-25, /300) — overall percentile curve.
+  //  - "subject": 25Q single-subject test (/100) — that subject's own curve.
+  //  - null:      neither (card stays hidden, no confetti).
+  function detectJeeStandingMode(qList, res, exam = null) {
+    if (isEligibleForJeePercentile(qList, res)) return { kind: "full" };
+    if (!Array.isArray(qList) || qList.length !== 25) return null;
+    if (!res || res.maxScore !== 100) return null;
+
+    let detected = null;
+    let hasGenericSection = false;
+    for (let i = 0; i < qList.length; i++) {
+      const section = qList[i]?.section;
+      let subj = classifyPcmSection(section);
+      if (subj === "other") subj = classifySubjectLoose(section);
+      if (subj === "other" && isGenericSectionLabel(section)) {
+        hasGenericSection = true;
+        continue;
+      }
+      if (subj === "other") return null;
+      if (detected === null) detected = subj;
+      else if (detected !== subj) return null;
+    }
+
+    // Some subject papers use generic "Section A/B" labels. Infer those only
+    // from an unambiguous subject already present in another section or in the
+    // exam title; never turn an unknown or mixed-subject label into a match.
+    if (hasGenericSection) {
+      const titleSubjects = subjectMatches(exam?.examTitle);
+      if (titleSubjects.length > 1) return null;
+      const titleSubject = titleSubjects[0] || null;
+      if (detected && titleSubject && detected !== titleSubject) return null;
+      if (!detected) detected = titleSubject;
+    }
+    if (!detected) return null;
+    return {
+      kind: "subject",
+      subject: detected,
+      subjectLabel: JEE_SUBJECT_LABELS[detected],
+    };
   }
 
   // Fritsch-Carlson Monotone Cubic Hermite Spline (PCHIP)
@@ -783,12 +922,16 @@
     return Math.min(100, Math.max(0.0001, val));
   }
 
-  function percentileFromMarks(marks, shiftKey) {
-    const clamped = Math.min(300, Math.max(-75, Number(marks) || 0));
-    if (clamped >= 300) return 100;
+  // Both full-paper and subject estimates use the same monotone interpolation;
+  // the selected table determines the marks range (−75…300 or −25…100).
+  function percentileFromMarks(marks, shiftKey, table = JEE_MARKS_PERCENTILE_TABLE) {
+    const minMarks = table[0][0];
+    const maxMarks = table[table.length - 1][0];
+    const clamped = Math.min(maxMarks, Math.max(minMarks, Number(marks) || 0));
+    if (clamped >= maxMarks) return 100;
     const colIdx = shiftKey === "easy" ? 1 : shiftKey === "tough" ? 3 : 2;
-    const xs = JEE_MARKS_PERCENTILE_TABLE.map((row) => row[0]);
-    const ys = JEE_MARKS_PERCENTILE_TABLE.map((row) => row[colIdx]);
+    const xs = table.map((row) => row[0]);
+    const ys = table.map((row) => row[colIdx]);
     return interpolatePchip(xs, ys, clamped);
   }
 
@@ -812,10 +955,10 @@
     return pct.toFixed(2);
   }
 
-  function estimateJeeStanding(marks, shiftKey) {
-    const easyPct = percentileFromMarks(marks, "easy");
-    const moderatePct = percentileFromMarks(marks, "moderate");
-    const toughPct = percentileFromMarks(marks, "tough");
+  function estimateJeeStanding(marks, shiftKey, table = JEE_MARKS_PERCENTILE_TABLE) {
+    const easyPct = percentileFromMarks(marks, "easy", table);
+    const moderatePct = percentileFromMarks(marks, "moderate", table);
+    const toughPct = percentileFromMarks(marks, "tough", table);
 
     const percentile =
       shiftKey === "easy" ? easyPct : shiftKey === "tough" ? toughPct : moderatePct;
@@ -851,7 +994,9 @@
         topPct < 0.01 ? "Top 0.01%" : topPct < 1 ? `Top ${topPct.toFixed(2)}%` : `Top ${topPct.toFixed(1)}%`;
     }
     if (beatenEl) {
-      beatenEl.textContent = `Outscored ~${formatIndianNumber(beaten)} of ${formatIndianNumber(JEE_MAIN_2026_CANDIDATES)}`;
+      beatenEl.textContent = activeStandingMode && activeStandingMode.kind === "subject"
+        ? `~${formatIndianNumber(beaten)} below in a ${formatIndianNumber(JEE_MAIN_2026_CANDIDATES)} reference pool`
+        : `Outscored ~${formatIndianNumber(beaten)} of ${formatIndianNumber(JEE_MAIN_2026_CANDIDATES)}`;
     }
   }
 
@@ -1197,15 +1342,66 @@
     jeeRankReqToken += 1;
     const currentToken = jeeRankReqToken;
 
-    if (!isEligibleForJeePercentile(questions, resultData)) {
+    const mode = detectJeeStandingMode(questions, resultData, paper?.exam);
+    if (!mode) {
+      activeStandingMode = null;
       card.hidden = true;
       stopConfetti();
       return;
     }
+    activeStandingMode = mode;
+    const isSubject = mode.kind === "subject";
+    const perfectMax = isSubject ? 100 : 300;
 
     card.hidden = false;
 
-    const est = estimateJeeStanding(resultData.totalScore, activeJeeShift);
+    const table = isSubject ? JEE_SUBJECT_PERCENTILE_TABLES[mode.subject] : JEE_MARKS_PERCENTILE_TABLE;
+    const est = estimateJeeStanding(resultData.totalScore, activeJeeShift, table);
+
+    // Mode-specific card labels (full-mock wording is the original default).
+    const titleEl = $("#r-jee-card-title");
+    if (titleEl) {
+      titleEl.textContent = isSubject
+        ? `${mode.subjectLabel} Percentile & Rank`
+        : "Expected Percentile & Rank";
+    }
+    const subjectPill = $("#r-jee-subject-pill");
+    if (subjectPill) {
+      subjectPill.hidden = !isSubject;
+      if (isSubject) {
+        subjectPill.textContent = `${mode.subjectLabel.toUpperCase()} · ${resultData.totalScore}/100`;
+      }
+    }
+    const poolPill = $("#r-jee-pool-pill");
+    if (poolPill) {
+      poolPill.textContent = isSubject
+        ? `${formatIndianNumber(JEE_MAIN_2026_CANDIDATES)} reference pool`
+        : `${formatIndianNumber(JEE_MAIN_2026_CANDIDATES)} Competitors`;
+    }
+    const subjectNote = $("#r-jee-subject-note");
+    if (subjectNote) subjectNote.hidden = !isSubject;
+    const pctLbl = $("#r-jee-pct-lbl-text");
+    if (pctLbl) {
+      pctLbl.textContent = isSubject
+        ? `Predicted ${mode.subjectLabel} Percentile`
+        : "Predicted Percentile";
+    }
+    const rankLbl = $("#r-jee-rank-lbl-text");
+    if (rankLbl) {
+      rankLbl.textContent = isSubject
+        ? `Estimated ${mode.subjectLabel} Rank`
+        : "Predicted AIR (CRL)";
+    }
+    const meterCutoffLbl = $("#r-jee-meter-cutoff-lbl");
+    if (meterCutoffLbl) {
+      meterCutoffLbl.textContent = isSubject ? "Reference · 93.41%ile" : "UR Cutoff · 93.41%";
+    }
+    const meterCutoff = $("#r-jee-meter-cutoff");
+    if (meterCutoff) {
+      meterCutoff.title = isSubject
+        ? "2026 overall UR cutoff; reference only for a subject test"
+        : "JEE Adv. 2026 UR Cutoff: 93.41%ile";
+    }
 
     // Sync active shift button state
     $$("#r-jee-shift-toggle .shift-pill").forEach((btn) => {
@@ -1214,22 +1410,29 @@
 
     $("#r-jee-percentile").textContent = formatPercentileDisplay(est.percentile);
     $("#r-jee-percentile-range").textContent =
-      resultData.totalScore >= 300
-        ? "Top shift score (100 %ile)"
+      resultData.totalScore >= perfectMax
+        ? (isSubject ? "Full marks (100 %ile estimate)" : "Top shift score (100 %ile)")
         : `Across shifts: ${formatPercentileShort(est.minPercentile)} – ${formatPercentileShort(est.maxPercentile)}%`;
 
     updateStandingRankUI(est.rank);
     $("#r-jee-rank-range").textContent =
-      resultData.totalScore >= 300
-        ? "All India Topper (AIR 1)"
+      resultData.totalScore >= perfectMax
+        ? (isSubject ? "Model maximum (rank #1)" : "All India Topper (AIR 1)")
         : `Shift range: #${formatIndianNumber(est.bestRank)} – #${formatIndianNumber(est.worstRank)}`;
 
     const cutoffBadge = $("#r-jee-cutoff-badge");
     if (est.meetsUrCutoff) {
-      cutoffBadge.textContent = "✓ Above JEE Adv. UR Cutoff (93.41%)";
+      // Full mocks compare against the Adv. qualifying cutoff itself; subject
+      // percentiles borrow the same 93.41 %ile mark as the reference band
+      // (Adv. eligibility officially uses the overall /300 percentile).
+      cutoffBadge.textContent = isSubject
+        ? "✓ Above 93.41%ile reference"
+        : "✓ Above JEE Adv. UR Cutoff (93.41%)";
       cutoffBadge.className = "jee-cutoff-badge qualified";
     } else {
-      cutoffBadge.textContent = "Below JEE Adv. UR Cutoff (93.41%)";
+      cutoffBadge.textContent = isSubject
+        ? "Below 93.41%ile reference"
+        : "Below JEE Adv. UR Cutoff (93.41%)";
       cutoffBadge.className = "jee-cutoff-badge below";
     }
 
@@ -1240,18 +1443,21 @@
 
     const statusEl = $("#r-jee-source-status");
     if (statusEl) {
-      statusEl.textContent = `JEE Main 2026 Normalisation (19 Shifts · ${
-        activeJeeShift.charAt(0).toUpperCase() + activeJeeShift.slice(1)
-      })`;
+      const shiftLabel = activeJeeShift.charAt(0).toUpperCase() + activeJeeShift.slice(1);
+      statusEl.textContent = isSubject
+        ? `2026-based ${mode.subjectLabel} estimate · ${shiftLabel} shift`
+        : `JEE Main 2026 Normalisation (19 Shifts · ${shiftLabel})`;
       statusEl.classList.remove("api-synced");
     }
 
-    // Celebration is attached to the same percentile shown above — the card
-    // is a 75-question PCM mock (the only papers with a JEE percentile).
+    // Both modes feed the displayed percentile to the unchanged 90+, 93.41+
+    // and 99+ confetti tiers.
     updateResultConfetti(est);
 
-    // Cross-verify live rank via CORS-enabled Knwdle Rank API (non-blocking)
-    syncLiveRankFromApi(est.percentile, currentToken);
+    // The existing API cross-check predicts overall AIR, not subject ranks.
+    // Keep the full-mock behavior, but use the local reference-pool estimate
+    // only for subject tests.
+    if (!isSubject) syncLiveRankFromApi(est.percentile, currentToken);
   }
 
   // ─────────────────────────────────────────────────────────────
@@ -1552,7 +1758,7 @@
 
     $("#report-exam-title-head").textContent = paper.exam.examTitle || "JEE MAIN TEST_DEMO";
 
-    // Card 0: JEE Main Percentile & Rank (strictly 75-question PCM mocks only)
+    // Card 0: percentile & rank for 75Q PCM mocks and 25Q subject tests
     renderJeeStandingCard();
 
     // Card 1: Test Summary
@@ -1977,6 +2183,7 @@
       stopConfetti();
       jeeRankReqToken += 1;
       activeJeeShift = "moderate";
+      activeStandingMode = null;
       paper = null;
       questions = [];
       responses = {};

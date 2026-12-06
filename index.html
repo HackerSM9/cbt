@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <title>SM9 CBT</title>
-  <link rel="stylesheet" href="style.css?v=1.2.8" />
+  <link rel="stylesheet" href="style.css?v=1.3.0" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -323,12 +323,14 @@
         </header>
 
         <div class="report-body-container">
-          <!-- Card 0: JEE Main Percentile & Rank (Shown ONLY for 75-question PCM mocks: 25 Physics, 25 Chemistry, 25 Maths) -->
+          <!-- Card 0: JEE Main Percentile & Rank — full 75Q PCM mocks (25-25-25) use the overall /300 curve;
+               25Q single-subject tests reuse this card with that subject's own /100 percentile curve. -->
           <div id="r-jee-standing-card" class="report-card jee-standing-card" hidden>
             <div class="jee-card-header">
               <div class="card-head-title jee-card-title">
                 <span class="card-icon">🏆</span>
-                <span>Expected Percentile &amp; Rank</span>
+                <span id="r-jee-card-title">Expected Percentile &amp; Rank</span>
+                <span class="jee-pool-pill" id="r-jee-subject-pill" hidden></span>
                 <span class="jee-pool-pill" id="r-jee-pool-pill">15,38,468 Competitors</span>
               </div>
               <div class="shift-difficulty-toggle" id="r-jee-shift-toggle" role="group" aria-label="Paper difficulty level">
@@ -340,13 +342,13 @@
 
             <div class="jee-metrics-grid">
               <div class="jee-metric-tile">
-                <div class="jee-metric-lbl"><span class="row-icon purple">📈</span> Predicted Percentile</div>
+                <div class="jee-metric-lbl"><span class="row-icon purple">📈</span> <span id="r-jee-pct-lbl-text">Predicted Percentile</span></div>
                 <div class="jee-metric-val jee-val-accent" id="r-jee-percentile">—</div>
                 <div class="jee-metric-sub" id="r-jee-percentile-range">Shift range: —</div>
               </div>
 
               <div class="jee-metric-tile">
-                <div class="jee-metric-lbl"><span class="row-icon blue">🏅</span> Predicted AIR (CRL)</div>
+                <div class="jee-metric-lbl"><span class="row-icon blue">🏅</span> <span id="r-jee-rank-lbl-text">Predicted AIR (CRL)</span></div>
                 <div class="jee-metric-val jee-val-rank" id="r-jee-rank">—</div>
                 <div class="jee-metric-sub" id="r-jee-rank-range">Shift range: —</div>
               </div>
@@ -363,12 +365,12 @@
             <div class="jee-meter-wrap" aria-hidden="true">
               <div class="jee-meter-track">
                 <div class="jee-meter-fill" id="r-jee-meter-fill" style="width: 0%"></div>
-                <div class="jee-meter-cutoff" style="left: 93.41%" title="JEE Adv. 2026 UR Cutoff: 93.41%ile"></div>
+                <div class="jee-meter-cutoff" id="r-jee-meter-cutoff" style="left: 93.41%" title="JEE Adv. 2026 UR Cutoff: 93.41%ile"></div>
               </div>
               <div class="jee-meter-scale">
                 <span>0%ile</span>
                 <span>50%ile</span>
-                <span class="jee-meter-cutoff-lbl">UR Cutoff · 93.41%</span>
+                <span class="jee-meter-cutoff-lbl" id="r-jee-meter-cutoff-lbl">UR Cutoff · 93.41%</span>
                 <span>100%ile</span>
               </div>
             </div>
@@ -377,6 +379,9 @@
               <span id="r-jee-source-status" class="jee-source-status">JEE Main 2026 NTA Normalisation (19 Shifts)</span>
               <span id="r-jee-beaten" class="jee-beaten-txt">—</span>
             </div>
+            <p id="r-jee-subject-note" class="jee-subject-note" hidden>
+              Subject percentile and rank are estimates, not official NTA scores. The 93.41%ile marker is the 2026 overall UR cutoff, not a subject cutoff. AIR and JEE Advanced eligibility depend on the overall percentile.
+            </p>
           </div>
 
           <div class="report-top-cards-grid">
@@ -492,6 +497,6 @@
     </div>
   </div>
 
-  <script src="app.js?v=1.2.0"></script>
+  <script src="app.js?v=1.3.0"></script>
 </body>
 </html>

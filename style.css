@@ -1886,6 +1886,19 @@ button {
   display: none !important;
 }
 
+/* Subject pill only appears on 25-question subject tests (full mocks hide it) */
+#r-jee-subject-pill[hidden],
+.jee-subject-note[hidden] {
+  display: none !important;
+}
+
+.jee-subject-note {
+  margin: 10px 0 0;
+  color: var(--rep-lbl);
+  font-size: 11px;
+  line-height: 1.5;
+}
+
 .jee-card-header {
   display: flex;
   justify-content: space-between;
