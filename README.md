@@ -1,5 +1,7 @@
 # Computer Based Test
 
+Guest test-taking requires no account or backend. The optional username/password flow runs on a Cloudflare Worker with D1; see [local setup and Free-plan testing](docs/cloudflare-accounts.md). Accounts are disabled by default for remote deployments pending a Free-plan trial. Attempt saving is not implemented yet.
+
 ## JEE Main 2026 standing estimates
 
 The result screen shows the existing overall percentile/AIR estimate for a
@@ -53,5 +55,5 @@ reference; a subject score cannot establish JEE Advanced eligibility.
 Run the dependency-free regression tests with Node.js:
 
 ```sh
-node --test tests/jee-standing.test.js
+node --test tests/*.test.js
 ```

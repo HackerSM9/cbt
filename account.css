@@ -1,0 +1,133 @@
+/* Account navigation on the existing loader */
+.load-account-nav {
+  display: flex;
+  gap: 8px;
+  margin-inline-start: auto;
+}
+
+.load-account-nav .btn,
+.account-page .btn {
+  min-height: 42px;
+  text-decoration: none;
+}
+
+.load-account-nav [hidden],
+.account-page [hidden] { display: none !important; }
+
+.load-guest-hint {
+  color: var(--text-dim);
+  font-size: 13px;
+  margin: 8px 0 16px;
+}
+
+@media (max-width: 820px) and (min-width: 521px) {
+  .load-account-nav { margin-inline-end: 42px; }
+}
+
+@media (max-width: 520px) {
+  .load-brand:has(.load-account-nav) { flex-wrap: wrap; padding-inline-end: 36px; }
+  .load-account-nav { width: 100%; margin-inline-start: 0; }
+}
+
+/* Standalone account page; the exam layout and theme are unchanged. */
+.account-page { user-select: text; -webkit-user-select: text; }
+
+.account-shell {
+  max-width: 1080px;
+  min-height: 100dvh;
+  margin: 0 auto;
+  padding: clamp(16px, 4vw, 36px);
+}
+
+.account-header,
+.account-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.account-header { justify-content: space-between; flex-wrap: wrap; }
+
+.account-brand {
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.account-brand img { border-radius: 50%; }
+.account-brand small { display: block; color: var(--text-dim); font-weight: 400; margin-top: 3px; }
+
+.account-main {
+  display: grid;
+  place-items: center;
+  padding: clamp(32px, 9vh, 100px) 0 24px;
+}
+
+.account-card {
+  width: min(100%, 480px);
+  padding: clamp(22px, 5vw, 42px);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background-color: var(--bg-1);
+  box-shadow: var(--shadow);
+}
+
+.account-kicker {
+  margin: 0 0 8px;
+  color: var(--purple);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.account-card h1 { margin: 0; font-size: clamp(27px, 6vw, 36px); line-height: 1.15; }
+.account-lede { color: var(--text-dim); margin: 12px 0 24px; overflow-wrap: anywhere; }
+
+.account-status {
+  color: var(--text-dim);
+  background: var(--bg-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 12px;
+  margin: 0 0 16px;
+  font-size: 14px;
+}
+
+.account-status-error { color: var(--err-text); background: var(--err-bg); border-color: var(--danger-border); }
+
+#account-form,
+#account-recovery-field { display: grid; gap: 8px; }
+
+#account-form label { font-size: 14px; font-weight: 600; }
+
+#account-form input {
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 12px;
+  margin-bottom: 8px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--bg-0);
+  color: var(--text);
+  font-size: 16px;
+}
+
+.account-links { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
+.account-links a { color: var(--text); font-size: 13px; }
+.account-code { display: block; padding: 8px; background: var(--bg-0); overflow-wrap: anywhere; user-select: all; }
+
+.account-guest-note { margin: 20px 0 0; font-size: 13px; color: var(--text-dim); }
+.account-guest-note a { color: var(--text); }
+
+.account-empty {
+  padding: 20px;
+  border-radius: var(--radius);
+  border: 1px dashed var(--border);
+  background: var(--bg-2);
+  margin: 0 0 20px;
+}
+
+.account-empty h2 { margin: 0 0 8px; font-size: 18px; }
+.account-empty p { color: var(--text-dim); margin: 0 0 16px; }

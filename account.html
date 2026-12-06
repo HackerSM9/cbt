@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="referrer" content="no-referrer" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'" />
+  <title>Your account · SM9 CBT</title>
+  <link rel="icon" href="fav.ico" />
+  <link rel="stylesheet" href="style.css?v=1.4.0" />
+  <link rel="stylesheet" href="account.css" />
+  <script defer src="account-auth.js"></script>
+  <script defer src="account-page.js"></script>
+</head>
+<body class="account-page">
+  <div class="account-shell">
+    <header class="account-header">
+      <a class="account-brand" href="./index.html">
+        <img src="logo.jpg" alt="" width="40" height="40" />
+        <span>SM9 CBT <small>Practice tests</small></span>
+      </a>
+      <a class="btn btn-ghost" href="./index.html">Back to test runner</a>
+    </header>
+    <main class="account-main">
+      <section class="account-card" aria-labelledby="account-heading">
+        <p class="account-kicker" id="account-kicker">Student account</p>
+        <h1 id="account-heading" tabindex="-1">Log in to SM9 CBT</h1>
+        <p class="account-lede" id="account-lede">Use your username and password. No email address required.</p>
+        <p class="account-status" id="account-status" role="status">Checking account availability…</p>
+
+        <form id="account-form" method="post" hidden aria-describedby="account-status">
+          <label for="account-username">Username</label>
+          <input id="account-username" type="text" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="32" required />
+          <div id="account-recovery-field" hidden>
+            <label for="account-recovery">Recovery code</label>
+            <input id="account-recovery" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="32" />
+          </div>
+          <label for="account-password" id="account-password-label">Password</label>
+          <input id="account-password" type="password" autocomplete="current-password" maxlength="256" required />
+          <button type="submit" class="btn btn-primary" id="account-submit">Log in</button>
+          <nav class="account-links" aria-label="Account options">
+            <a href="#signup" id="account-signup-link">Create an account</a>
+            <a href="#recover" id="account-recover-link">Forgot password?</a>
+            <a href="#login" id="account-login-link" hidden>Back to log in</a>
+          </nav>
+        </form>
+
+        <div id="account-recovery-result" hidden>
+          <div class="account-empty">
+            <h2>Your one-time recovery code</h2>
+            <p>Copy it somewhere private before leaving. If you lose both your password and this code, you can’t recover your account.</p>
+            <code id="account-new-code" class="account-code"></code>
+          </div>
+          <button type="button" class="btn btn-primary" id="account-code-done">I’ve saved my code</button>
+        </div>
+
+        <div id="account-dashboard" hidden>
+          <div class="account-empty">
+            <h2>Test history isn’t available yet</h2>
+            <p>You can take a test now. Its result is still temporary, even when you’re signed in.</p>
+            <a class="btn btn-primary" href="./index.html">Load a paper</a>
+          </div>
+          <button type="button" class="btn btn-ghost" id="account-sign-out">Log out</button>
+        </div>
+        <p class="account-guest-note" id="account-guest-note"><a href="./index.html">Continue as guest</a> · No account needed to take a test.</p>
+        <noscript><p>Sign-in requires JavaScript.</p></noscript>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

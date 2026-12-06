@@ -1,0 +1,13 @@
+{
+  "name": "sm9-cbt",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build-assets.mjs",
+    "test": "node --test tests/*.test.js",
+    "dev": "npm run build && wrangler dev --ip 0.0.0.0 --port 8787 --var AUTH_ENABLED:1",
+    "db:local": "wrangler d1 migrations apply cbt-accounts --local"
+  },
+  "devDependencies": {
+    "wrangler": "4.171.0"
+  }
+}

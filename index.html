@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <title>SM9 CBT</title>
   <link rel="stylesheet" href="style.css?v=1.3.0" />
+  <link rel="stylesheet" href="account.css" />
+  <script defer src="account-auth.js"></script>
+  <script defer src="account-home.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -36,10 +39,16 @@
             <h1>SM9 CBT Service</h1>
             <p class="brand-sub">Computer Based Test · Fixed Schema Contract</p>
           </div>
+          <nav class="load-account-nav" aria-label="Student account" id="load-account-nav">
+            <a class="btn btn-ghost" id="load-login" href="account.html#login">Log in</a>
+            <a class="btn btn-secondary" id="load-signup" href="account.html#signup">Sign up</a>
+            <a class="btn btn-secondary" id="load-my-papers" href="account.html" hidden>My Papers</a>
+          </nav>
         </header>
         <div class="load-card">
           <h2>Load Examination Paper</h2>
           <p class="muted">Import a fixed JSON v1.0 paper. Answers stay hidden until final submission.</p>
+          <p class="load-guest-hint">No account needed. Results are not saved when you leave.</p>
           <div class="import-tabs" role="tablist">
             <button type="button" class="tab active" data-tab="upload">Upload File</button>
             <button type="button" class="tab" data-tab="paste">Paste JSON</button>
