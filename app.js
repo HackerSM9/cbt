@@ -902,6 +902,294 @@
     }
   }
 
+  // ─────────────────────────────────────────────────────────────
+  // Result Confetti
+  // ─────────────────────────────────────────────────────────────
+  // Tier is decided by percentile: golden for 99 %ile and above, white for
+  // the 90 %ile → cut-off band, colourful for anything at/above the cut-off.
+  const CONFETTI_PERCENTILE_MIN = 90;
+  const CONFETTI_GOLDEN_PERCENTILE = 99;
+
+  // Palettes are fixed (not theme variables) so confetti keeps its identity
+  // in both the dark and light result themes.
+  const CONFETTI_PALETTES = Object.freeze({
+    colourful: Object.freeze([
+      "#ff4d6d", "#ffd166", "#06d6a0", "#4cc9f0",
+      "#b5179e", "#f78c6b", "#7b61ff", "#7bdff2",
+    ]),
+    golden: Object.freeze([
+      "#ffec99", "#ffe066", "#ffd23f", "#f5b700",
+      "#d99a00", "#eaa800", "#ffc300",
+    ]),
+    white: Object.freeze([
+      "#ffffff", "#f2f2f2", "#e6e6e6", "#fafafa", "#dcdcdc",
+    ]),
+  });
+
+  // Visibility flags are checked every frame so the animation pauses (instead
+  // of burning frames) when the user opens another screen or a modal.
+  const confetti = {
+    canvas: null,
+    ctx: null,
+    particles: [],
+    dpr: 1,
+    rafId: null,
+    startTs: 0,
+    lastTs: 0,
+    done: false,
+    tier: "",
+    staticTimer: null,
+    rainMs: 0,
+    spawnAcc: 0,
+    spawnSeq: 0,
+  };
+  const prefersReducedMotion =
+    typeof window.matchMedia === "function" &&
+    window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  function getConfettiTier(percentile) {
+    if (!Number.isFinite(percentile)) return "";
+    if (percentile >= CONFETTI_GOLDEN_PERCENTILE) return "golden";
+    if (percentile >= JEE_MAIN_2026_UR_CUTOFF) return "colourful";
+    if (percentile >= CONFETTI_PERCENTILE_MIN) return "white";
+    return "";
+  }
+
+  function isConfettiViewVisible() {
+    if (phase !== "result") return false;
+    if (document.visibilityState === "hidden") return false;
+    const resultScreen = document.getElementById("screen-result");
+    if (!resultScreen || !resultScreen.classList.contains("active")) return false;
+    return !$$(".modal:not([hidden])").length;
+  }
+
+  function makeConfettiParticle(tier, burst, viewW, viewH) {
+    const palette = CONFETTI_PALETTES[tier];
+    const golden = tier === "golden";
+    // Burst 0 = pop from the top-right (where the JEE standing card holds the
+    // percentile), burst 1 = spread across the header, bursts 2+ = rain from
+    // above the viewport so the shower keeps going for its full duration.
+    const rain = burst >= 2;
+    const x = rain
+      ? Math.random() * viewW
+      : burst === 0
+        ? viewW * 0.72
+        : viewW * (0.06 + Math.random() * 0.6);
+    const y = burst === 0
+      ? viewH * 0.04
+      : rain ? -20 - Math.random() * viewH * 0.35 : -30 - Math.random() * 150;
+    const angle = burst === 0
+      ? Math.PI * (0.85 + Math.random() * 0.3)
+      : Math.PI * (0.12 + Math.random() * 0.76);
+    const speed = burst === 0
+      ? 10 + Math.random() * 9
+      : rain ? 1 + Math.random() * 2 : 2 + Math.random() * 4;
+
+    return {
+      x,
+      y,
+      vx: Math.cos(angle) * speed,
+      vy: Math.sin(angle) * speed,
+      w: 6 + Math.random() * 8,
+      h: 4 + Math.random() * 8,
+      color: palette[Math.floor(Math.random() * palette.length)],
+      rotation: Math.random() * Math.PI * 2,
+      spin: (Math.random() - 0.5) * 0.35,
+      tilt: Math.random() * Math.PI * 2,
+      tiltSpeed: 0.06 + Math.random() * 0.16,
+      drag: rain ? 0.02 : burst === 0 ? 0.045 + Math.random() * 0.03 : 0.02 + Math.random() * 0.02,
+      wobbleAmp: 0.5 + Math.random() * 1.2,
+      wobbleFreq: 0.002 + Math.random() * 0.004,
+      wobblePhase: Math.random() * Math.PI * 2,
+      // Golden confetti drifts down slower for a premium, lingering shower.
+      gravity: (golden ? 0.06 : 0.09) + Math.random() * 0.04,
+      terminalVy: golden ? 1.6 + Math.random() * 0.7 : 2 + Math.random() * 0.9,
+      shape: Math.random() < (golden ? 0.3 : 0.2) ? "ribbon" : "rect",
+      outline: tier === "white",
+    };
+  }
+
+  function launchConfetti(tier, burstCount) {
+    const canvas = $("#confetti-canvas");
+    const ctx = canvas ? canvas.getContext("2d") : null;
+    if (!canvas || !ctx || !CONFETTI_PALETTES[tier]) return;
+
+    // Same-tier rerenders (e.g. the shift toggle re-rendering the card) keep
+    // the current shower rolling instead of snapping it back to the start.
+    const fresh = confetti.tier !== tier || confetti.done || !confetti.particles.length;
+    if (fresh) {
+      confetti.particles = [];
+      confetti.tier = tier;
+      confetti.done = false;
+      const viewW = window.innerWidth || 320;
+      const viewH = window.innerHeight || 480;
+      for (let burst = 0; burst < (burstCount || 2); burst++) {
+        const count = tier === "golden" ? 80 : 65;
+        for (let i = 0; i < count; i++) {
+          confetti.particles.push(makeConfettiParticle(tier, burst, viewW, viewH));
+        }
+      }
+    }
+
+    confetti.canvas = canvas;
+    confetti.ctx = ctx;
+    confetti.dpr = window.devicePixelRatio || 1;
+    confetti.done = false;
+    if (fresh || !confetti.rafId) {
+      confetti.startTs = 0;
+      confetti.lastTs = 0;
+      confetti.rainMs = tier === "golden" ? 5000 : tier === "white" ? 4000 : 3500;
+      confetti.spawnAcc = 0;
+    }
+    canvas.hidden = false;
+    canvas.setAttribute("aria-hidden", "true");
+
+    if (prefersReducedMotion) {
+      // Static frames instead of animation, then clear the overlay.
+      const width = Math.round(window.innerWidth * confetti.dpr);
+      const height = Math.round(window.innerHeight * confetti.dpr);
+      canvas.width = width;
+      canvas.height = height;
+      ctx.setTransform(confetti.dpr, 0, 0, confetti.dpr, 0, 0);
+      confetti.particles.forEach((p) => drawConfettiParticle(ctx, p));
+      clearTimeout(confetti.staticTimer);
+      confetti.staticTimer = setTimeout(stopConfetti, 2000);
+    } else if (confetti.rafId === null) {
+      confetti.rafId = requestAnimationFrame(stepConfetti);
+    }
+  }
+
+  function drawConfettiParticle(ctx, p) {
+    // Squash the piece horizontally as it tilts to fake 3D flutter.
+    const scale = Math.abs(Math.cos(p.tilt)) || 0.18;
+    ctx.save();
+    ctx.translate(p.x, p.y);
+    ctx.rotate(p.rotation);
+    ctx.fillStyle = p.color;
+    if (p.shape === "ribbon") {
+      ctx.fillRect(-p.w / 2, -p.h * 0.6, p.w * 0.42, p.h * 1.9);
+    } else {
+      ctx.fillRect((-p.w / 2) * scale, -p.h / 2, p.w * scale, p.h);
+    }
+    if (p.outline) {
+      // White confetti stays legible when the result screen is in light theme.
+      ctx.strokeStyle = "rgba(110, 120, 145, 0.45)";
+      ctx.lineWidth = 1;
+      if (p.shape === "ribbon") ctx.strokeRect(-p.w / 2, -p.h * 0.6, p.w * 0.42, p.h * 1.9);
+      else ctx.strokeRect((-p.w / 2) * scale, -p.h / 2, p.w * scale, p.h);
+    }
+    ctx.restore();
+  }
+
+  function stepConfetti(ts) {
+    const state = confetti;
+    if (!state.ctx || !state.canvas) return;
+
+    // Closed / hidden — skip frames, keep the animation alive until visible.
+    if (!isConfettiViewVisible()) {
+      state.rafId = requestAnimationFrame(stepConfetti);
+      return;
+    }
+
+    const canvas = state.canvas;
+    const cssW = window.innerWidth;
+    const cssH = window.innerHeight;
+    const dpr = state.dpr;
+    const pixelW = Math.round(cssW * dpr);
+    const pixelH = Math.round(cssH * dpr);
+    if (canvas.width !== pixelW || canvas.height !== pixelH) {
+      canvas.width = pixelW;
+      canvas.height = pixelH;
+    } else {
+      state.ctx.setTransform(1, 0, 0, 1, 0, 0);
+      state.ctx.clearRect(0, 0, pixelW, pixelH);
+    }
+    state.ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+    if (!state.startTs) state.startTs = ts;
+    const elapsed = ts - state.startTs;
+    // Scale simulation to real time so 60 Hz and 120 Hz screens match.
+    const frameScale = state.lastTs
+      ? Math.min(2, Math.max(0.25, (ts - state.lastTs) / 16.667))
+      : 1;
+    state.lastTs = ts;
+
+    // Keep the shower topped up: trickle in fresh pieces from above for the
+    // first few seconds so the fall lasts well beyond the opening pop.
+    if (elapsed < state.rainMs) {
+      state.spawnAcc += frameScale;
+      while (state.spawnAcc >= 2.5) {
+        state.spawnAcc -= 2.5;
+        state.particles.push(
+          makeConfettiParticle(state.tier, 2 + (state.spawnSeq++ % 3), cssW, cssH)
+        );
+      }
+    }
+
+    const alive = [];
+    for (let i = 0; i < state.particles.length; i++) {
+      const p = state.particles[i];
+      p.vx *= 1 - p.drag * frameScale * 0.5;
+      p.vy = Math.min(p.terminalVy, p.vy * (1 - p.drag * frameScale * 0.35) + p.gravity * frameScale);
+      // Flutter: visible horizontal sway that eases off as the piece slows.
+      p.x += (p.vx + Math.sin(elapsed * p.wobbleFreq + p.wobblePhase) * p.wobbleAmp * Math.min(1, Math.abs(p.vy) / 4)) * frameScale;
+      p.y += p.vy * frameScale;
+      p.rotation += p.spin * frameScale;
+      p.tilt += p.tiltSpeed * frameScale;
+
+      if (p.y < cssH + 60 && p.x > -80 && p.x < cssW + 80) {
+        alive.push(p);
+        drawConfettiParticle(state.ctx, p);
+      }
+    }
+    state.particles = alive;
+
+    const minDuration =
+      state.tier === "golden" ? 9500 : state.tier === "white" ? 8000 : 7500;
+    const finished = elapsed > minDuration && state.particles.length === 0;
+    if (finished) {
+      state.done = true;
+      state.ctx.setTransform(1, 0, 0, 1, 0, 0);
+      state.ctx.clearRect(0, 0, canvas.width, canvas.height);
+      canvas.hidden = true;
+      state.rafId = null;
+      return;
+    }
+    state.rafId = requestAnimationFrame(stepConfetti);
+  }
+
+  function stopConfetti() {
+    if (confetti.rafId !== null) {
+      cancelAnimationFrame(confetti.rafId);
+      confetti.rafId = null;
+    }
+    if (confetti.staticTimer !== null) {
+      clearTimeout(confetti.staticTimer);
+      confetti.staticTimer = null;
+    }
+    confetti.particles = [];
+    confetti.tier = "";
+    confetti.done = false;
+    const canvas = $("#confetti-canvas");
+    if (canvas) {
+      const ctx = canvas.getContext("2d");
+      if (ctx) {
+        ctx.setTransform(1, 0, 0, 1, 0, 0);
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+      }
+      canvas.hidden = true;
+    }
+  }
+
+  function updateResultConfetti(est) {
+    const tier = getConfettiTier(est.percentile);
+    if (!tier) {
+      stopConfetti();
+      return;
+    }
+    launchConfetti(tier, 2);
+  }
+
   function renderJeeStandingCard() {
     const card = $("#r-jee-standing-card");
     if (!card) return;
@@ -911,6 +1199,7 @@
 
     if (!isEligibleForJeePercentile(questions, resultData)) {
       card.hidden = true;
+      stopConfetti();
       return;
     }
 
@@ -956,6 +1245,10 @@
       })`;
       statusEl.classList.remove("api-synced");
     }
+
+    // Celebration is attached to the same percentile shown above — the card
+    // is a 75-question PCM mock (the only papers with a JEE percentile).
+    updateResultConfetti(est);
 
     // Cross-verify live rank via CORS-enabled Knwdle Rank API (non-blocking)
     syncLiveRankFromApi(est.percentile, currentToken);
@@ -1681,6 +1974,7 @@
     // New Test / Load Another Paper Button
     $("#btn-new-test").addEventListener("click", () => {
       stopTimer();
+      stopConfetti();
       jeeRankReqToken += 1;
       activeJeeShift = "moderate";
       paper = null;

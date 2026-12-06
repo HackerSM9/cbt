@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <title>SM9 CBT</title>
-  <link rel="stylesheet" href="style.css?v=1.2.7" />
+  <link rel="stylesheet" href="style.css?v=1.2.8" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -20,6 +20,11 @@
   </button>
 
   <div id="app">
+    <!-- RESULT CELEBRATION OVERLAY — full-viewport confetti canvas.
+         Painted above the page but below modals; hidden until a JEE mock
+         result qualifies for a celebration tier. -->
+    <canvas id="confetti-canvas" class="confetti-canvas" aria-hidden="true" hidden></canvas>
+
     <!-- LOAD SCREEN -->
     <section id="screen-load" class="screen active">
       <div class="load-shell">
@@ -487,6 +492,6 @@
     </div>
   </div>
 
-  <script src="app.js?v=1.1.5"></script>
+  <script src="app.js?v=1.2.0"></script>
 </body>
 </html>
