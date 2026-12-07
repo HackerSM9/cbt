@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <title>SM9 CBT</title>
-  <link rel="stylesheet" href="style.css?v=1.3.0" />
+  <link rel="stylesheet" href="style.css?v=1.9.0" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -60,8 +60,8 @@
           </div>
           <div id="panel-sample" class="import-panel">
             <div class="sample-box">
-              <h3>Demo JEE Main Paper</h3>
-              <p>Starts a built-in 12-question demo covering Physics, Chemistry and Mathematics with all key question types.</p>
+              <h3>JEE Mock Test (Set 1)</h3>
+              <p>Starts the 75-question Physics, Chemistry and Mathematics paper with chapter, topic and difficulty tags.</p>
               <button type="button" id="btn-load-sample" class="btn btn-secondary">Load Sample Paper</button>
             </div>
           </div>
@@ -433,7 +433,31 @@
             </div>
           </div>
 
-          <!-- Card 4: Detailed Answer Key List -->
+          <!-- Card 4: Subject-filtered performance analysis -->
+          <section class="report-card analysis-card" aria-labelledby="r-analysis-title">
+            <div class="card-head-title" id="r-analysis-title"><span class="card-icon">🧭</span> Performance Analysis</div>
+            <div class="analysis-section-heading analysis-subsection-heading">
+              <div><h3>Paper difficulty</h3><p>Question-tag distribution and suggested starting level.</p></div>
+            </div>
+            <div id="r-analysis-difficulty" class="analysis-difficulty" aria-live="polite"></div>
+            <div class="analysis-section-heading analysis-subsection-heading">
+              <div><h3>Subject-wise snapshot</h3><p>Choose a subject to see its score chart and topic insights.</p></div>
+            </div>
+            <div id="analysis-subject-tabs" class="answer-key-tabs analysis-subject-tabs" role="tablist" aria-label="Choose subject for performance analysis"></div>
+            <div id="r-analysis-subject-panel" class="analysis-subject-panel" role="tabpanel">
+              <div id="r-analysis-subjects" class="analysis-subject-grid"></div>
+              <div id="r-analysis-subject-insight" class="analysis-subject-insight" aria-live="polite"></div>
+              <div id="r-analysis-empty" class="analysis-empty" hidden>
+                This paper has no chapter or topic tags for the selected subject.
+              </div>
+              <div class="analysis-section-heading analysis-subsection-heading">
+                <div><h3>Topic insights</h3><p>Strengths and practice areas for the selected subject.</p></div>
+              </div>
+              <p class="analysis-disclaimer">Insights reflect this test only.</p>
+            </div>
+          </section>
+
+          <!-- Card 5: Detailed Answer Key List -->
           <div class="report-card">
             <div class="card-head-title"><span class="card-icon">📜</span> Answer Key</div>
             
@@ -446,10 +470,12 @@
                 <thead>
                   <tr>
                     <th>Q. No</th>
-                    <th>Q. Type</th>
-                    <th>Score Answer</th>
-                    <th>Correct</th>
-                    <th>Your Answer/Time Taken</th>
+                    <th>Chapter (Question Type)</th>
+                    <th>Topic</th>
+                    <th>Difficulty</th>
+                    <th>Score</th>
+                    <th>Correct Answer</th>
+                    <th>Your Answer / Time Taken</th>
                     <th>Details</th>
                   </tr>
                 </thead>
@@ -497,6 +523,6 @@
     </div>
   </div>
 
-  <script src="app.js?v=1.3.0"></script>
+  <script src="app.js?v=1.9.0"></script>
 </body>
 </html>

@@ -81,7 +81,21 @@ function createHarness(fetchImpl = async () => ({ ok: false })) {
       rankFromPercentileLocal, getConfettiTier, renderJeeStandingCard,
       JEE_MARKS_PERCENTILE_TABLE, JEE_SUBJECT_PERCENTILE_TABLES,
       JEE_MAIN_2026_CANDIDATES, JEE_MAIN_2026_UR_CUTOFF,
+      SAMPLE_PAPER_URL, buildTopicAnalysis, buildSubjectAnalysis, inferPaperDifficulty, renderTopicAnalysis, renderAnswerKeyTable, validatePaper,
       getActiveTier: () => confetti.tier,
+      getActiveJeeShift: () => activeJeeShift,
+      getActiveAnalysisSubject: () => activeAnalysisSubject,
+      setAnswerKeyInput(qList, responseMap, section) {
+        questions = qList;
+        responses = responseMap;
+        activeAnswerKeySubject = section;
+        resultData = {};
+      },
+      setAnalysisInput(qList, responseMap = {}) {
+        questions = qList;
+        responses = responseMap;
+      },
+      setAnalysisSubject(section) { activeAnalysisSubject = section; },
       setResult(qList, score, maxScore, shift = "moderate") {
         questions = qList;
         resultData = { totalScore: score, maxScore };
@@ -217,6 +231,166 @@ test("full-paper curve and pool-to-rank conversion retain their original results
   assert.equal(standing.percentile, 99.0350);
   assert.equal(standing.rank, Math.round((100 - 99.0350) / 100 * 1538468) + 1);
   assert.ok(standing.bestRank <= standing.rank && standing.rank <= standing.worstRank);
+});
+
+test("the built-in JEE sample is the tagged 75-question set with equal subject sections", () => {
+  const { api } = createHarness();
+  const sample = JSON.parse(fs.readFileSync(path.join(root, "samples/jee-mock-test-set-1.json"), "utf8"));
+  assert.equal(api.SAMPLE_PAPER_URL, "./samples/jee-mock-test-set-1.json");
+  const validation = api.validatePaper(sample);
+  assert.equal(validation.ok, true, validation.errors.join("; "));
+  assert.equal(sample.questions.length, 75);
+  for (const subject of ["PHYSICS", "CHEMISTRY", "MATHEMATICS"]) {
+    const subjectQuestions = sample.questions.filter((q) => q.section === subject);
+    assert.equal(subjectQuestions.length, 25, `${subject} question count`);
+    assert.ok(subjectQuestions.every((q) => q.chapter && q.topic && ["easy", "moderate", "tough"].includes(q.difficulty)));
+  }
+  assert.equal(new Set(sample.questions.map((q) => q.id)).size, 75);
+});
+
+test("the 25-question topic-analysis demo is valid v1.0 and has useful metadata coverage", () => {
+  const { api } = createHarness();
+  const sample = JSON.parse(fs.readFileSync(path.join(root, "samples/physics-topic-analysis-demo.json"), "utf8"));
+  const validation = api.validatePaper(sample);
+  assert.equal(validation.ok, true, validation.errors.join("; "));
+  assert.equal(sample.questions.length, 25);
+  assert.ok(sample.questions.every((q) => q.chapter && q.topic && ["easy", "moderate", "tough"].includes(q.difficulty)));
+  assert.equal(new Set(sample.questions.map((q) => q.number)).size, 25);
+});
+
+test("topic analysis groups tagged questions and calculates score, accuracy, skips and time", () => {
+  const { api } = createHarness();
+  const makeQ = (id, chapter, topic, answer = "A", difficulty = "moderate") => ({
+    id, section: "PHYSICS", type: "single_correct", chapter, topic, difficulty,
+    answer: { correctKeys: [answer] },
+  });
+  const qs = [
+    makeQ("a", "Electrostatics", "Electric field"),
+    makeQ("b", "Electrostatics", "Electric field"),
+    makeQ("c", "Electrostatics", "Electric field"),
+    makeQ("d", "Current Electricity", "Ohm's law"),
+    { ...makeQ("e", "Optics", "Reflection"), topic: "" }, // chapter-only metadata is supported
+  ];
+  const responses = {
+    a: { selectedKeys: ["A"], timeSpentSec: 20 },
+    b: { selectedKeys: ["B"], timeSpentSec: 30 },
+    d: { selectedKeys: ["A"], timeSpentSec: 10 },
+  };
+  const groups = api.buildTopicAnalysis(qs, responses);
+  const electric = groups.find((g) => g.topic === "Electric field");
+  assert.equal(electric.total, 3);
+  assert.equal(electric.correct, 1);
+  assert.equal(electric.incorrect, 1);
+  assert.equal(electric.unattempted, 1);
+  assert.equal(electric.accuracy, 50);
+  assert.equal(electric.score, 3);
+  assert.equal(electric.timeSpentSec, 50);
+  assert.equal(groups.find((g) => g.chapter === "Optics").accuracy, null);
+  assert.equal(api.inferPaperDifficulty(qs).level, "moderate");
+});
+
+test("subject snapshot summarizes each section and renders accessible outcome doughnut charts", () => {
+  const { api, elements } = createHarness();
+  const makeQ = (id, section) => ({
+    id, section, type: "single_correct", chapter: "Shared chapter", topic: "Shared topic",
+    difficulty: "moderate", answer: { correctKeys: ["A"] },
+  });
+  const qs = [
+    makeQ("p1", "PHYSICS"), makeQ("p2", "PHYSICS"), makeQ("p3", "PHYSICS"), makeQ("p4", "PHYSICS"),
+    makeQ("c1", "CHEMISTRY"), makeQ("c2", "CHEMISTRY"),
+    makeQ("m1", "MATHEMATICS"), makeQ("m2", "MATHEMATICS"), makeQ("m3", "MATHEMATICS"),
+  ];
+  const responses = {
+    p1: { selectedKeys: ["A"], timeSpentSec: 15 },
+    p2: { selectedKeys: ["A"], timeSpentSec: 15 },
+    p3: { selectedKeys: ["B"], timeSpentSec: 30 },
+    c1: { selectedKeys: ["A"], timeSpentSec: 10 },
+    c2: { selectedKeys: ["A"], timeSpentSec: 10 },
+    m1: { selectedKeys: ["A"], timeSpentSec: 20 },
+    m2: { selectedKeys: ["B"], timeSpentSec: 25 },
+  };
+  api.setAnalysisInput(qs, responses);
+  const subjects = api.buildSubjectAnalysis(qs, responses);
+  const physics = subjects.find((subject) => subject.section === "PHYSICS");
+  assert.equal(physics.correct, 2);
+  assert.equal(physics.incorrect, 1);
+  assert.equal(physics.unattempted, 1);
+  assert.equal(physics.accuracy, 67);
+  assert.equal(physics.score, 7);
+  api.setAnalysisSubject("PHYSICS");
+  api.renderTopicAnalysis();
+  assert.match(elements["analysis-subject-tabs"].innerHTML, /Physics/);
+  assert.match(elements["analysis-subject-tabs"].innerHTML, /Chemistry/);
+  assert.match(elements["r-analysis-subjects"].innerHTML, /aria-label="2 correct, 1 incorrect, 1 skipped"/);
+  assert.match(elements["r-analysis-subjects"].innerHTML, /--pie-correct:50\.00%/);
+  assert.match(elements["r-analysis-subject-insight"].innerHTML, /Strongest topic in this subject/);
+  assert.equal(api.getActiveAnalysisSubject(), "PHYSICS");
+  assert.doesNotMatch(elements["r-analysis-subjects"].innerHTML, /Chemistry/);
+
+  api.setAnalysisSubject("MATHEMATICS");
+  api.renderTopicAnalysis();
+  assert.match(elements["r-analysis-subjects"].innerHTML, /1 correct, 1 incorrect, 1 skipped/);
+  assert.equal(api.getActiveAnalysisSubject(), "MATHEMATICS");
+});
+
+test("question difficulty majority recommends a curve only when enough tags are present", () => {
+  const { api } = createHarness();
+  const questions = [
+    { difficulty: "tough" }, { difficulty: "Tough" }, { difficulty: "tough" },
+    { difficulty: "moderate" }, { difficulty: "easy" },
+  ];
+  assert.equal(api.inferPaperDifficulty(questions).level, "tough");
+  assert.equal(api.inferPaperDifficulty([{ difficulty: "easy" }, {}, {}, {}, {}]).level, "");
+  assert.equal(api.inferPaperDifficulty([
+    { difficulty: "easy" }, { difficulty: "easy" },
+    { difficulty: "moderate" }, { difficulty: "moderate" },
+  ]).level, "");
+});
+
+test("analysis tabs show only the selected subject and its topic insights", () => {
+  const { api, elements } = createHarness();
+  const qs = [
+    { id: "q1", section: "PHYSICS", type: "single_correct", chapter: "Mechanics", topic: "Kinematics", difficulty: "tough", answer: { correctKeys: ["A"] } },
+    { id: "q2", section: "PHYSICS", type: "single_correct", chapter: "Mechanics", topic: "Kinematics", difficulty: "tough", answer: { correctKeys: ["A"] } },
+    { id: "q3", section: "PHYSICS", type: "single_correct", chapter: "Mechanics", topic: "Newton's laws", difficulty: "tough", answer: { correctKeys: ["A"] } },
+  ];
+  api.setAnalysisInput(qs, { q1: { selectedKeys: ["A"] }, q2: { selectedKeys: ["B"] } });
+  api.renderTopicAnalysis();
+  assert.equal(api.getActiveJeeShift(), "moderate", "rendering or changing analysis tabs must not override the percentile toggle");
+  assert.match(elements["r-analysis-difficulty"].innerHTML, /Suggested level: Tough/);
+  assert.match(elements["r-analysis-subject-insight"].innerHTML, /Kinematics/);
+  assert.match(elements["r-analysis-subject-insight"].innerHTML, /Strongest topic in this subject/);
+  assert.equal(elements["r-analysis-empty"].hidden, true);
+});
+
+test("the answer key combines metadata, type, outcome, marks, answers, timing and details by subject", () => {
+  const { api, elements } = createHarness();
+  const qs = [
+    { id: "u1", number: 1, section: "PHYSICS", type: "single_correct", chapter: "Units and Measurements", topic: "Dimensional analysis", difficulty: "easy", answer: { correctKeys: ["A"] } },
+    { id: "u2", number: 2, section: "PHYSICS", type: "single_correct", chapter: "Units and Measurements", topic: "Error propagation", difficulty: "tough", answer: { correctKeys: ["B"] } },
+    { id: "u3", number: 3, section: "PHYSICS", type: "integer_numerical", chapter: "Kinematics", topic: "Vertical motion", difficulty: "moderate", answer: { value: 9, tolerance: 0 } },
+  ];
+  const responses = {
+    u1: { selectedKeys: ["A"], timeSpentSec: 42 },
+    u2: { selectedKeys: ["A"], timeSpentSec: 65 },
+  };
+  api.setAnswerKeyInput(qs, responses, "PHYSICS");
+  api.renderAnswerKeyTable();
+  const rows = elements["r-answerkey-tbody"].innerHTML;
+  assert.match(rows, /Units and Measurements<\/strong><small class="answer-key-qtype">\(Single Choice\)/);
+  assert.match(rows, /Dimensional analysis/);
+  assert.match(rows, /difficulty-tag-easy/);
+  assert.match(rows, /<strong>\+4<\/strong>/);
+  assert.match(rows, /<strong>-1<\/strong>/);
+  assert.match(rows, /<strong>0<\/strong>/);
+  const answerKeyHeaders = html.slice(html.indexOf('class="report-table answer-key-table"'), html.indexOf("</thead>", html.indexOf('class="report-table answer-key-table"')));
+  assert.doesNotMatch(answerKeyHeaders, /<th>Result<\/th>/);
+  assert.match(html, /<th>Correct Answer<\/th>/);
+  assert.match(html, /<th>Chapter \(Question Type\)<\/th>/);
+  assert.match(rows, /data-qid="u1"/);
+  assert.match(rows, /Not Answered/);
+  assert.match(rows, /42s/);
+  assert.equal((rows.match(/<tr>/g) || []).length, 3);
 });
 
 test("confetti thresholds retain the exact 90 / UR cutoff / 99 boundaries", () => {

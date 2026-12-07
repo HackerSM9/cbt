@@ -243,156 +243,8 @@
     mathematics: "Mathematics",
   });
 
-  // ─────────────────────────────────────────────────────────────
-  // Sample paper
-  // ─────────────────────────────────────────────────────────────
-  const SAMPLE_PAPER = {
-    schemaVersion: "1.0",
-    appName: "SM9 CBT",
-    exam: {
-      examId: "4050367_B PLANNING 6TH JAN 2020 Shift 2 Set 2",
-      examTitle: "JEE Main Demo Examination",
-      examPattern: "JEE_MAIN",
-      createdAt: "2026-07-27T00:00:00.000Z",
-      durationMinutes: 180,
-      sectionOrder: ["PHYSICS", "CHEMISTRY", "MATHEMATICS"],
-      markingScheme: { correct: 4, incorrect: -1, unattempted: 0 },
-    },
-    questions: [
-      {
-        id: "P1",
-        section: "PHYSICS",
-        type: "single_correct",
-        number: 1,
-        stem: "A body of mass 2 kg is moving with a velocity of 10 m/s. Its kinetic energy is:",
-        options: [
-          { key: "A", text: "50 J" },
-          { key: "B", text: "100 J" },
-          { key: "C", text: "200 J" },
-          { key: "D", text: "20 J" },
-        ],
-        answer: { correctKeys: ["B"] },
-        explanation: "K.E. = (1/2)mv² = (1/2)×2×100 = 100 J.",
-        marks: { correct: 4, incorrect: -1 },
-      },
-      {
-        id: "P2",
-        section: "PHYSICS",
-        type: "multiple_correct",
-        number: 2,
-        stem: "Which of the following are units of energy? (Select all that apply)",
-        options: [
-          { key: "A", text: "Joule" },
-          { key: "B", text: "Newton-metre" },
-          { key: "C", text: "Watt" },
-          { key: "D", text: "Electron-volt" },
-        ],
-        answer: { correctKeys: ["A", "B", "D"] },
-        explanation: "Watt is power. Joule, Newton-metre and eV are energy units.",
-        marks: { correct: 4, incorrect: -1 },
-      },
-      {
-        id: "P3",
-        section: "PHYSICS",
-        type: "integer_numerical",
-        number: 3,
-        stem: "The dimensional formula of force is [Mᵃ Lᵇ Tᶜ]. The value of a + b + |c| is:",
-        options: [],
-        answer: { value: 4, tolerance: 0 },
-        explanation: "Force = [MLT⁻²] ⇒ a=1, b=1, c=−2 ⇒ 1+1+2 = 4.",
-        marks: { correct: 4, incorrect: -1 },
-      },
-
-      {
-        id: "C1",
-        section: "CHEMISTRY",
-        type: "single_correct",
-        number: 4,
-        stem: "The oxidation number of Cr in K₂Cr₂O₇ is:",
-        options: [
-          { key: "A", text: "+3" },
-          { key: "B", text: "+6" },
-          { key: "C", text: "+7" },
-          { key: "D", text: "+2" },
-        ],
-        answer: { correctKeys: ["B"] },
-        explanation: "2(+1) + 2(x) + 7(−2) = 0 ⇒ x = +6.",
-        marks: { correct: 4, incorrect: -1 },
-      },
-      {
-        id: "C2",
-        section: "CHEMISTRY",
-        type: "multiple_correct",
-        number: 5,
-        stem: "Which of the following are colligative properties?",
-        options: [
-          { key: "A", text: "Relative lowering of vapour pressure" },
-          { key: "B", text: "Elevation in boiling point" },
-          { key: "C", text: "Depression in freezing point" },
-          { key: "D", text: "Optical activity" },
-        ],
-        answer: { correctKeys: ["A", "B", "C"] },
-        explanation: "Optical activity is an intrinsic property, not colligative.",
-        marks: { correct: 4, incorrect: -1 },
-      },
-      {
-        id: "C3",
-        section: "CHEMISTRY",
-        type: "integer_numerical",
-        number: 6,
-        stem: "The number of moles of oxygen atoms in 88 g of CO₂ is: (Atomic mass C=12, O=16)",
-        options: [],
-        answer: { value: 4, tolerance: 0 },
-        explanation: "88g / 44g/mol = 2 moles CO₂ ⇒ 4 moles O atoms.",
-        marks: { correct: 4, incorrect: -1 },
-      },
-
-      {
-        id: "M1",
-        section: "MATHEMATICS",
-        type: "single_correct",
-        number: 7,
-        stem: "If A = {1, 2, 3} and B = {2, 3, 4}, then n(A ∪ B) equals:",
-        options: [
-          { key: "A", text: "3" },
-          { key: "B", text: "4" },
-          { key: "C", text: "5" },
-          { key: "D", text: "6" },
-        ],
-        answer: { correctKeys: ["B"] },
-        explanation: "A ∪ B = {1,2,3,4} ⇒ size is 4.",
-        marks: { correct: 4, incorrect: -1 },
-      },
-      {
-        id: "M2",
-        section: "MATHEMATICS",
-        type: "multiple_correct",
-        number: 8,
-        stem: "Which of the following numbers are prime?",
-        options: [
-          { key: "A", text: "17" },
-          { key: "B", text: "21" },
-          { key: "C", text: "29" },
-          { key: "D", text: "33" },
-        ],
-        answer: { correctKeys: ["A", "C"] },
-        explanation: "17 and 29 are prime numbers.",
-        marks: { correct: 4, incorrect: -1 },
-      },
-      {
-        id: "M3",
-        section: "MATHEMATICS",
-        type: "integer_numerical",
-        number: 9,
-        stem: "The value of ∫₀¹ 2x dx is:",
-        options: [],
-        answer: { value: 1, tolerance: 0 },
-        explanation: "∫₀¹ 2x dx = [x²]₀¹ = 1.",
-        marks: { correct: 4, incorrect: -1 },
-      },
-
-    ],
-  };
+  // The sample is kept as one canonical, tagged JSON file and loaded on demand.
+  const SAMPLE_PAPER_URL = "./samples/jee-mock-test-set-1.json";
 
   // ─────────────────────────────────────────────────────────────
   // State
@@ -417,6 +269,7 @@
   let resultData = null;
   let pendingJsonText = "";
   let activeAnswerKeySubject = "";
+  let activeAnalysisSubject = "";
   let activeJeeShift = "moderate";
   let jeeRankReqToken = 0;
   // Standing-card mode for the current result: { kind: "full" } or
@@ -1741,7 +1594,8 @@
     examEndedAt = new Date().toISOString();
     if (!examStartedAt) examStartedAt = examEndedAt;
     resultData = computeResults();
-    activeJeeShift = "moderate";
+    activeJeeShift = inferPaperDifficulty(questions).level || "moderate";
+    activeAnalysisSubject = "";
     phase = "result";
     renderResultDashboard();
     if (!fromTimeUp) {
@@ -1751,12 +1605,189 @@
   }
 
   // ─────────────────────────────────────────────────────────────
+  // Optional metadata-based performance analysis
+  // ─────────────────────────────────────────────────────────────
+  function normalizeDifficulty(value) {
+    const level = String(value || "").trim().toLowerCase();
+    return ["easy", "moderate", "tough"].includes(level) ? level : "";
+  }
+
+  function inferPaperDifficulty(questionList = questions) {
+    const counts = { easy: 0, moderate: 0, tough: 0 };
+    questionList.forEach((q) => {
+      const level = normalizeDifficulty(q?.difficulty);
+      if (level) counts[level]++;
+    });
+    const taggedCount = counts.easy + counts.moderate + counts.tough;
+    const total = questionList.length;
+    const top = Object.entries(counts).sort((a, b) => b[1] - a[1]);
+    const hasEnoughTags = total > 0 && taggedCount >= Math.ceil(total * 0.6);
+    const isClearMajority = taggedCount > 0 && top[0][1] > top[1][1] && top[0][1] / taggedCount >= 0.5;
+    return {
+      counts,
+      taggedCount,
+      total,
+      level: hasEnoughTags && isClearMajority ? top[0][0] : "",
+    };
+  }
+
+  function buildTopicAnalysis(questionList = questions, responseMap = responses) {
+    const groups = new Map();
+    questionList.forEach((q) => {
+      const chapter = String(q?.chapter || "").trim();
+      const topic = String(q?.topic || "").trim();
+      if (!chapter && !topic) return;
+      const key = JSON.stringify([chapter, topic]);
+      if (!groups.has(key)) {
+        groups.set(key, {
+          chapter,
+          topic,
+          total: 0,
+          correct: 0,
+          incorrect: 0,
+          unattempted: 0,
+          score: 0,
+          timeSpentSec: 0,
+        });
+      }
+      const group = groups.get(key);
+      const resp = responseMap[q.id] || {};
+      const graded = gradeQuestion(q, resp);
+      group.total++;
+      group[graded.status]++;
+      group.score += graded.marks;
+      group.timeSpentSec += Number(resp.timeSpentSec) || 0;
+    });
+
+    return [...groups.values()].map((group) => {
+      const attempted = group.correct + group.incorrect;
+      return {
+        ...group,
+        attempted,
+        accuracy: attempted ? Math.round(group.correct / attempted * 100) : null,
+        max: group.total * MARKING.correct,
+      };
+    }).sort((a, b) => (a.chapter || a.topic).localeCompare(b.chapter || b.topic) || a.topic.localeCompare(b.topic));
+  }
+
+  function buildSubjectAnalysis(questionList = questions, responseMap = responses) {
+    const groups = new Map();
+    questionList.forEach((q) => {
+      const section = String(q?.section || "Other");
+      if (!groups.has(section)) {
+        groups.set(section, { section, total: 0, correct: 0, incorrect: 0, unattempted: 0, score: 0, timeSpentSec: 0 });
+      }
+      const group = groups.get(section);
+      const resp = responseMap[q.id] || {};
+      const graded = gradeQuestion(q, resp);
+      group.total++;
+      group[graded.status]++;
+      group.score += graded.marks;
+      group.timeSpentSec += Number(resp.timeSpentSec) || 0;
+    });
+    const order = resultData?.sectionOrder || [];
+    return [...groups.values()].map((group) => {
+      const attempted = group.correct + group.incorrect;
+      return { ...group, attempted, accuracy: attempted ? Math.round(group.correct / attempted * 100) : null, max: group.total * MARKING.correct };
+    }).sort((a, b) => {
+      const ia = order.indexOf(a.section);
+      const ib = order.indexOf(b.section);
+      if (ia !== -1 || ib !== -1) return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib);
+      return a.section.localeCompare(b.section);
+    });
+  }
+
+  function renderTopicAnalysis() {
+    const tabsHost = $("#analysis-subject-tabs");
+    const panel = $("#r-analysis-subject-panel");
+    const subjectsHost = $("#r-analysis-subjects");
+    const subjectInsightHost = $("#r-analysis-subject-insight");
+    const difficultyHost = $("#r-analysis-difficulty");
+    const emptyHost = $("#r-analysis-empty");
+    if (!tabsHost || !panel || !subjectsHost || !subjectInsightHost || !difficultyHost || !emptyHost) return;
+
+    const difficulty = inferPaperDifficulty(questions);
+    const hasDifficultyTags = difficulty.taggedCount > 0;
+    const taggedPct = difficulty.total ? Math.round(difficulty.taggedCount / difficulty.total * 100) : 0;
+    const recommended = difficulty.level ? difficulty.level[0].toUpperCase() + difficulty.level.slice(1) : "Mixed / not enough tags";
+    difficultyHost.innerHTML = hasDifficultyTags
+      ? `<div class="analysis-difficulty-head"><strong>Paper difficulty from question tags</strong><span class="analysis-recommendation">Suggested level: ${escapeHtml(recommended)}</span></div>
+         <div class="analysis-difficulty-bars" aria-label="Question difficulty mix">
+           ${["easy", "moderate", "tough"].map((level) => {
+             const count = difficulty.counts[level];
+             const pct = difficulty.taggedCount ? Math.round(count / difficulty.taggedCount * 100) : 0;
+             return `<div class="analysis-difficulty-row"><span>${level[0].toUpperCase() + level.slice(1)}</span><div class="analysis-bar"><i class="difficulty-${level}" style="width:${pct}%"></i></div><strong>${count}</strong></div>`;
+           }).join("")}
+         </div><small>${difficulty.taggedCount} of ${difficulty.total} questions tagged (${taggedPct}%). A clear majority sets the initial percentile curve; you can change it above.</small>`
+      : `<div class="analysis-difficulty-head"><strong>Paper difficulty</strong><span class="analysis-recommendation">Moderate default</span></div><small>No usable difficulty tags yet. The percentile curve remains at Moderate.</small>`;
+
+    const subjects = buildSubjectAnalysis(questions, responses);
+    const formatSectionLabel = (section) => String(section).replace(/[_-]+/g, " ").replace(/\s+/g, " ").trim().toLowerCase()
+      .replace(/\b\w/g, (char) => char.toUpperCase());
+    if (!subjects.some((subject) => subject.section === activeAnalysisSubject)) {
+      activeAnalysisSubject = subjects[0]?.section || "";
+    }
+    activeAnswerKeySubject = activeAnalysisSubject;
+    tabsHost.innerHTML = subjects.map((subject, index) => {
+      const selected = subject.section === activeAnalysisSubject;
+      return `<button type="button" id="analysis-subject-tab-${index}" class="ak-tab analysis-tab ${selected ? "active" : ""}" role="tab" aria-selected="${selected}" aria-controls="r-analysis-subject-panel" data-subject="${escapeHtml(subject.section)}">${escapeHtml(formatSectionLabel(subject.section))}</button>`;
+    }).join("");
+
+    const activeSubject = subjects.find((subject) => subject.section === activeAnalysisSubject);
+    const activeTabIndex = subjects.findIndex((subject) => subject.section === activeAnalysisSubject);
+    if (activeTabIndex >= 0) panel.setAttribute("aria-labelledby", `analysis-subject-tab-${activeTabIndex}`);
+
+    if (activeSubject) {
+      const total = activeSubject.total || 1;
+      const correctStop = (activeSubject.correct / total * 100).toFixed(2);
+      const incorrectStop = ((activeSubject.correct + activeSubject.incorrect) / total * 100).toFixed(2);
+      const label = formatSectionLabel(activeSubject.section);
+      const accuracy = activeSubject.accuracy == null ? "—" : `${activeSubject.accuracy}%`;
+      const attemptedLabel = activeSubject.attempted ? `${activeSubject.correct}/${activeSubject.attempted} correct` : "No attempts yet";
+      const ariaLabel = `${activeSubject.correct} correct, ${activeSubject.incorrect} incorrect, ${activeSubject.unattempted} skipped`;
+      subjectsHost.innerHTML = `<article class="analysis-subject-card">
+        <div class="analysis-subject-top"><div><span class="analysis-subject-eyebrow">SELECTED SUBJECT</span><h4>${escapeHtml(label)}</h4></div><span class="analysis-subject-score">${activeSubject.score}<small> / ${activeSubject.max}</small></span></div>
+        <div class="analysis-subject-main">
+          <div class="analysis-pie" role="img" aria-label="${escapeHtml(ariaLabel)}" style="--pie-correct:${correctStop}%;--pie-incorrect:${incorrectStop}%"><div><strong>${activeSubject.total}</strong><span>questions</span></div></div>
+          <div class="analysis-subject-metrics"><strong>${accuracy}</strong><span>accuracy</span><small>${attemptedLabel}</small><div class="analysis-accuracy-track"><i style="width:${activeSubject.accuracy == null ? 0 : activeSubject.accuracy}%"></i></div></div>
+        </div>
+        <div class="analysis-pie-legend"><span><i class="legend-correct"></i>Correct <b>${activeSubject.correct}</b></span><span><i class="legend-incorrect"></i>Incorrect <b>${activeSubject.incorrect}</b></span><span><i class="legend-skipped"></i>Skipped <b>${activeSubject.unattempted}</b></span></div>
+        <div class="analysis-subject-foot"><span>Time spent</span><strong>${formatSecsToMinSec(activeSubject.timeSpentSec)}</strong></div>
+      </article>`;
+
+      const subjectTopicGroups = buildTopicAnalysis(
+        questions.filter((question) => question.section === activeAnalysisSubject),
+        responses,
+      );
+      emptyHost.hidden = subjectTopicGroups.length > 0;
+      const attemptedTopics = subjectTopicGroups.filter((group) => group.attempted > 0);
+      const strongestTopic = attemptedTopics.slice().sort((a, b) => b.accuracy - a.accuracy)[0];
+      const focusTopic = subjectTopicGroups.filter((group) => group.attempted > 0 || group.unattempted > 0)
+        .slice().sort((a, b) => (a.attempted ? a.accuracy : 0) - (b.attempted ? b.accuracy : 0) || b.unattempted - a.unattempted)[0];
+      const topicCallout = (title, group, kind) => {
+        const labelText = group ? [group.chapter, group.topic].filter(Boolean).join(" · ") : "No tagged results yet";
+        const subText = group ? (group.accuracy == null ? `${group.unattempted} skipped` : `${group.accuracy}% accuracy · ${group.correct}/${group.total} correct`) : "Answer tagged questions to see insights";
+        return `<div class="analysis-insight ${kind}"><span>${title}</span><strong>${escapeHtml(labelText)}</strong><small>${escapeHtml(subText)}</small></div>`;
+      };
+      subjectInsightHost.innerHTML = `${topicCallout("Strongest topic in this subject", strongestTopic, "is-strength")}${topicCallout("Practice next in this subject", focusTopic, "is-focus")}`;
+    } else {
+      subjectsHost.innerHTML = "";
+      subjectInsightHost.innerHTML = "";
+      emptyHost.hidden = false;
+    }
+
+  }
+
+  // ─────────────────────────────────────────────────────────────
   // Render Result Dashboard & Answer Key
   // ─────────────────────────────────────────────────────────────
   function renderResultDashboard() {
     if (!resultData || !paper) return;
 
     $("#report-exam-title-head").textContent = paper.exam.examTitle || "JEE MAIN TEST_DEMO";
+
+    // Metadata analysis sets the suggested difficulty before the standing card renders.
+    renderTopicAnalysis();
 
     // Card 0: percentile & rank for 75Q PCM mocks and 25Q subject tests
     renderJeeStandingCard();
@@ -1837,31 +1868,31 @@
     tbody.innerHTML = subQuestions
       .map((q) => {
         const resp = responses[q.id] || {};
-        const g = gradeQuestion(q, resp);
-        const correctStr = q.type === "integer_numerical" ? q.answer.value : (q.answer.correctKeys || []).join(", ");
-        
-        let userAnsStr = "Not Answered";
-        if (isAnswerSaved(q, resp)) {
-          userAnsStr = q.type === "integer_numerical" ? resp.numerical : (resp.selectedKeys || []).join(", ");
-        }
-
-        const scoreClass = g.marks > 0 ? "txt-green" : g.marks < 0 ? "txt-red" : "";
-        const scoreBadge = `<span class="${scoreClass}"><strong>${g.marks > 0 ? '+' + g.marks : g.marks}</strong></span>`;
+        const graded = gradeQuestion(q, resp);
+        const correctAnswer = q.type === "integer_numerical"
+          ? String(q.answer.value)
+          : (q.answer.correctKeys || []).join(", ");
+        const userAnswer = isAnswerSaved(q, resp)
+          ? (q.type === "integer_numerical" ? String(resp.numerical) : (resp.selectedKeys || []).join(", "))
+          : "Not Answered";
+        const difficulty = normalizeDifficulty(q.difficulty);
+        const typeLabel = String(TYPE_LABELS[q.type] || q.type).toLowerCase().replace(/\b\w/g, (char) => char.toUpperCase());
+        const chapter = String(q.chapter || "—");
+        const score = graded.marks > 0 ? `+${graded.marks}` : String(graded.marks);
+        const scoreClass = graded.marks > 0 ? "txt-green" : graded.marks < 0 ? "txt-red" : "";
 
         return `<tr>
-          <td>${q.number}</td>
-          <td>${TYPE_LABELS[q.type] || q.type}</td>
-          <td>${scoreBadge}</td>
-          <td><strong class="txt-green">${escapeHtml(correctStr)}</strong></td>
+          <td><strong>${escapeHtml(String(q.number ?? "—"))}</strong></td>
+          <td><strong>${escapeHtml(chapter)}</strong><small class="answer-key-qtype">(${escapeHtml(typeLabel)})</small></td>
+          <td>${escapeHtml(String(q.topic || "—"))}</td>
+          <td>${difficulty ? `<span class="analysis-difficulty-tag difficulty-tag-${difficulty}">${difficulty[0].toUpperCase() + difficulty.slice(1)}</span>` : "—"}</td>
+          <td><span class="${scoreClass}"><strong>${score}</strong></span></td>
+          <td><strong class="txt-green">${escapeHtml(correctAnswer)}</strong></td>
           <td>
-            <span class="${g.status === 'correct' ? 'txt-green' : g.status === 'incorrect' ? 'txt-red' : ''}">${escapeHtml(userAnsStr)}</span>
-            <span style="color:#8b949e; font-size:11px; margin-left:6px;">(${formatSecsToMinSec(resp.timeSpentSec)})</span>
+            <span class="${graded.status === "correct" ? "txt-green" : graded.status === "incorrect" ? "txt-red" : ""}">${escapeHtml(userAnswer)}</span>
+            <small class="ak-time">${formatSecsToMinSec(resp.timeSpentSec || 0)}</small>
           </td>
-          <td>
-            <button type="button" class="btn-view-detail" data-qid="${q.id}">
-              👁 View
-            </button>
-          </td>
+          <td><button type="button" class="btn-view-detail" data-qid="${escapeHtml(String(q.id))}">👁 View</button></td>
         </tr>`;
       })
       .join("");
@@ -1966,30 +1997,40 @@
       reader.readAsText(file);
     });
 
-    // Load Sample Paper Button — starts the built-in demo paper directly,
-    // exactly like Start Examination. The sample JSON is never written into
-    // the paste editor, so the paper structure/answers are not exposed.
-    $("#btn-load-sample").addEventListener("click", () => {
-      const result = validatePaper(SAMPLE_PAPER);
-      if (!result.ok) {
-        const msg = $("#validation-msg");
+    // Load the canonical 75-question tagged JEE paper directly from this app.
+    // The JSON remains outside the paste editor and is fetched same-origin.
+    $("#btn-load-sample").addEventListener("click", async (event) => {
+      const button = event.currentTarget;
+      const msg = $("#validation-msg");
+      button.disabled = true;
+      button.textContent = "Loading sample paper…";
+      msg.hidden = true;
+      try {
+        const response = await fetch(new URL(SAMPLE_PAPER_URL, document.baseURI));
+        if (!response.ok) throw new Error(`Could not load sample paper (HTTP ${response.status}).`);
+        const sample = await response.json();
+        const result = validatePaper(sample);
+        if (!result.ok) throw new Error(result.errors[0]);
+
+        // Clear any previously pasted/uploaded JSON so the sample starts fresh.
+        $("#json-input").value = "";
+        pendingJsonText = "";
+        preparePaper(result.data);
+        $("#instr-exam-title-text").textContent = result.data.exam.examTitle;
+        $("#instr-duration-text").textContent = result.data.exam.durationMinutes || 180;
+        $("#agree-check").checked = false;
+        $("#btn-begin-exam").disabled = true;
+        showScreen("screen-instructions");
+        // Enter fullscreen (must be triggered from user gesture)
+        ensureFullscreenForScreen("instructions");
+      } catch (error) {
         msg.hidden = false;
         msg.className = "validation-msg err";
-        msg.textContent = `Sample paper error: ${result.errors[0]}`;
-        return;
+        msg.textContent = `Sample paper error: ${error.message || "Unable to load the file."}`;
+      } finally {
+        button.disabled = false;
+        button.textContent = "Load Sample Paper";
       }
-      // Clear any previously pasted/uploaded JSON so the sample starts fresh.
-      $("#json-input").value = "";
-      pendingJsonText = "";
-      $("#validation-msg").hidden = true;
-      preparePaper(result.data);
-      $("#instr-exam-title-text").textContent = result.data.exam.examTitle;
-      $("#instr-duration-text").textContent = result.data.exam.durationMinutes || 180;
-      $("#agree-check").checked = false;
-      $("#btn-begin-exam").disabled = true;
-      showScreen("screen-instructions");
-      // Enter fullscreen (must be triggered from user gesture)
-      ensureFullscreenForScreen("instructions");
     });
 
     // Validate JSON Button
@@ -2144,14 +2185,29 @@
       renderResultDashboard();
     });
 
+    // Performance Analysis subject tabs — render only the selected subject.
+    $("#analysis-subject-tabs").addEventListener("click", (e) => {
+      const tab = e.target.closest(".analysis-tab");
+      if (!tab || !tab.dataset.subject) return;
+      activeAnalysisSubject = tab.dataset.subject;
+      activeAnswerKeySubject = activeAnalysisSubject;
+      renderTopicAnalysis();
+      $$("#answer-key-subject-tabs .ak-tab").forEach((button) => {
+        button.classList.toggle("active", button.dataset.subject === activeAnswerKeySubject);
+      });
+      renderAnswerKeyTable();
+    });
+
     // Answer Key Subject Tabs
     $("#answer-key-subject-tabs").addEventListener("click", (e) => {
       const tab = e.target.closest(".ak-tab");
       if (!tab) return;
       activeAnswerKeySubject = tab.dataset.subject;
+      activeAnalysisSubject = activeAnswerKeySubject;
       $$("#answer-key-subject-tabs .ak-tab").forEach((btn) => {
         btn.classList.toggle("active", btn.dataset.subject === activeAnswerKeySubject);
       });
+      renderTopicAnalysis();
       renderAnswerKeyTable();
     });
 
