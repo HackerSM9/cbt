@@ -1,0 +1,2603 @@
+{
+  "schemaVersion": "1.0",
+  "appName": "SM9 CBT",
+  "exam": {
+    "examId": "JEE_MOCK_SET_1_DPP_PYQ_MIXED",
+    "examTitle": "JEE Mock Test (Set 1) - DPP + PYQs Mixed",
+    "examPattern": "JEE_MAIN",
+    "createdAt": "2026-12-07T09:00:00Z",
+    "durationMinutes": 180,
+    "sectionOrder": [
+      "PHYSICS",
+      "CHEMISTRY",
+      "MATHEMATICS"
+    ],
+    "markingScheme": {
+      "correct": 4,
+      "incorrect": -1,
+      "unattempted": 0
+    }
+  },
+  "questions": [
+    {
+      "id": "P1",
+      "section": "PHYSICS",
+      "type": "single_correct",
+      "number": 1,
+      "stem": "The dimensional formula of electrical resistance is",
+      "options": [
+        {
+          "key": "A",
+          "text": "ML²T⁻²"
+        },
+        {
+          "key": "B",
+          "text": "ML²T⁻¹I⁻¹"
+        },
+        {
+          "key": "C",
+          "text": "ML²T⁻³I⁻²"
+        },
+        {
+          "key": "D",
+          "text": "ML²T⁻³I⁻¹"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "C"
+        ]
+      },
+      "explanation": "The correct answer is (C) ML²T⁻³I⁻².\n\nStep-by-Step Solution\n\n1. Write the defining relation\nResistance is the ratio of potential difference to current.\nR = V / I\nSo we first need the dimensions of V.\n\n2. Dimensions of potential difference\nPotential is work done per unit charge, and charge = current × time.\nV = W / q\n[V] = ML²T⁻² / (I·T)\n[V] = ML²T⁻³I⁻¹\n\n3. Divide by current\nDivide [V] by [I] to get [R].\n[R] = ML²T⁻³I⁻¹ / I\n[R] = ML²T⁻³I⁻²",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Units and Measurements",
+      "topic": "Dimensional formula of resistance",
+      "difficulty": "easy"
+    },
+    {
+      "id": "P2",
+      "section": "PHYSICS",
+      "type": "single_correct",
+      "number": 2,
+      "stem": "A metal wire has mass (0.4 ± 0.002) g, radius (0.3 ± 0.001) mm and length (5 ± 0.02) cm. The maximum possible percentage error in the measurement of its density is nearly",
+      "options": [
+        {
+          "key": "A",
+          "text": "1.4%"
+        },
+        {
+          "key": "B",
+          "text": "1.2%"
+        },
+        {
+          "key": "C",
+          "text": "1.3%"
+        },
+        {
+          "key": "D",
+          "text": "1.6%"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "D"
+        ]
+      },
+      "explanation": "The correct answer is (D) 1.6%.\n\nStep-by-Step Solution\n\n1. Write the density formula\nDensity = mass / volume, with volume of a cylinder πr²l.\nρ = m / (π r² l)\nErrors add in the maximum-error method.\n\n2. Maximum fractional error\nPowers multiply the relative error of that quantity.\nΔρ/ρ = Δm/m + 2(Δr/r) + Δl/l\n= 0.002/0.4 + 2(0.001/0.3) + 0.02/5\n\n3. Evaluate\nConvert each term to percent and add.\n0.5% + 0.667% + 0.4%\nΔρ/ρ ≈ 1.57% ≈ 1.6%",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Units and Measurements",
+      "topic": "Propagation of measurement errors",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "P3",
+      "section": "PHYSICS",
+      "type": "single_correct",
+      "number": 3,
+      "stem": "The Stefan–Boltzmann constant σ can be written as σ = hᵅ k_B^β c^γ, where h is Planck's constant, k_B is Boltzmann's constant and c is the speed of light. Then",
+      "options": [
+        {
+          "key": "A",
+          "text": "α = 3, β = 4, γ = −3"
+        },
+        {
+          "key": "B",
+          "text": "α = 3, β = −4, γ = 2"
+        },
+        {
+          "key": "C",
+          "text": "α = −3, β = 4, γ = −2"
+        },
+        {
+          "key": "D",
+          "text": "α = 2, β = −3, γ = −1"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "C"
+        ]
+      },
+      "explanation": "The correct answer is (C) α = −3, β = 4, γ = −2.\n\nStep-by-Step Solution\n\n1. Dimensions of each constant\nσ has unit W m⁻² K⁻⁴; write all in M, L, T, K.\n[σ] = MT⁻³K⁻⁴\n[h] = ML²T⁻¹, [k_B] = ML²T⁻²K⁻¹, [c] = LT⁻¹\nNow equate powers on both sides.\n\n2. Equate powers of K and M\nOnly k_B carries K; M comes from h and k_B.\nK: β = 4\nM: α + β = 1\n⇒ α = −3\n\n3. Equate powers of L and verify T\nUse L to get γ, then check T for consistency.\nL: 2α + 2β + γ = 0 ⇒ −6 + 8 + γ = 0\nT check: −α − 2β − γ = 3 − 8 + 2\nγ = −2 and T-power = −3 ✓",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Units and Measurements",
+      "topic": "Dimensional analysis with physical constants",
+      "difficulty": "tough"
+    },
+    {
+      "id": "P4",
+      "section": "PHYSICS",
+      "type": "single_correct",
+      "number": 4,
+      "stem": "A balloon is rising vertically up with a velocity of 29 m s⁻¹. A stone is dropped from it and it reaches the ground in 10 s. The height of the balloon when the stone was dropped was (g = 9.8 m s⁻²)",
+      "options": [
+        {
+          "key": "A",
+          "text": "100 m"
+        },
+        {
+          "key": "B",
+          "text": "200 m"
+        },
+        {
+          "key": "C",
+          "text": "400 m"
+        },
+        {
+          "key": "D",
+          "text": "150 m"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "B"
+        ]
+      },
+      "explanation": "The correct answer is (B) 200 m.\n\nStep-by-Step Solution\n\n1. Set up the motion\nThe stone starts with the balloon's upward velocity; take up as positive and displacement = −h.\ns = ut + ½at²\nu = +29 m/s, a = −9.8 m/s², t = 10 s\n\n2. Substitute\nPut the values in the displacement equation.\n−h = 29(10) − ½(9.8)(10)²\n−h = 290 − 490\n\n3. Solve\nRemove the negative sign.\n−h = −200\nh = 200 m",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Kinematics",
+      "topic": "Vertical motion under gravity",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "P5",
+      "section": "PHYSICS",
+      "type": "single_correct",
+      "number": 5,
+      "stem": "A car accelerates from rest at a constant rate α for some time and then decelerates at a constant rate β to come to rest. If the total time elapsed is t, the total distance travelled is",
+      "options": [
+        {
+          "key": "A",
+          "text": "αβt²/(α + β)"
+        },
+        {
+          "key": "B",
+          "text": "αβt²/[2(α + β)]"
+        },
+        {
+          "key": "C",
+          "text": "(α + β)t²/(2αβ)"
+        },
+        {
+          "key": "D",
+          "text": "αβt²/[4(α + β)]"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "B"
+        ]
+      },
+      "explanation": "The correct answer is (B) αβt²/[2(α + β)].\n\nStep-by-Step Solution\n\n1. Use a velocity–time graph\nThe graph is a triangle with base t and peak v_max.\nv_max = αt₁ = βt₂\nt₁ + t₂ = t\n⇒ t₁ = βt/(α + β)\n\n2. Find the peak velocity\nSubstitute t₁ into v_max = αt₁.\nv_max = αβt/(α + β)\nDistance = area of triangle\n\n3. Area of triangle\nDistance = ½ × base × height.\nS = ½ × t × v_max\nS = αβt²/[2(α + β)]",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Kinematics",
+      "topic": "Piecewise acceleration and velocity-time graph",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "P6",
+      "section": "PHYSICS",
+      "type": "single_correct",
+      "number": 6,
+      "stem": "A particle moving in a straight line has a retardation 3v^(2/3), where v is its instantaneous speed. If its initial speed is 8 m/s, the distance it travels before stopping is",
+      "options": [
+        {
+          "key": "A",
+          "text": "2 m"
+        },
+        {
+          "key": "B",
+          "text": "4 m"
+        },
+        {
+          "key": "C",
+          "text": "6 m"
+        },
+        {
+          "key": "D",
+          "text": "8 m"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "B"
+        ]
+      },
+      "explanation": "The correct answer is (B) 4 m.\n\nStep-by-Step Solution\n\n1. Write retardation using v dv/dx\nExpress acceleration in terms of position.\na = v dv/dx = −3v^(2/3)\nSeparate the variables.\n\n2. Separate and integrate\nMove v-terms to one side and integrate from 8 to 0.\n∫ v^(1/3) dv = −3 ∫ dx\n(3/4)[v^(4/3)] from 8 to 0 = −3x\n−(3/4)(8^(4/3)) = −3x\n\n3. Evaluate\n8^(4/3) = 16.\n−(3/4)(16) = −3x\nx = 4 m",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Kinematics",
+      "topic": "Variable acceleration and distance using v dv/dx",
+      "difficulty": "tough"
+    },
+    {
+      "id": "P7",
+      "section": "PHYSICS",
+      "type": "single_correct",
+      "number": 7,
+      "stem": "A projectile is fired such that its horizontal range is twice its maximum height. The angle of projection is",
+      "options": [
+        {
+          "key": "A",
+          "text": "tan⁻¹(1/2)"
+        },
+        {
+          "key": "B",
+          "text": "tan⁻¹(2)"
+        },
+        {
+          "key": "C",
+          "text": "tan⁻¹(4)"
+        },
+        {
+          "key": "D",
+          "text": "45°"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "B"
+        ]
+      },
+      "explanation": "The correct answer is (B) tan⁻¹(2).\n\nStep-by-Step Solution\n\n1. Write R and H\nStandard projectile formulas.\nR = u² sin2θ / g\nH = u² sin²θ / 2g\nTake the ratio R/H.\n\n2. Ratio\nSimplify R/H.\nR/H = (2 sinθ cosθ)/(sin²θ/2) = 4 cotθ\nGiven R = 2H ⇒ 4 cotθ = 2\n\n3. Solve\ncotθ = 1/2.\ntanθ = 2\nθ = tan⁻¹(2)",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Kinematics",
+      "topic": "Projectile range and maximum height",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "P8",
+      "section": "PHYSICS",
+      "type": "single_correct",
+      "number": 8,
+      "stem": "Four persons K, L, M, N are initially at the four corners of a square of side d. Each person moves with uniform speed v such that K always moves directly towards L, L towards M, M towards N and N towards K. The four persons will meet after a time",
+      "options": [
+        {
+          "key": "A",
+          "text": "d/v"
+        },
+        {
+          "key": "B",
+          "text": "√2 d/v"
+        },
+        {
+          "key": "C",
+          "text": "2d/v"
+        },
+        {
+          "key": "D",
+          "text": "They will never meet"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "A"
+        ]
+      },
+      "explanation": "The correct answer is (A) d/v.\n\nStep-by-Step Solution\n\n1. Find the distance to the centre\nAll four converge to the centre of the square.\nDistance to centre = d/√2\nVelocity component toward the centre is needed.\n\n2. Approach speed toward the centre\nEach velocity makes 45° with the line to the centre.\nv_radial = v cos45° = v/√2\nThis stays constant by symmetry.\n\n3. Time\nTime = distance / radial speed.\nt = (d/√2) / (v/√2)\nt = d/v",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Kinematics",
+      "topic": "Relative motion and pursuit",
+      "difficulty": "tough"
+    },
+    {
+      "id": "P9",
+      "section": "PHYSICS",
+      "type": "single_correct",
+      "number": 9,
+      "stem": "A particle is projected from the surface of the Earth with speed 5 m s⁻¹ at an angle θ with the horizontal. Another particle is projected on a different planet with speed 3 m s⁻¹ at the same angle and follows an identical trajectory. The acceleration due to gravity on that planet is (g on Earth = 9.8 m s⁻²)",
+      "options": [
+        {
+          "key": "A",
+          "text": "16.3 m s⁻²"
+        },
+        {
+          "key": "B",
+          "text": "1.8 m s⁻²"
+        },
+        {
+          "key": "C",
+          "text": "3.5 m s⁻²"
+        },
+        {
+          "key": "D",
+          "text": "5.9 m s⁻²"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "C"
+        ]
+      },
+      "explanation": "The correct answer is (C) 3.5 m s⁻².\n\nStep-by-Step Solution\n\n1. Write the trajectory equation\nIdentical trajectories need the same coefficient of x².\ny = x tanθ − g x² / (2u² cos²θ)\nSo g/u² must be the same.\n\n2. Equate\nSame θ and same shape.\ng₁/u₁² = g₂/u₂²\ng₂ = g(u₂/u₁)²\n\n3. Calculate\nPut u₁ = 5 and u₂ = 3.\ng₂ = 9.8 × (3/5)² = 9.8 × 0.36\ng₂ ≈ 3.5 m s⁻²",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Kinematics",
+      "topic": "Projectile trajectory and gravity comparison",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "P10",
+      "section": "PHYSICS",
+      "type": "single_correct",
+      "number": 10,
+      "stem": "A block of mass M is pulled along a smooth horizontal surface with a rope of mass m by a force F. The acceleration of the block is",
+      "options": [
+        {
+          "key": "A",
+          "text": "F/(M − m)"
+        },
+        {
+          "key": "B",
+          "text": "F/(M + m)"
+        },
+        {
+          "key": "C",
+          "text": "F/m"
+        },
+        {
+          "key": "D",
+          "text": "F/M"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "B"
+        ]
+      },
+      "explanation": "The correct answer is (B) F/(M + m).\n\nStep-by-Step Solution\n\n1. Choose the system\nThe rope and block move together with the same acceleration.\nTotal mass = M + m\nExternal horizontal force = F.\n\n2. Apply Newton's second law\nSurface is smooth, so only F acts.\nF = (M + m) a\nSolve for a.\n\n3. Result\nAcceleration of the block equals that of the system.\na = F/(M + m)\na = F/(M + m)",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Laws of Motion",
+      "topic": "Acceleration of a system with a massive rope",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "P11",
+      "section": "PHYSICS",
+      "type": "single_correct",
+      "number": 11,
+      "stem": "In an Atwood machine, masses 2 kg and 3 kg hang from a light string over a smooth pulley (g = 10 m s⁻²). The tension in the string is",
+      "options": [
+        {
+          "key": "A",
+          "text": "12 N"
+        },
+        {
+          "key": "B",
+          "text": "24 N"
+        },
+        {
+          "key": "C",
+          "text": "30 N"
+        },
+        {
+          "key": "D",
+          "text": "20 N"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "B"
+        ]
+      },
+      "explanation": "The correct answer is (B) 24 N.\n\nStep-by-Step Solution\n\n1. Find the acceleration\nThe heavier mass goes down.\na = (m₂ − m₁)g/(m₁ + m₂)\na = (3 − 2)(10)/5 = 2 m/s²\n\n2. Write the equation for the lighter mass\nIt accelerates upward.\nT − m₁g = m₁a\nT = 2(10) + 2(2)\n\n3. Calculate\nAdd the terms.\nT = 20 + 4\nT = 24 N",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Laws of Motion",
+      "topic": "Atwood machine and string tension",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "P12",
+      "section": "PHYSICS",
+      "type": "single_correct",
+      "number": 12,
+      "stem": "A block takes twice as long to slide down a rough 45° incline as it takes to slide down the same incline when it is smooth. The coefficient of friction between block and incline is",
+      "options": [
+        {
+          "key": "A",
+          "text": "0.25"
+        },
+        {
+          "key": "B",
+          "text": "0.50"
+        },
+        {
+          "key": "C",
+          "text": "0.75"
+        },
+        {
+          "key": "D",
+          "text": "0.80"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "C"
+        ]
+      },
+      "explanation": "The correct answer is (C) 0.75.\n\nStep-by-Step Solution\n\n1. Relate time and acceleration\nBoth start from rest and cover the same length, so t ∝ 1/√a.\nt_rough / t_smooth = √(a_smooth / a_rough) = 2\n⇒ a_rough = a_smooth / 4\n\n2. Write the accelerations\nUse the incline formulas.\na_smooth = g sinθ\na_rough = g(sinθ − μ cosθ)\nsinθ − μ cosθ = (sinθ)/4\n\n3. Solve for μ\nRearrange and use θ = 45° (tan45° = 1).\nμ = (3/4) tanθ\nμ = 0.75",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Laws of Motion",
+      "topic": "Friction on an inclined plane",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "P13",
+      "section": "PHYSICS",
+      "type": "single_correct",
+      "number": 13,
+      "stem": "Two blocks of masses 2 kg and 3 kg are in contact on a smooth horizontal surface. A horizontal force of 10 N is applied on the 2 kg block pushing the 3 kg block. The contact force between the blocks is",
+      "options": [
+        {
+          "key": "A",
+          "text": "4 N"
+        },
+        {
+          "key": "B",
+          "text": "6 N"
+        },
+        {
+          "key": "C",
+          "text": "8 N"
+        },
+        {
+          "key": "D",
+          "text": "10 N"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "B"
+        ]
+      },
+      "explanation": "The correct answer is (B) 6 N.\n\nStep-by-Step Solution\n\n1. Acceleration of the system\nBoth blocks move together.\na = F/(m₁ + m₂)\na = 10/5 = 2 m/s²\n\n2. Isolate the 3 kg block\nOnly the contact force N acts on it horizontally.\nN = m₂ a\nN = 3 × 2\n\n3. Result\nMultiply.\nN = 6 N\nN = 6 N",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Laws of Motion",
+      "topic": "Contact force between blocks",
+      "difficulty": "easy"
+    },
+    {
+      "id": "P14",
+      "section": "PHYSICS",
+      "type": "single_correct",
+      "number": 14,
+      "stem": "A spring of force constant k is stretched by x from its natural length. The additional work done in stretching it further from x to 2x is",
+      "options": [
+        {
+          "key": "A",
+          "text": "½kx²"
+        },
+        {
+          "key": "B",
+          "text": "kx²"
+        },
+        {
+          "key": "C",
+          "text": "3kx²/2"
+        },
+        {
+          "key": "D",
+          "text": "2kx²"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "C"
+        ]
+      },
+      "explanation": "The correct answer is (C) 3kx²/2.\n\nStep-by-Step Solution\n\n1. Spring potential energy\nWork stored equals the change in elastic PE.\nU = ½ k s²\nW = U(2x) − U(x)\n\n2. Substitute\nEvaluate at 2x and x.\nW = ½k(2x)² − ½k(x)²\n= 2kx² − ½kx²\n\n3. Result\nSubtract.\nW = 3kx²/2\nW = 3kx²/2",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Work, Energy and Power",
+      "topic": "Work done by a spring force",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "P15",
+      "section": "PHYSICS",
+      "type": "single_correct",
+      "number": 15,
+      "stem": "A car of mass 1000 kg has an engine of constant power 20 kW. If the total resistive force on level road is 500 N, the maximum speed of the car is",
+      "options": [
+        {
+          "key": "A",
+          "text": "10 m/s"
+        },
+        {
+          "key": "B",
+          "text": "20 m/s"
+        },
+        {
+          "key": "C",
+          "text": "40 m/s"
+        },
+        {
+          "key": "D",
+          "text": "80 m/s"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "C"
+        ]
+      },
+      "explanation": "The correct answer is (C) 40 m/s.\n\nStep-by-Step Solution\n\n1. Condition for maximum speed\nAcceleration is zero, so driving force equals resistance.\nF_drive = F_resist = 500 N\nPower P = F v.\n\n2. Write the power relation\nUse P = F × v_max.\nv_max = P / F\nv_max = 20000 / 500\n\n3. Calculate\nDivide.\nv_max = 40\nv_max = 40 m/s",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Work, Energy and Power",
+      "topic": "Power and maximum speed of a vehicle",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "P16",
+      "section": "PHYSICS",
+      "type": "single_correct",
+      "number": 16,
+      "stem": "A particle moves along the x-axis under a force F = (3x² + 2x) N. The work done by the force in moving the particle from x = 1 m to x = 3 m is",
+      "options": [
+        {
+          "key": "A",
+          "text": "30 J"
+        },
+        {
+          "key": "B",
+          "text": "34 J"
+        },
+        {
+          "key": "C",
+          "text": "38 J"
+        },
+        {
+          "key": "D",
+          "text": "42 J"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "B"
+        ]
+      },
+      "explanation": "The correct answer is (B) 34 J.\n\nStep-by-Step Solution\n\n1. Work by a variable force\nIntegrate F with respect to x.\nW = ∫ F dx from 1 to 3\nW = ∫ (3x² + 2x) dx\n\n2. Integrate\nAntiderivative of the force.\nW = [x³ + x²] from 1 to 3\nW = (27 + 9) − (1 + 1)\n\n3. Evaluate\nSubtract.\nW = 36 − 2\nW = 34 J",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Work, Energy and Power",
+      "topic": "Work by a position-dependent force",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "P17",
+      "section": "PHYSICS",
+      "type": "single_correct",
+      "number": 17,
+      "stem": "The centre of mass of a uniform solid semicircular disc of radius R from the centre of its diameter is at a distance",
+      "options": [
+        {
+          "key": "A",
+          "text": "2R/π"
+        },
+        {
+          "key": "B",
+          "text": "4R/3π"
+        },
+        {
+          "key": "C",
+          "text": "3R/4π"
+        },
+        {
+          "key": "D",
+          "text": "R/2"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "B"
+        ]
+      },
+      "explanation": "The correct answer is (B) 4R/(3π).\n\nStep-by-Step Solution\n\n1. Set up the integral\nDivide the disc into thin semicircular rings of radius r and mass dm ∝ r dr.\ny_cm = ∫ y dm / ∫ dm\nRing centre of mass is at 2r/π\ndm = (2M/R²) r dr\n\n2. Integrate\nUse ring COM 2r/π.\ny_cm = (1/M) ∫₀ᴿ (2r/π)(2M/R²) r dr\n= (4/πR²) ∫₀ᴿ r² dr\n= (4/πR²)(R³/3)\n\n3. Result\nSimplify.\ny_cm = 4R/3π\ny_cm = 4R/(3π) ≈ 0.424 R",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "System of Particles and Rotational Motion",
+      "topic": "Centre of mass of a semicircular lamina",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "P18",
+      "section": "PHYSICS",
+      "type": "single_correct",
+      "number": 18,
+      "stem": "The moment of inertia of a uniform ring of mass M and radius R about a tangent lying in the plane of the ring is",
+      "options": [
+        {
+          "key": "A",
+          "text": "MR²"
+        },
+        {
+          "key": "B",
+          "text": "3MR²/2"
+        },
+        {
+          "key": "C",
+          "text": "2MR²"
+        },
+        {
+          "key": "D",
+          "text": "5MR²/2"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "B"
+        ]
+      },
+      "explanation": "The correct answer is (B) 3MR²/2.\n\nStep-by-Step Solution\n\n1. Moment of inertia about a diameter\nFor a ring, the diameter lies in its plane.\nI_diameter = ½ M R²\nApply the parallel axis theorem.\n\n2. Shift to the tangent\nThe tangent in the plane is parallel to the diameter at distance R.\nI = I_cm + M d²\nI = ½MR² + MR²\nAdd the terms.\n\n3. Result\nSum.\nI = 3MR²/2\nI = 3MR²/2",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "System of Particles and Rotational Motion",
+      "topic": "Moment of inertia and parallel-axis theorem",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "P19",
+      "section": "PHYSICS",
+      "type": "single_correct",
+      "number": 19,
+      "stem": "A solid sphere starts from rest and rolls without slipping down an incline through a vertical height h. Its speed at the bottom is",
+      "options": [
+        {
+          "key": "A",
+          "text": "√(2gh)"
+        },
+        {
+          "key": "B",
+          "text": "√(10gh/7)"
+        },
+        {
+          "key": "C",
+          "text": "√(4gh/3)"
+        },
+        {
+          "key": "D",
+          "text": "√(gh)"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "B"
+        ]
+      },
+      "explanation": "The correct answer is (B) √(10gh/7).\n\nStep-by-Step Solution\n\n1. Energy conservation\nPE converts to translational plus rotational KE.\nmgh = ½mv² + ½Iω²\nI = (2/5)mr², ω = v/r\nmgh = ½mv² + (1/5)mv²\n\n2. Combine\nAdd the kinetic energy terms.\nmgh = (7/10) m v²\nv² = 10gh/7\n\n3. Result\nTake the square root.\nv = √(10gh/7)\nv = √(10gh/7)",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "System of Particles and Rotational Motion",
+      "topic": "Rolling without slipping and energy conservation",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "P20",
+      "section": "PHYSICS",
+      "type": "single_correct",
+      "number": 20,
+      "stem": "A ball of mass m moving with speed v collides head-on elastically with a stationary ball of mass 2m. The velocity of the ball of mass m just after the collision is",
+      "options": [
+        {
+          "key": "A",
+          "text": "+v/3 (forward)"
+        },
+        {
+          "key": "B",
+          "text": "−v/3 (reversed)"
+        },
+        {
+          "key": "C",
+          "text": "−v"
+        },
+        {
+          "key": "D",
+          "text": "0"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "B"
+        ]
+      },
+      "explanation": "The correct answer is (B) −v/3 (the ball bounces back).\n\nStep-by-Step Solution\n\n1. Use the elastic collision formula\nFor a target at rest, the projectile's final velocity is given by:\nv₁' = [(m₁ − m₂)/(m₁ + m₂)] v\nm₁ = m, m₂ = 2m\n\n2. Substitute\nPlug in the masses.\nv₁' = [(m − 2m)/(m + 2m)] v\nv₁' = −m v / 3m\n\n3. Result\nNegative sign means reversal.\nv₁' = −v/3\nThe ball rebounds with speed v/3",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "System of Particles and Rotational Motion",
+      "topic": "One-dimensional elastic collision",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "P21",
+      "section": "PHYSICS",
+      "type": "integer_numerical",
+      "number": 21,
+      "stem": "Dimensional analysis of the relation (velocity)ˣ = (pressure difference)^(3/2) × (density)^(−3/2) gives the value of x as ______.",
+      "options": [],
+      "answer": {
+        "value": 3,
+        "tolerance": 0
+      },
+      "explanation": "The correct answer is 3. x = 3.\n\nStep-by-Step Solution\n\n1. Combine the right side\nBoth quantities carry the same power magnitude.\nRHS = (ΔP / ρ)^(3/2)\nFind the dimension of ΔP/ρ.\n\n2. Dimension of ΔP/ρ\nPressure = ML⁻¹T⁻², density = ML⁻³.\n[ΔP/ρ] = ML⁻¹T⁻² / ML⁻³ = L²T⁻²\n[ΔP/ρ] = (LT⁻¹)²\n\n3. Compare powers\nRHS = [(LT⁻¹)²]^(3/2) = (LT⁻¹)³.\n(LT⁻¹)ˣ = (LT⁻¹)³\nx = 3",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Units and Measurements",
+      "topic": "Dimensional analysis of a physical relation",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "P22",
+      "section": "PHYSICS",
+      "type": "integer_numerical",
+      "number": 22,
+      "stem": "A particle leaves the origin with initial velocity 4î m/s and constant acceleration (−2î − 0.75ĵ) m/s². When the particle reaches its maximum x-coordinate, let the magnitude of its y-velocity be v_y (in m/s). Find the value of 4v_y.",
+      "options": [],
+      "answer": {
+        "value": 6,
+        "tolerance": 0
+      },
+      "explanation": "The correct answer is 6. 4v_y = 6.\n\nStep-by-Step Solution\n\n1. Condition for maximum x\nThe x-velocity must become zero.\nvₓ = 4 − 2t = 0\nt = 2 s\n\n2. Find v_y at that instant\nStarting y-velocity is zero.\nv_y = 0 + (−0.75)(2)\n|v_y| = 1.5 m/s\n\n3. Required quantity\nMultiply by 4.\n4v_y = 4 × 1.5\n4v_y = 6",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Kinematics",
+      "topic": "Vector motion and velocity at maximum x-coordinate",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "P23",
+      "section": "PHYSICS",
+      "type": "integer_numerical",
+      "number": 23,
+      "stem": "A projectile is launched with speed 20 m/s at 60° above the horizontal (g = 10 m/s²). The radius of curvature (in m) of its path at the highest point is ______.",
+      "options": [],
+      "answer": {
+        "value": 10,
+        "tolerance": 0
+      },
+      "explanation": "The correct answer is 10. The radius of curvature is 10 m.\n\nStep-by-Step Solution\n\n1. Velocity at the top\nOnly the horizontal component survives at the highest point.\nv_top = u cos60° = 20 × 0.5\nv_top = 10 m/s\n\n2. Centripetal acceleration at the top\nGravity is perpendicular to velocity there, so it provides the full centripetal acceleration.\ng = v²/R\nR = v²/g\n\n3. Calculate\nSubstitute values.\nR = 10² / 10\nR = 10 m",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Kinematics",
+      "topic": "Projectile motion and radius of curvature",
+      "difficulty": "tough"
+    },
+    {
+      "id": "P24",
+      "section": "PHYSICS",
+      "type": "integer_numerical",
+      "number": 24,
+      "stem": "A ball of mass 0.5 kg is dropped from a height of 20 m and rebounds to a height of 5 m after hitting the ground (g = 10 m/s²). The loss of mechanical energy (in J) is ______.",
+      "options": [],
+      "answer": {
+        "value": 75,
+        "tolerance": 0
+      },
+      "explanation": "The correct answer is 75. The loss of energy is 75 J.\n\nStep-by-Step Solution\n\n1. Initial energy\nAt release the ball has only potential energy.\nE_i = mgh₁\nE_i = 0.5 × 10 × 20 = 100 J\n\n2. Final energy\nAt the top of the rebound it again has only potential energy.\nE_f = mgh₂\nE_f = 0.5 × 10 × 5 = 25 J\n\n3. Loss\nDifference of the two.\nΔE = E_i − E_f = 100 − 25\nΔE = 75 J",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Work, Energy and Power",
+      "topic": "Mechanical energy change in a rebound",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "P25",
+      "section": "PHYSICS",
+      "type": "integer_numerical",
+      "number": 25,
+      "stem": "A disc of moment of inertia 0.4 kg m² is rotating at 50 rad/s. A constant retarding torque of 5 N m brings it to rest. The time taken (in s) is ______.",
+      "options": [],
+      "answer": {
+        "value": 4,
+        "tolerance": 0
+      },
+      "explanation": "The correct answer is 4. The time taken is 4 s.\n\nStep-by-Step Solution\n\n1. Angular momentum\nInitial angular momentum of the disc.\nL = Iω = 0.4 × 50\nL = 20 kg m²/s\n\n2. Apply torque–angular impulse relation\nTorque equals rate of change of angular momentum.\nτ t = Iω\nt = Iω/τ\n\n3. Calculate\nDivide.\nt = 20 / 5\nt = 4 s",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "System of Particles and Rotational Motion",
+      "topic": "Torque and angular deceleration",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "C1",
+      "section": "CHEMISTRY",
+      "type": "single_correct",
+      "number": 1,
+      "stem": "The number of atoms present in 4.4 g of CO₂ is (Nₐ = Avogadro's number; C = 12, O = 16)",
+      "options": [
+        {
+          "key": "A",
+          "text": "0.1 Nₐ"
+        },
+        {
+          "key": "B",
+          "text": "0.3 Nₐ"
+        },
+        {
+          "key": "C",
+          "text": "0.9 Nₐ"
+        },
+        {
+          "key": "D",
+          "text": "3 Nₐ"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "B"
+        ]
+      },
+      "explanation": "The correct answer is (B) 0.3 Nₐ.\n\nStep-by-Step Solution\n\n1. Moles of CO₂\nMolar mass of CO₂ = 44 g/mol.\nn = 4.4 / 44\nn = 0.1 mol\n\n2. Molecules\nOne mole contains Nₐ molecules.\nN(molecules) = 0.1 Nₐ\nEach molecule has 3 atoms.\n\n3. Atoms\nMultiply by 3.\nN(atoms) = 3 × 0.1 Nₐ\nN(atoms) = 0.3 Nₐ",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Some Basic Concepts of Chemistry",
+      "topic": "Mole concept and counting atoms in a compound",
+      "difficulty": "easy"
+    },
+    {
+      "id": "C2",
+      "section": "CHEMISTRY",
+      "type": "single_correct",
+      "number": 2,
+      "stem": "A compound contains 40% C, 6.67% H and 53.33% O by mass, and its molar mass is 180 g/mol. Its molecular formula is",
+      "options": [
+        {
+          "key": "A",
+          "text": "C₃H₆O₃"
+        },
+        {
+          "key": "B",
+          "text": "C₆H₁₂O₆"
+        },
+        {
+          "key": "C",
+          "text": "C₅H₁₀O₅"
+        },
+        {
+          "key": "D",
+          "text": "C₂H₄O₂"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "B"
+        ]
+      },
+      "explanation": "The correct answer is (B) C₆H₁₂O₆.\n\nStep-by-Step Solution\n\n1. Mole ratio\nDivide percentages by atomic masses.\nC: 40/12 = 3.33\nH: 6.67/1 = 6.67\nO: 53.33/16 = 3.33\nRatio C : H : O = 1 : 2 : 1\n\n2. Empirical formula and mass\nEmpirical formula is CH₂O.\nEmpirical mass = 12 + 2 + 16 = 30\nn = 180/30 = 6\n\n3. Molecular formula\nMultiply the empirical formula by n.\n(CH₂O)₆\nC₆H₁₂O₆",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Some Basic Concepts of Chemistry",
+      "topic": "Empirical and molecular formula from composition",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "C3",
+      "section": "CHEMISTRY",
+      "type": "single_correct",
+      "number": 3,
+      "stem": "10 g of H₂ reacts with 64 g of O₂ to form water. The maximum mass of water that can be formed is (H = 1, O = 16)",
+      "options": [
+        {
+          "key": "A",
+          "text": "36 g"
+        },
+        {
+          "key": "B",
+          "text": "72 g"
+        },
+        {
+          "key": "C",
+          "text": "90 g"
+        },
+        {
+          "key": "D",
+          "text": "144 g"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "B"
+        ]
+      },
+      "explanation": "The correct answer is (B) 72 g.\n\nStep-by-Step Solution\n\n1. Moles of reactants\nConvert masses into moles.\nn(H₂) = 10/2 = 5 mol\nn(O₂) = 64/32 = 2 mol\nReaction: 2H₂ + O₂ → 2H₂O\n\n2. Find the limiting reagent\n2 mol O₂ needs 4 mol H₂, but 5 mol H₂ are present.\nRequired H₂ = 2 × 2 = 4 mol < 5 mol\nO₂ is the limiting reagent.\n\n3. Water formed\n1 mol O₂ gives 2 mol H₂O.\nn(H₂O) = 2 × 2 = 4 mol\nm = 4 × 18\nm = 72 g",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Some Basic Concepts of Chemistry",
+      "topic": "Stoichiometry and limiting reagent",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "C4",
+      "section": "CHEMISTRY",
+      "type": "single_correct",
+      "number": 4,
+      "stem": "The radius of the second Bohr orbit of Li²⁺ is (radius of the first orbit of hydrogen = 0.529 Å)",
+      "options": [
+        {
+          "key": "A",
+          "text": "0.529 Å"
+        },
+        {
+          "key": "B",
+          "text": "0.705 Å"
+        },
+        {
+          "key": "C",
+          "text": "1.587 Å"
+        },
+        {
+          "key": "D",
+          "text": "2.116 Å"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "B"
+        ]
+      },
+      "explanation": "The correct answer is (B) 0.705 Å.\n\nStep-by-Step Solution\n\n1. Bohr radius formula\nRadius depends on n and Z.\nrₙ = 0.529 × n² / Z Å\nFor Li²⁺, Z = 3 and n = 2.\n\n2. Substitute\nPlug in n and Z.\nr₂ = 0.529 × 4 / 3\nr₂ = 2.116 / 3\n\n3. Result\nDivide.\nr₂ = 0.705 Å\nr₂ ≈ 0.705 Å",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Atomic Structure",
+      "topic": "Bohr model and radius of a hydrogen-like ion",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "C5",
+      "section": "CHEMISTRY",
+      "type": "single_correct",
+      "number": 5,
+      "stem": "An orbital has 3 radial nodes and 1 angular node. The orbital is",
+      "options": [
+        {
+          "key": "A",
+          "text": "4p"
+        },
+        {
+          "key": "B",
+          "text": "5p"
+        },
+        {
+          "key": "C",
+          "text": "5d"
+        },
+        {
+          "key": "D",
+          "text": "6s"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "B"
+        ]
+      },
+      "explanation": "The correct answer is (B) 5p.\n\nStep-by-Step Solution\n\n1. Angular nodes\nThe number of angular nodes equals l.\nl = 1\nSo it is a p orbital.\n\n2. Radial nodes\nRadial nodes = n − l − 1.\nn − 1 − 1 = 3\nn = 5\n\n3. Result\nCombine n and l.\nn = 5, l = 1\n5p",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Atomic Structure",
+      "topic": "Quantum numbers and radial/angular nodes",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "C6",
+      "section": "CHEMISTRY",
+      "type": "single_correct",
+      "number": 6,
+      "stem": "The de Broglie wavelength of an electron accelerated through a potential difference of 100 V is nearly",
+      "options": [
+        {
+          "key": "A",
+          "text": "1.227 Å"
+        },
+        {
+          "key": "B",
+          "text": "12.27 Å"
+        },
+        {
+          "key": "C",
+          "text": "0.1227 Å"
+        },
+        {
+          "key": "D",
+          "text": "2.454 Å"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "A"
+        ]
+      },
+      "explanation": "The correct answer is (A) 1.227 Å.\n\nStep-by-Step Solution\n\n1. Use the shortcut formula\nFor an electron accelerated through V volts:\nλ = 12.27 / √V Å\nV = 100 V\n\n2. Substitute\nPlug in V.\nλ = 12.27 / √100\nλ = 12.27 / 10\n\n3. Result\nDivide.\nλ = 1.227 Å\nλ ≈ 1.227 Å",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Atomic Structure",
+      "topic": "de Broglie wavelength of an accelerated electron",
+      "difficulty": "easy"
+    },
+    {
+      "id": "C7",
+      "section": "CHEMISTRY",
+      "type": "single_correct",
+      "number": 7,
+      "stem": "For the reaction 2SO₂(g) + O₂(g) ⇌ 2SO₃(g), the relation between K_p and K_c is",
+      "options": [
+        {
+          "key": "A",
+          "text": "K_p = K_c (RT)"
+        },
+        {
+          "key": "B",
+          "text": "K_p = K_c / (RT)"
+        },
+        {
+          "key": "C",
+          "text": "K_p = K_c (RT)²"
+        },
+        {
+          "key": "D",
+          "text": "K_p = K_c"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "B"
+        ]
+      },
+      "explanation": "The correct answer is (B) K_p = K_c / (RT).\n\nStep-by-Step Solution\n\n1. General relation\nKp and Kc are related through the change in gaseous moles.\nK_p = K_c (RT)^Δn\nΔn = n(products) − n(reactants)\n\n2. Find Δn\nCount gaseous moles.\nΔn = 2 − (2 + 1)\nΔn = −1\n\n3. Result\nSubstitute Δn = −1.\nK_p = K_c (RT)⁻¹\nK_p = K_c / (RT)",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Chemical Equilibrium",
+      "topic": "Relationship between Kp and Kc",
+      "difficulty": "easy"
+    },
+    {
+      "id": "C8",
+      "section": "CHEMISTRY",
+      "type": "single_correct",
+      "number": 8,
+      "stem": "For the exothermic reaction N₂(g) + 3H₂(g) ⇌ 2NH₃(g), the yield of NH₃ is maximum at",
+      "options": [
+        {
+          "key": "A",
+          "text": "high temperature and low pressure"
+        },
+        {
+          "key": "B",
+          "text": "low temperature and high pressure"
+        },
+        {
+          "key": "C",
+          "text": "high temperature and high pressure"
+        },
+        {
+          "key": "D",
+          "text": "low temperature and low pressure"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "B"
+        ]
+      },
+      "explanation": "The correct answer is (B) low temperature and high pressure.\n\nStep-by-Step Solution\n\n1. Effect of pressure\nMoles of gas decrease from 4 to 2, so higher pressure shifts equilibrium forward.\nΔn = 2 − 4 = −2\nChoose high pressure.\n\n2. Effect of temperature\nThe forward reaction is exothermic, so lowering temperature favours products.\nΔH < 0\nChoose low temperature.\n\n3. Result\nCombine both effects.\nLow T + High P\nMaximum NH₃ yield",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Chemical Equilibrium",
+      "topic": "Le Chatelier principle and reaction yield",
+      "difficulty": "easy"
+    },
+    {
+      "id": "C9",
+      "section": "CHEMISTRY",
+      "type": "single_correct",
+      "number": 9,
+      "stem": "PCl₅ is 50% dissociated at a total pressure of 1 atm for PCl₅(g) ⇌ PCl₃(g) + Cl₂(g). The value of K_p is",
+      "options": [
+        {
+          "key": "A",
+          "text": "0.25"
+        },
+        {
+          "key": "B",
+          "text": "0.33"
+        },
+        {
+          "key": "C",
+          "text": "0.50"
+        },
+        {
+          "key": "D",
+          "text": "1.00"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "B"
+        ]
+      },
+      "explanation": "The correct answer is (B) 0.33.\n\nStep-by-Step Solution\n\n1. Mole fractions at equilibrium\nStart with 1 mol; α = 0.5 dissociates.\nPCl₅ = 0.5, PCl₃ = 0.5, Cl₂ = 0.5; total = 1.5\nPartial pressure = mole fraction × 1 atm\n\n2. Partial pressures\nEach is 0.5/1.5 = 1/3 atm.\np(PCl₅) = p(PCl₃) = p(Cl₂) = 1/3 atm\nApply the Kp expression.\n\n3. Calculate Kp\nUse products over reactant.\nK_p = (1/3)(1/3) / (1/3)\nK_p = 1/3 ≈ 0.33",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Chemical Equilibrium",
+      "topic": "Degree of dissociation and Kp",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "C10",
+      "section": "CHEMISTRY",
+      "type": "single_correct",
+      "number": 10,
+      "stem": "The pH of a 0.1 M acetic acid solution is nearly (K_a = 1.8 × 10⁻⁵)",
+      "options": [
+        {
+          "key": "A",
+          "text": "2.87"
+        },
+        {
+          "key": "B",
+          "text": "1.00"
+        },
+        {
+          "key": "C",
+          "text": "3.74"
+        },
+        {
+          "key": "D",
+          "text": "4.74"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "A"
+        ]
+      },
+      "explanation": "The correct answer is (A) 2.87.\n\nStep-by-Step Solution\n\n1. Weak acid approximation\nDegree of dissociation is small.\n[H⁺] = √(K_a C)\n[H⁺] = √(1.8×10⁻⁵ × 0.1)\n\n2. Calculate [H⁺]\nMultiply and take the root.\n[H⁺] = √(1.8×10⁻⁶)\n[H⁺] ≈ 1.34 × 10⁻³ M\n\n3. pH\nTake negative logarithm.\npH = −log(1.34×10⁻³)\npH ≈ 2.87",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Ionic Equilibrium",
+      "topic": "pH of a weak acid",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "C11",
+      "section": "CHEMISTRY",
+      "type": "single_correct",
+      "number": 11,
+      "stem": "A buffer contains 0.2 M sodium acetate and 0.1 M acetic acid. Given pK_a of acetic acid = 4.74 and log 2 = 0.30, the pH of the buffer is",
+      "options": [
+        {
+          "key": "A",
+          "text": "4.44"
+        },
+        {
+          "key": "B",
+          "text": "4.74"
+        },
+        {
+          "key": "C",
+          "text": "5.04"
+        },
+        {
+          "key": "D",
+          "text": "5.34"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "C"
+        ]
+      },
+      "explanation": "The correct answer is (C) 5.04.\n\nStep-by-Step Solution\n\n1. Henderson–Hasselbalch equation\nFor an acidic buffer:\npH = pK_a + log([salt]/[acid])\nSubstitute the values.\n\n2. Substitute\nUse the given concentrations.\npH = 4.74 + log(0.2/0.1)\npH = 4.74 + log 2\n\n3. Result\nAdd.\npH = 4.74 + 0.30\npH = 5.04",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Ionic Equilibrium",
+      "topic": "Buffer solutions and Henderson-Hasselbalch equation",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "C12",
+      "section": "CHEMISTRY",
+      "type": "single_correct",
+      "number": 12,
+      "stem": "The solubility product of Ag₂CrO₄ is 3.2 × 10⁻¹¹. Its solubility in pure water is",
+      "options": [
+        {
+          "key": "A",
+          "text": "2 × 10⁻⁴ M"
+        },
+        {
+          "key": "B",
+          "text": "4 × 10⁻⁴ M"
+        },
+        {
+          "key": "C",
+          "text": "8 × 10⁻⁶ M"
+        },
+        {
+          "key": "D",
+          "text": "1.6 × 10⁻⁵ M"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "A"
+        ]
+      },
+      "explanation": "The correct answer is (A) 2 × 10⁻⁴ M.\n\nStep-by-Step Solution\n\n1. Write K_sp in terms of s\nAg₂CrO₄ ⇌ 2Ag⁺ + CrO₄²⁻.\nK_sp = (2s)²(s) = 4s³\nSolve for s.\n\n2. Substitute\nUse the given K_sp.\ns³ = 3.2×10⁻¹¹ / 4\ns³ = 8 × 10⁻¹²\n\n3. Cube root\nTake the cube root.\ns = (8×10⁻¹²)^(1/3)\ns = 2 × 10⁻⁴ M",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Ionic Equilibrium",
+      "topic": "Solubility product and molar solubility",
+      "difficulty": "tough"
+    },
+    {
+      "id": "C13",
+      "section": "CHEMISTRY",
+      "type": "single_correct",
+      "number": 13,
+      "stem": "The pH of a 0.1 M NH₄Cl solution is nearly (K_b of NH₃ = 1.8 × 10⁻⁵; K_w = 10⁻¹⁴)",
+      "options": [
+        {
+          "key": "A",
+          "text": "5.13"
+        },
+        {
+          "key": "B",
+          "text": "8.87"
+        },
+        {
+          "key": "C",
+          "text": "7.00"
+        },
+        {
+          "key": "D",
+          "text": "4.50"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "A"
+        ]
+      },
+      "explanation": "The correct answer is (A) 5.13.\n\nStep-by-Step Solution\n\n1. Salt of weak base and strong acid\nHydrolysis makes the solution acidic.\npH = 7 − ½ pK_b − ½ log C\npK_b = −log(1.8×10⁻⁵) = 4.745\n\n2. Substitute\nC = 0.1 M so log C = −1.\npH = 7 − ½(4.745) + ½(1)\npH = 7 − 2.37 + 0.5\n\n3. Result\nAdd.\npH ≈ 5.13\npH ≈ 5.13",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Ionic Equilibrium",
+      "topic": "Salt hydrolysis and pH",
+      "difficulty": "tough"
+    },
+    {
+      "id": "C14",
+      "section": "CHEMISTRY",
+      "type": "single_correct",
+      "number": 14,
+      "stem": "The oxidation state of sulphur in Na₂S₄O₆ (sodium tetrathionate) is",
+      "options": [
+        {
+          "key": "A",
+          "text": "+2"
+        },
+        {
+          "key": "B",
+          "text": "+2.5"
+        },
+        {
+          "key": "C",
+          "text": "+3"
+        },
+        {
+          "key": "D",
+          "text": "+6"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "B"
+        ]
+      },
+      "explanation": "The correct answer is (B) +2.5 (average).\n\nStep-by-Step Solution\n\n1. Set up the oxidation-state sum\nNa is +1 and O is −2; the compound is neutral.\n2(+1) + 4x + 6(−2) = 0\nSolve for x.\n\n2. Solve\nSimplify.\n2 + 4x − 12 = 0\n4x = 10\n\n3. Result\nDivide by 4.\nx = 10/4\nx = +2.5 (average)",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Redox Reactions",
+      "topic": "Oxidation number in a polythionate ion",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "C15",
+      "section": "CHEMISTRY",
+      "type": "single_correct",
+      "number": 15,
+      "stem": "The number of moles of KMnO₄ required to oxidise 1 mole of FeC₂O₄ completely in acidic medium is",
+      "options": [
+        {
+          "key": "A",
+          "text": "0.2"
+        },
+        {
+          "key": "B",
+          "text": "0.4"
+        },
+        {
+          "key": "C",
+          "text": "0.6"
+        },
+        {
+          "key": "D",
+          "text": "1.0"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "C"
+        ]
+      },
+      "explanation": "The correct answer is (C) 0.6.\n\nStep-by-Step Solution\n\n1. Electrons lost per mole of FeC₂O₄\nFe²⁺ → Fe³⁺ loses 1 e⁻; C₂O₄²⁻ → 2CO₂ loses 2 e⁻.\nTotal = 1 + 2 = 3 e⁻\nn-factor of FeC₂O₄ = 3\n\n2. Electrons gained per mole of KMnO₄\nMn⁷⁺ → Mn²⁺ in acidic medium.\nn-factor of KMnO₄ = 5\nEquate equivalents.\n\n3. Moles required\nEquivalents of oxidant = equivalents of reductant.\nn × 5 = 1 × 3\nn = 3/5 = 0.6",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Redox Reactions",
+      "topic": "Redox stoichiometry and equivalent concept",
+      "difficulty": "tough"
+    },
+    {
+      "id": "C16",
+      "section": "CHEMISTRY",
+      "type": "single_correct",
+      "number": 16,
+      "stem": "Which of the following is a disproportionation reaction?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Zn + CuSO₄ → ZnSO₄ + Cu"
+        },
+        {
+          "key": "B",
+          "text": "3Cl₂ + 6NaOH → 5NaCl + NaClO₃ + 3H₂O"
+        },
+        {
+          "key": "C",
+          "text": "2KClO₃ → 2KCl + 3O₂"
+        },
+        {
+          "key": "D",
+          "text": "CaCO₃ → CaO + CO₂"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "B"
+        ]
+      },
+      "explanation": "The correct answer is (B) 3Cl₂ + 6NaOH → 5NaCl + NaClO₃ + 3H₂O.\n\nStep-by-Step Solution\n\n1. Meaning of disproportionation\nThe same element is simultaneously oxidised and reduced.\nSame species ⇒ higher and lower oxidation states\nCheck chlorine in option B.\n\n2. Chlorine in option B\nCl₂ (0) goes to both Cl⁻ and ClO₃⁻.\n0 → −1 (NaCl)\n0 → +5 (NaClO₃)\nOne element, both oxidation and reduction.\n\n3. Eliminate others\nA is displacement, C is intramolecular redox, D is non-redox.\nA: Zn oxidised, Cu²⁺ reduced\nC: Cl reduced, O oxidised\nD: no change in oxidation states\nOnly B is disproportionation.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Redox Reactions",
+      "topic": "Identification of disproportionation",
+      "difficulty": "easy"
+    },
+    {
+      "id": "C17",
+      "section": "CHEMISTRY",
+      "type": "single_correct",
+      "number": 17,
+      "stem": "One mole of an ideal gas expands isothermally and reversibly from 1 L to 10 L at 300 K. The work done on the gas is (R = 8.314 J/mol K, ln 10 = 2.303)",
+      "options": [
+        {
+          "key": "A",
+          "text": "−5.74 kJ"
+        },
+        {
+          "key": "B",
+          "text": "+5.74 kJ"
+        },
+        {
+          "key": "C",
+          "text": "−2.49 kJ"
+        },
+        {
+          "key": "D",
+          "text": "0"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "A"
+        ]
+      },
+      "explanation": "The correct answer is (A) −5.74 kJ.\n\nStep-by-Step Solution\n\n1. Work for reversible isothermal process\nWork done on the gas is negative in expansion.\nw = −nRT ln(V₂/V₁)\nn = 1, T = 300 K, V₂/V₁ = 10\n\n2. Substitute\nUse R and ln 10.\nw = −(1)(8.314)(300)(2.303)\nw ≈ −5744 J\n\n3. Convert\nJ to kJ.\nw = −5744 J\nw ≈ −5.74 kJ",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Thermodynamics",
+      "topic": "Reversible isothermal expansion work",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "C18",
+      "section": "CHEMISTRY",
+      "type": "single_correct",
+      "number": 18,
+      "stem": "For N₂(g) + 3H₂(g) → 2NH₃(g) at 300 K, the value of ΔH − ΔU is (R = 8.314 J/mol K)",
+      "options": [
+        {
+          "key": "A",
+          "text": "−4.99 kJ"
+        },
+        {
+          "key": "B",
+          "text": "+4.99 kJ"
+        },
+        {
+          "key": "C",
+          "text": "−2.49 kJ"
+        },
+        {
+          "key": "D",
+          "text": "0"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "A"
+        ]
+      },
+      "explanation": "The correct answer is (A) −4.99 kJ.\n\nStep-by-Step Solution\n\n1. Relation between ΔH and ΔU\nΔH = ΔU + Δn_g RT.\nΔH − ΔU = Δn_g RT\nFind Δn_g.\n\n2. Find Δn_g\nGaseous products minus reactants.\nΔn_g = 2 − 4 = −2\nSubstitute.\n\n3. Calculate\nUse T = 300 K.\nΔH − ΔU = (−2)(8.314)(300)\n= −4988 J ≈ −4.99 kJ",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Thermodynamics",
+      "topic": "Relationship between enthalpy and internal energy",
+      "difficulty": "easy"
+    },
+    {
+      "id": "C19",
+      "section": "CHEMISTRY",
+      "type": "single_correct",
+      "number": 19,
+      "stem": "Given: C(s) + O₂(g) → CO₂(g), ΔH = −393.5 kJ/mol and CO(g) + ½O₂(g) → CO₂(g), ΔH = −283.0 kJ/mol. The enthalpy of formation of CO(g) is",
+      "options": [
+        {
+          "key": "A",
+          "text": "−110.5 kJ/mol"
+        },
+        {
+          "key": "B",
+          "text": "−676.5 kJ/mol"
+        },
+        {
+          "key": "C",
+          "text": "+110.5 kJ/mol"
+        },
+        {
+          "key": "D",
+          "text": "−283.0 kJ/mol"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "A"
+        ]
+      },
+      "explanation": "The correct answer is (A) −110.5 kJ/mol.\n\nStep-by-Step Solution\n\n1. Target reaction\nC(s) + ½O₂(g) → CO(g).\nEq 1: C + O₂ → CO₂\nEq 2 must be reversed.\n\n2. Apply Hess's law\nReverse the second equation and add to the first.\nCO₂ → CO + ½O₂, ΔH = +283.0\nAdd the two enthalpy changes.\n\n3. Calculate\nSum.\nΔH = −393.5 + 283.0\nΔH = −110.5 kJ/mol",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Thermodynamics",
+      "topic": "Hess's law and enthalpy of formation",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "C20",
+      "section": "CHEMISTRY",
+      "type": "single_correct",
+      "number": 20,
+      "stem": "For a reaction ΔH = +30 kJ/mol and ΔS = +100 J/mol K. The reaction becomes spontaneous above a temperature of",
+      "options": [
+        {
+          "key": "A",
+          "text": "100 K"
+        },
+        {
+          "key": "B",
+          "text": "300 K"
+        },
+        {
+          "key": "C",
+          "text": "3000 K"
+        },
+        {
+          "key": "D",
+          "text": "30 K"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "B"
+        ]
+      },
+      "explanation": "The correct answer is (B) 300 K.\n\nStep-by-Step Solution\n\n1. Spontaneity condition\nA process is spontaneous when ΔG < 0.\nΔG = ΔH − TΔS\nSet ΔG = 0 for the threshold.\n\n2. Threshold temperature\nT = ΔH / ΔS with consistent units.\nT = 30000 J / 100 J K⁻¹\nT = 300 K\n\n3. Interpretation\nSince ΔH > 0 and ΔS > 0, ΔG < 0 only at higher temperature.\nT > 300 K\nSpontaneous above 300 K",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Thermodynamics",
+      "topic": "Gibbs energy and temperature for spontaneity",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "C21",
+      "section": "CHEMISTRY",
+      "type": "integer_numerical",
+      "number": 21,
+      "stem": "The molarity (in mol/L) of a 49% (w/w) H₂SO₄ solution of density 1.2 g/mL is ______. (Molar mass of H₂SO₄ = 98 g/mol)",
+      "options": [],
+      "answer": {
+        "value": 6,
+        "tolerance": 0
+      },
+      "explanation": "The correct answer is 6. The molarity is 6 M.\n\nStep-by-Step Solution\n\n1. Take 100 g of solution\n49 g is H₂SO₄.\nn(H₂SO₄) = 49/98\nn = 0.5 mol\n\n2. Volume of 100 g solution\nVolume = mass / density.\nV = 100/1.2 = 83.33 mL\nV = 0.08333 L\n\n3. Molarity\nM = moles / litres.\nM = 0.5 / 0.08333\nM = 6",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Solutions",
+      "topic": "Molarity from mass percentage and density",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "C22",
+      "section": "CHEMISTRY",
+      "type": "integer_numerical",
+      "number": 22,
+      "stem": "A sample of hydrogen atoms has all its electrons excited to the n = 6 level. The maximum number of different spectral lines that can be emitted as the electrons return to the ground state is ______.",
+      "options": [],
+      "answer": {
+        "value": 15,
+        "tolerance": 0
+      },
+      "explanation": "The correct answer is 15. The number of lines is 15.\n\nStep-by-Step Solution\n\n1. Possible transitions\nLines possible from level n to ground state through all lower levels.\nN = n(n − 1)/2\nn = 6\n\n2. Substitute\nEvaluate.\nN = 6 × 5 / 2\nN = 15\n\n3. Interpretation\nEach pair of levels gives one line.\nC(6,2) = 15\n15 lines",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Atomic Structure",
+      "topic": "Hydrogen spectrum and number of emission lines",
+      "difficulty": "easy"
+    },
+    {
+      "id": "C23",
+      "section": "CHEMISTRY",
+      "type": "integer_numerical",
+      "number": 23,
+      "stem": "For the reaction A(g) + B(g) ⇌ C(g) + D(g), 1 mol each of A and B are taken in a 1 L flask. At equilibrium, 0.6 mol of C is present. The value of 4 K_c is ______.",
+      "options": [],
+      "answer": {
+        "value": 9,
+        "tolerance": 0
+      },
+      "explanation": "The correct answer is 9. 4K_c = 9.\n\nStep-by-Step Solution\n\n1. Equilibrium concentrations\n0.6 mol of C (and D) formed, so 0.6 mol of A and B reacted.\n[C] = [D] = 0.6 M\n[A] = [B] = 1 − 0.6 = 0.4 M\nApply the Kc expression.\n\n2. Kc\nProducts over reactants.\nK_c = (0.6 × 0.6) / (0.4 × 0.4)\nK_c = 0.36 / 0.16 = 2.25\n\n3. Required quantity\nMultiply by 4.\n4K_c = 4 × 2.25\n4K_c = 9",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Chemical Equilibrium",
+      "topic": "Equilibrium composition and Kc",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "C24",
+      "section": "CHEMISTRY",
+      "type": "integer_numerical",
+      "number": 24,
+      "stem": "In the oxidation of As₂S₃ to H₃AsO₄ and SO₄²⁻ in acidic medium, the number of electrons lost per mole of As₂S₃ (its n-factor) is ______.",
+      "options": [],
+      "answer": {
+        "value": 28,
+        "tolerance": 0
+      },
+      "explanation": "The correct answer is 28. The n-factor is 28.\n\nStep-by-Step Solution\n\n1. Change for arsenic\nAs goes from +3 to +5; there are 2 As atoms.\n2 × (5 − 3) = 4 e⁻\nNow sulphur.\n\n2. Change for sulphur\nS goes from −2 to +6; there are 3 S atoms.\n3 × (6 − (−2)) = 24 e⁻\nAdd both.\n\n3. Total\nSum the electrons lost.\n4 + 24\nn-factor = 28",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Redox Reactions",
+      "topic": "Balancing redox changes and n-factor",
+      "difficulty": "tough"
+    },
+    {
+      "id": "C25",
+      "section": "CHEMISTRY",
+      "type": "integer_numerical",
+      "number": 25,
+      "stem": "Using the bond enthalpies H–H = 436, Cl–Cl = 243 and H–Cl = 431 kJ/mol, the magnitude of the enthalpy change |ΔH| (in kJ per mole of reaction) for H₂(g) + Cl₂(g) → 2HCl(g) is ______.",
+      "options": [],
+      "answer": {
+        "value": 183,
+        "tolerance": 0
+      },
+      "explanation": "The correct answer is 183. |ΔH| = 183 kJ.\n\nStep-by-Step Solution\n\n1. Bonds broken\nOne H–H and one Cl–Cl bond are broken.\n436 + 243 = 679 kJ\nEnergy absorbed.\n\n2. Bonds formed\nTwo H–Cl bonds are formed.\n2 × 431 = 862 kJ\nEnergy released.\n\n3. ΔH\nΔH = energy absorbed − energy released.\nΔH = 679 − 862\nΔH = −183 kJ, so |ΔH| = 183",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Thermodynamics",
+      "topic": "Reaction enthalpy from average bond enthalpies",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "M1",
+      "section": "MATHEMATICS",
+      "type": "single_correct",
+      "number": 1,
+      "stem": "The value of log₂3 · log₃5 · log₅8 is",
+      "options": [
+        {
+          "key": "A",
+          "text": "1"
+        },
+        {
+          "key": "B",
+          "text": "2"
+        },
+        {
+          "key": "C",
+          "text": "3"
+        },
+        {
+          "key": "D",
+          "text": "8"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "C"
+        ]
+      },
+      "explanation": "The correct answer is (C) 3.\n\nStep-by-Step Solution\n\n1. Use the change of base idea\nWrite each log in terms of a common base.\nlog_a b = ln b / ln a\nProduct = (ln3/ln2)(ln5/ln3)(ln8/ln5)\n\n2. Cancel\nNumerators and denominators cancel in a telescoping way.\n= ln 8 / ln 2\n= log₂ 8\n\n3. Result\n8 = 2³.\nlog₂ 8 = 3\nValue = 3",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Logarithms",
+      "topic": "Change of base and product of logarithms",
+      "difficulty": "easy"
+    },
+    {
+      "id": "M2",
+      "section": "MATHEMATICS",
+      "type": "single_correct",
+      "number": 2,
+      "stem": "The solution set of the inequality log_(1/2)(x − 1) > 1 is",
+      "options": [
+        {
+          "key": "A",
+          "text": "(1, 3/2)"
+        },
+        {
+          "key": "B",
+          "text": "(3/2, ∞)"
+        },
+        {
+          "key": "C",
+          "text": "(−∞, 3/2)"
+        },
+        {
+          "key": "D",
+          "text": "(1, 2)"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "A"
+        ]
+      },
+      "explanation": "The correct answer is (A) (1, 3/2).\n\nStep-by-Step Solution\n\n1. Domain\nThe argument of the log must be positive.\nx − 1 > 0\nx > 1\n\n2. Remove the log\nBase 1/2 is less than 1, so the inequality reverses.\nlog_(1/2)(x − 1) > 1 ⇒ x − 1 < (1/2)¹\nx < 3/2\n\n3. Combine\nIntersect with the domain.\nx > 1 and x < 3/2\nx ∈ (1, 3/2)",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Logarithms",
+      "topic": "Logarithmic inequalities and domain",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "M3",
+      "section": "MATHEMATICS",
+      "type": "single_correct",
+      "number": 3,
+      "stem": "The solution set of (x − 1)(x − 4)/(x − 2) ≥ 0 is",
+      "options": [
+        {
+          "key": "A",
+          "text": "[1, 2) ∪ [4, ∞)"
+        },
+        {
+          "key": "B",
+          "text": "[1, 2] ∪ [4, ∞)"
+        },
+        {
+          "key": "C",
+          "text": "(−∞, 1] ∪ (2, 4]"
+        },
+        {
+          "key": "D",
+          "text": "(1, 2) ∪ (4, ∞)"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "A"
+        ]
+      },
+      "explanation": "The correct answer is (A) [1, 2) ∪ [4, ∞).\n\nStep-by-Step Solution\n\n1. Critical points\nZeros of numerator and denominator.\nx = 1, 2, 4\nUse the wavy curve method.\n\n2. Sign chart\nFor x > 4 the expression is positive and signs alternate across each point.\nx > 4: +\n2 < x < 4: −\n1 < x < 2: +\nx < 1: −\nTake the positive regions.\n\n3. Endpoints\nx = 1 and x = 4 give zero (included); x = 2 makes the denominator zero (excluded).\nx ∈ [1, 2) ∪ [4, ∞)\n[1, 2) ∪ [4, ∞)",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Quadratic Equations and Inequalities",
+      "topic": "Sign analysis of a rational inequality",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "M4",
+      "section": "MATHEMATICS",
+      "type": "single_correct",
+      "number": 4,
+      "stem": "The value of sin 18° · cos 36° is",
+      "options": [
+        {
+          "key": "A",
+          "text": "1/2"
+        },
+        {
+          "key": "B",
+          "text": "1/4"
+        },
+        {
+          "key": "C",
+          "text": "1/8"
+        },
+        {
+          "key": "D",
+          "text": "√5/4"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "B"
+        ]
+      },
+      "explanation": "The correct answer is (B) 1/4.\n\nStep-by-Step Solution\n\n1. Multiply and divide by cos 18°\nThis lets us use double angle identities.\nsin18° cos36° = (sin18° cos18° cos36°)/cos18°\nUse sin2A = 2 sinA cosA.\n\n2. Apply double angle twice\n2sin18°cos18° = sin36°, then 2sin36°cos36° = sin72°.\n= (sin72°)/(4 cos18°)\nsin72° = cos18°\n\n3. Result\nCancel cos18°.\n= cos18°/(4cos18°)\n= 1/4",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Trigonometry",
+      "topic": "Exact trigonometric values and identities",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "M5",
+      "section": "MATHEMATICS",
+      "type": "single_correct",
+      "number": 5,
+      "stem": "The value of cos 20° · cos 40° · cos 60° · cos 80° is",
+      "options": [
+        {
+          "key": "A",
+          "text": "1/8"
+        },
+        {
+          "key": "B",
+          "text": "1/16"
+        },
+        {
+          "key": "C",
+          "text": "1/4"
+        },
+        {
+          "key": "D",
+          "text": "1/32"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "B"
+        ]
+      },
+      "explanation": "The correct answer is (B) 1/16.\n\nStep-by-Step Solution\n\n1. Product of three cosines\nUse cosA cos(60° − A) cos(60° + A) = cos3A / 4.\nA = 20°: cos20° cos40° cos80° = cos60° / 4\ncos60° = 1/2, so this product = 1/8.\n\n2. Include cos 60°\nMultiply the result by cos60° = 1/2.\nProduct = (1/8)(1/2)\nMultiply.\n\n3. Result\nSimplify.\nProduct = 1/16\n1/16",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Trigonometry",
+      "topic": "Product identity for multiple cosine angles",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "M6",
+      "section": "MATHEMATICS",
+      "type": "single_correct",
+      "number": 6,
+      "stem": "The maximum value of 5cosθ + 3cos(θ + π/3) + 3 is",
+      "options": [
+        {
+          "key": "A",
+          "text": "4"
+        },
+        {
+          "key": "B",
+          "text": "7"
+        },
+        {
+          "key": "C",
+          "text": "10"
+        },
+        {
+          "key": "D",
+          "text": "13"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "C"
+        ]
+      },
+      "explanation": "The correct answer is (C) 10.\n\nStep-by-Step Solution\n\n1. Expand the second cosine\nUse cos(A + B) with cos(π/3) = 1/2, sin(π/3) = √3/2.\n3cos(θ + π/3) = (3/2)cosθ − (3√3/2)sinθ\nCombine with 5cosθ.\n\n2. Write in the form a cosθ + b sinθ\nCollect coefficients.\na = 5 + 3/2 = 13/2\nb = −3√3/2\nAmplitude = √(a² + b²)\n\n3. Amplitude and maximum\nEvaluate and add the constant 3.\n√(169/4 + 27/4) = √49 = 7\nMax = 7 + 3\nMaximum = 10",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Trigonometry",
+      "topic": "Maximum of a trigonometric expression",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "M7",
+      "section": "MATHEMATICS",
+      "type": "single_correct",
+      "number": 7,
+      "stem": "If the equations x² + ax + b = 0 and x² + bx + a = 0 (a ≠ b) have a common root, then a + b is equal to",
+      "options": [
+        {
+          "key": "A",
+          "text": "−1"
+        },
+        {
+          "key": "B",
+          "text": "1"
+        },
+        {
+          "key": "C",
+          "text": "3"
+        },
+        {
+          "key": "D",
+          "text": "4"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "A"
+        ]
+      },
+      "explanation": "The correct answer is (A) −1.\n\nStep-by-Step Solution\n\n1. Subtract the equations\nThe common root satisfies both.\n(a − b)x + (b − a) = 0\n(a − b)(x − 1) = 0\n\n2. Common root\nSince a ≠ b, divide by (a − b).\nx = 1\nSubstitute in the first equation.\n\n3. Solve\nPut x = 1.\n1 + a + b = 0\na + b = −1",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Quadratic Equations and Inequalities",
+      "topic": "Common root of two quadratic equations",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "M8",
+      "section": "MATHEMATICS",
+      "type": "single_correct",
+      "number": 8,
+      "stem": "For real numbers α and β, the minimum value of (x − α)(x − β) is",
+      "options": [
+        {
+          "key": "A",
+          "text": "0"
+        },
+        {
+          "key": "B",
+          "text": "αβ"
+        },
+        {
+          "key": "C",
+          "text": "¼(α − β)²"
+        },
+        {
+          "key": "D",
+          "text": "−¼(α − β)²"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "D"
+        ]
+      },
+      "explanation": "The correct answer is (D) −¼(α − β)².\n\nStep-by-Step Solution\n\n1. Expand\nThe expression is an upward parabola.\nf(x) = x² − (α + β)x + αβ\nMinimum occurs at the vertex.\n\n2. Vertex\nx = (α + β)/2.\nf_min = (4αβ − (α + β)²)/4\n= −(α − β)²/4\n\n3. Result\nSimplify the numerator.\n4αβ − (α + β)² = −(α − β)²\nf_min = −¼(α − β)²",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Quadratic Equations and Inequalities",
+      "topic": "Minimum value of a quadratic expression",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "M9",
+      "section": "MATHEMATICS",
+      "type": "single_correct",
+      "number": 9,
+      "stem": "If the quadratic equation 2x² − (a³ + 8a − 1)x + a² − 4a = 0 has roots of opposite signs, then",
+      "options": [
+        {
+          "key": "A",
+          "text": "a ≤ 0"
+        },
+        {
+          "key": "B",
+          "text": "0 < a < 4"
+        },
+        {
+          "key": "C",
+          "text": "4 ≤ a < 8"
+        },
+        {
+          "key": "D",
+          "text": "a ≥ 8"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "B"
+        ]
+      },
+      "explanation": "The correct answer is (B) 0 < a < 4.\n\nStep-by-Step Solution\n\n1. Condition for opposite signs\nThe product of roots must be negative.\nProduct = (a² − 4a)/2 < 0\na(a − 4) < 0\n\n2. Check the discriminant\nIf product < 0, roots are automatically real and distinct.\nD = b² − 4ac > 0 since ac < 0\nNo extra condition.\n\n3. Solve\nProduct of factors negative between the roots.\na(a − 4) < 0\n0 < a < 4",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Quadratic Equations and Inequalities",
+      "topic": "Signs of roots and parameter range",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "M10",
+      "section": "MATHEMATICS",
+      "type": "single_correct",
+      "number": 10,
+      "stem": "The sum 1 × 1! + 2 × 2! + 3 × 3! + … + 50 × 50! equals",
+      "options": [
+        {
+          "key": "A",
+          "text": "51!"
+        },
+        {
+          "key": "B",
+          "text": "51! − 1"
+        },
+        {
+          "key": "C",
+          "text": "51! + 1"
+        },
+        {
+          "key": "D",
+          "text": "2 × 51!"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "B"
+        ]
+      },
+      "explanation": "The correct answer is (B) 51! − 1.\n\nStep-by-Step Solution\n\n1. Rewrite the general term\nUse r = (r + 1) − 1.\nr · r! = (r + 1)r! − r! = (r + 1)! − r!\nThe sum telescopes.\n\n2. Sum from r = 1 to 50\nWrite the terms.\nΣ[(r + 1)! − r!] = (2! − 1!) + (3! − 2!) + … + (51! − 50!)\nMiddle terms cancel.\n\n3. Result\nOnly the extreme terms survive.\n= 51! − 1!\n= 51! − 1",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Sequences and Series",
+      "topic": "Telescoping sum involving factorials",
+      "difficulty": "easy"
+    },
+    {
+      "id": "M11",
+      "section": "MATHEMATICS",
+      "type": "single_correct",
+      "number": 11,
+      "stem": "If a, b, c are positive real numbers, the least value of (a + b + c)(1/a + 1/b + 1/c) is",
+      "options": [
+        {
+          "key": "A",
+          "text": "1"
+        },
+        {
+          "key": "B",
+          "text": "6"
+        },
+        {
+          "key": "C",
+          "text": "9"
+        },
+        {
+          "key": "D",
+          "text": "None of these"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "C"
+        ]
+      },
+      "explanation": "The correct answer is (C) 9.\n\nStep-by-Step Solution\n\n1. Apply AM ≥ GM to the first factor\nFor three positive numbers.\na + b + c ≥ 3(abc)^(1/3)\nApply to the second factor too.\n\n2. Apply AM ≥ GM to the reciprocals\nSame for the second bracket.\n1/a + 1/b + 1/c ≥ 3(abc)^(−1/3)\nMultiply the two inequalities.\n\n3. Multiply\nThe abc terms cancel.\nProduct ≥ 3 × 3 = 9\nMinimum = 9, attained when a = b = c",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Basic Mathematics",
+      "topic": "AM-GM/Cauchy-Schwarz inequality and minimum value",
+      "difficulty": "easy"
+    },
+    {
+      "id": "M12",
+      "section": "MATHEMATICS",
+      "type": "single_correct",
+      "number": 12,
+      "stem": "If n + 2(n − 1) + 3(n − 2) + … + (n − 1)·2 + n·1 = α n(n + 1)(n + 2), then α =",
+      "options": [
+        {
+          "key": "A",
+          "text": "1/2"
+        },
+        {
+          "key": "B",
+          "text": "1/3"
+        },
+        {
+          "key": "C",
+          "text": "1/5"
+        },
+        {
+          "key": "D",
+          "text": "1/6"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "D"
+        ]
+      },
+      "explanation": "The correct answer is (D) 1/6.\n\nStep-by-Step Solution\n\n1. General term\nThe r-th term is r(n − r + 1).\nSum = Σ r(n + 1 − r), r = 1 to n\nSplit the sum.\n\n2. Use standard sums\nΣr = n(n + 1)/2 and Σr² = n(n + 1)(2n + 1)/6.\n= (n + 1) n(n + 1)/2 − n(n + 1)(2n + 1)/6\nTake n(n + 1)/6 common.\n\n3. Simplify\nCombine the brackets.\n= [n(n + 1)/6][3(n + 1) − (2n + 1)]\n= n(n + 1)(n + 2)/6\nα = 1/6",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Sequences and Series",
+      "topic": "Evaluation of a weighted finite sum",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "M13",
+      "section": "MATHEMATICS",
+      "type": "single_correct",
+      "number": 13,
+      "stem": "The equation z z̄ + (2 − 3i)z + (2 + 3i)z̄ + 4 = 0 represents a circle of radius",
+      "options": [
+        {
+          "key": "A",
+          "text": "2 units"
+        },
+        {
+          "key": "B",
+          "text": "3 units"
+        },
+        {
+          "key": "C",
+          "text": "4 units"
+        },
+        {
+          "key": "D",
+          "text": "6 units"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "B"
+        ]
+      },
+      "explanation": "The correct answer is (B) 3 units.\n\nStep-by-Step Solution\n\n1. Complete the product\nNote that |z + 2 + 3i|² = (z + 2 + 3i)(z̄ + 2 − 3i).\n= z z̄ + (2 − 3i)z + (2 + 3i)z̄ + 13\nRewrite the given equation.\n\n2. Rewrite\nReplace the first three terms.\n|z + 2 + 3i|² − 13 + 4 = 0\n|z + 2 + 3i|² = 9\n\n3. Radius\nCentre is −2 − 3i.\n|z − (−2 − 3i)| = 3\nRadius = 3 units",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Complex Numbers",
+      "topic": "Locus in the Argand plane and circle equation",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "M14",
+      "section": "MATHEMATICS",
+      "type": "single_correct",
+      "number": 14,
+      "stem": "The value of [(1 + √3 i)/(1 − √3 i)]⁶⁴ + [(1 − √3 i)/(1 + √3 i)]⁶⁴ is",
+      "options": [
+        {
+          "key": "A",
+          "text": "0"
+        },
+        {
+          "key": "B",
+          "text": "−1"
+        },
+        {
+          "key": "C",
+          "text": "1"
+        },
+        {
+          "key": "D",
+          "text": "i"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "B"
+        ]
+      },
+      "explanation": "The correct answer is (B) −1.\n\nStep-by-Step Solution\n\n1. Polar form\n1 + √3i = 2e^(iπ/3) and 1 − √3i = 2e^(−iπ/3).\nRatio = e^(i2π/3)\nRaise to power 64.\n\n2. Power\nAngle becomes 64 × 2π/3 = 128π/3.\n128π/3 = 42π + 2π/3\n42π is a multiple of 2π, so the angle is 2π/3.\n\n3. Add the reciprocal\nThe second term is the conjugate.\nSum = 2cos(2π/3) = 2(−1/2)\nSum = −1",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Complex Numbers",
+      "topic": "De Moivre's theorem and powers of a complex ratio",
+      "difficulty": "tough"
+    },
+    {
+      "id": "M15",
+      "section": "MATHEMATICS",
+      "type": "single_correct",
+      "number": 15,
+      "stem": "If 1, z₁, z₂, …, z_(n−1) are the n-th roots of unity, then (1 − z₁)(1 − z₂)…(1 − z_(n−1)) is equal to",
+      "options": [
+        {
+          "key": "A",
+          "text": "0"
+        },
+        {
+          "key": "B",
+          "text": "n − 1"
+        },
+        {
+          "key": "C",
+          "text": "n"
+        },
+        {
+          "key": "D",
+          "text": "1"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "C"
+        ]
+      },
+      "explanation": "The correct answer is (C) n.\n\nStep-by-Step Solution\n\n1. Factorise xⁿ − 1\nAll n-th roots of unity are its roots.\nxⁿ − 1 = (x − 1)(x − z₁)…(x − z_(n−1))\nDivide by (x − 1).\n\n2. Divide\nCancel (x − 1).\n1 + x + x² + … + x^(n−1) = (x − z₁)…(x − z_(n−1))\nPut x = 1.\n\n3. Evaluate\nThe left side has n terms, each equal to 1.\n(1 − z₁)…(1 − z_(n−1)) = n\nValue = n",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Complex Numbers",
+      "topic": "Roots of unity and product identity",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "M16",
+      "section": "MATHEMATICS",
+      "type": "single_correct",
+      "number": 16,
+      "stem": "The number of zeros at the end of 100! is",
+      "options": [
+        {
+          "key": "A",
+          "text": "21"
+        },
+        {
+          "key": "B",
+          "text": "22"
+        },
+        {
+          "key": "C",
+          "text": "23"
+        },
+        {
+          "key": "D",
+          "text": "24"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "D"
+        ]
+      },
+      "explanation": "The correct answer is (D) 24.\n\nStep-by-Step Solution\n\n1. Zeros come from factors of 5\nThere are more 2s than 5s in 100!.\nZeros = exponent of 5 in 100!\nUse Legendre's formula.\n\n2. Count\nAdd the floor quotients.\n⌊100/5⌋ + ⌊100/25⌋ + ⌊100/125⌋\n20 + 4 + 0\n\n3. Result\nSum.\n20 + 4\n24 zeros",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Basic Mathematics",
+      "topic": "Prime factors and trailing zeros of a factorial",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "M17",
+      "section": "MATHEMATICS",
+      "type": "single_correct",
+      "number": 17,
+      "stem": "All the letters of the word ABRACADABRA are arranged in all possible ways. The number of arrangements in which all the vowels are together is",
+      "options": [
+        {
+          "key": "A",
+          "text": "1200"
+        },
+        {
+          "key": "B",
+          "text": "1240"
+        },
+        {
+          "key": "C",
+          "text": "1220"
+        },
+        {
+          "key": "D",
+          "text": "1260"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "D"
+        ]
+      },
+      "explanation": "The correct answer is (D) 1260.\n\nStep-by-Step Solution\n\n1. Identify letters\nABRACADABRA has A×5, B×2, R×2, C×1, D×1; all vowels are A.\nVowel block = AAAAA (one arrangement)\nTreat the vowels as one block.\n\n2. Objects to arrange\nBlock + B, B, R, R, C, D gives 7 objects with B repeated twice and R twice.\n7!/(2! 2!)\n= 5040/4\n\n3. Result\nDivide.\n5040 / 4\n1260",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Permutations and Combinations",
+      "topic": "Arrangements with repeated letters and grouped vowels",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "M18",
+      "section": "MATHEMATICS",
+      "type": "single_correct",
+      "number": 18,
+      "stem": "The number of nine-digit numbers that can be formed by rearranging the digits of 223355888 so that the odd digits occupy the even positions is",
+      "options": [
+        {
+          "key": "A",
+          "text": "16"
+        },
+        {
+          "key": "B",
+          "text": "36"
+        },
+        {
+          "key": "C",
+          "text": "60"
+        },
+        {
+          "key": "D",
+          "text": "180"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "C"
+        ]
+      },
+      "explanation": "The correct answer is (C) 60.\n\nStep-by-Step Solution\n\n1. Split the digits\nOdd digits are 3, 3, 5, 5 and even digits are 2, 2, 8, 8, 8.\nEven positions: 4 (positions 2, 4, 6, 8)\nOdd positions: 5\nArrange each group separately.\n\n2. Arrange the odd digits\nThey fill the 4 even positions.\n4!/(2! 2!) = 6\nNow the even digits.\n\n3. Arrange the even digits and multiply\nThey fill the 5 odd positions.\n5!/(2! 3!) = 10\nTotal = 6 × 10\n60",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Permutations and Combinations",
+      "topic": "Restricted arrangements of repeated digits",
+      "difficulty": "tough"
+    },
+    {
+      "id": "M19",
+      "section": "MATHEMATICS",
+      "type": "single_correct",
+      "number": 19,
+      "stem": "The term independent of x in the expansion of (x² − 1/x)⁹ is",
+      "options": [
+        {
+          "key": "A",
+          "text": "84"
+        },
+        {
+          "key": "B",
+          "text": "−84"
+        },
+        {
+          "key": "C",
+          "text": "126"
+        },
+        {
+          "key": "D",
+          "text": "36"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "A"
+        ]
+      },
+      "explanation": "The correct answer is (A) 84.\n\nStep-by-Step Solution\n\n1. General term\nT_(r+1) = C(9, r)(x²)^(9−r)(−1/x)^r.\nT_(r+1) = C(9, r)(−1)^r x^(18 − 3r)\nSet the power of x to zero.\n\n2. Find r\n18 − 3r = 0.\nr = 6\nSubstitute r = 6.\n\n3. Value\nC(9, 6) = 84 and (−1)⁶ = 1.\nT₇ = 84\nTerm independent of x = 84",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Binomial Theorem",
+      "topic": "General term and term independent of x",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "M20",
+      "section": "MATHEMATICS",
+      "type": "single_correct",
+      "number": 20,
+      "stem": "If the coefficients of x² and x³ in the expansion of (3 + ax)⁹ are equal, then a is equal to",
+      "options": [
+        {
+          "key": "A",
+          "text": "9/7"
+        },
+        {
+          "key": "B",
+          "text": "7/9"
+        },
+        {
+          "key": "C",
+          "text": "3/7"
+        },
+        {
+          "key": "D",
+          "text": "7/3"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "A"
+        ]
+      },
+      "explanation": "The correct answer is (A) 9/7.\n\nStep-by-Step Solution\n\n1. Write the two coefficients\nGeneral term: C(9, r) 3^(9−r) a^r xʳ.\nCoeff of x² = C(9, 2) 3⁷ a²\nCoeff of x³ = C(9, 3) 3⁶ a³\nEquate them.\n\n2. Equate\nCancel common factors 3⁶ a².\n36 × 3 = 84a\n108 = 84a\n\n3. Solve\nDivide.\na = 108/84\na = 9/7",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Binomial Theorem",
+      "topic": "Equality of coefficients in an expansion",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "M21",
+      "section": "MATHEMATICS",
+      "type": "integer_numerical",
+      "number": 21,
+      "stem": "If x² − 10ax − 11b = 0 has roots c and d, and x² − 10cx − 11d = 0 has roots a and b, then a + b + c + d = ______.",
+      "options": [],
+      "answer": {
+        "value": 1210,
+        "tolerance": 0
+      },
+      "explanation": "The correct answer is 1210. a + b + c + d = 1210.\n\nStep-by-Step Solution\n\n1. Sum and product relations\nFrom the two equations.\nc + d = 10a, cd = −11b\na + b = 10c, ab = −11d\nAdd the sums: a + b + c + d = 10(a + c).\n\n2. Use that a and c are roots\nSubtract the equations a² − 10ac − 11d = 0 and c² − 10ac − 11b = 0.\na² − c² − 11(d − b) = 0\nWith d = 10a − c, b = 10c − a: d − b = 11(a − c)\n(a − c)(a + c) − 121(a − c) = 0\n\n3. Solve\nFor a ≠ c, divide by (a − c).\na + c = 121\na + b + c + d = 10 × 121 = 1210",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Quadratic Equations and Inequalities",
+      "topic": "Linked quadratic equations and relations between roots",
+      "difficulty": "tough"
+    },
+    {
+      "id": "M22",
+      "section": "MATHEMATICS",
+      "type": "integer_numerical",
+      "number": 22,
+      "stem": "The sum of four numbers in an arithmetic progression is 48 and the ratio of the product of the extremes to the product of the two middle terms is 27 : 35. The largest term is ______.",
+      "options": [],
+      "answer": {
+        "value": 18,
+        "tolerance": 0
+      },
+      "explanation": "The correct answer is 18. The largest term is 18.\n\nStep-by-Step Solution\n\n1. Choose the terms\nLet the terms be a − 3d, a − d, a + d, a + 3d.\n4a = 48\na = 12\n\n2. Use the ratio\nProduct of extremes / product of means.\n(a² − 9d²)/(a² − d²) = 27/35\n35(144 − 9d²) = 27(144 − d²)\n5040 − 315d² = 3888 − 27d² ⇒ d² = 4\n\n3. Largest term\nTake d = 2 (positive).\na + 3d = 12 + 6\n18",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Sequences and Series",
+      "topic": "Arithmetic progression with a product constraint",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "M23",
+      "section": "MATHEMATICS",
+      "type": "integer_numerical",
+      "number": 23,
+      "stem": "If Im(−1/z) = 1/6, the locus of z is a circle of area kπ square units. The value of k is ______.",
+      "options": [],
+      "answer": {
+        "value": 9,
+        "tolerance": 0
+      },
+      "explanation": "The correct answer is 9. k = 9.\n\nStep-by-Step Solution\n\n1. Compute Im(−1/z)\nLet z = x + iy; then −1/z = −z̄/|z|².\nIm(−1/z) = y/(x² + y²)\nSet equal to 1/6.\n\n2. Locus\nCross-multiply.\nx² + y² = 6y\nx² + (y − 3)² = 9\nCentre (0, 3) and radius 3.\n\n3. Area\nArea = πr².\nArea = π × 9\nk = 9",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Complex Numbers",
+      "topic": "Locus of a reciprocal complex expression",
+      "difficulty": "tough"
+    },
+    {
+      "id": "M24",
+      "section": "MATHEMATICS",
+      "type": "integer_numerical",
+      "number": 24,
+      "stem": "Three children, each accompanied by a guardian, seek admission in a school. The principal interviews all the 6 persons one after another, such that no child is interviewed before its guardian. The number of ways this can be done is ______.",
+      "options": [],
+      "answer": {
+        "value": 90,
+        "tolerance": 0
+      },
+      "explanation": "The correct answer is 90. The number of ways is 90.\n\nStep-by-Step Solution\n\n1. Total arrangements\nArrange all 6 distinct persons.\n6! = 720\nConsider each (guardian, child) pair.\n\n2. Fraction satisfying the condition\nIn each pair, exactly half the orders have the guardian first, independently for 3 pairs.\nFactor = (1/2)³\nNumber = 720/8\n\n3. Result\nDivide.\n720 / 8\n90",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Permutations and Combinations",
+      "topic": "Restricted linear arrangements with precedence conditions",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "M25",
+      "section": "MATHEMATICS",
+      "type": "integer_numerical",
+      "number": 25,
+      "stem": "The remainder when 7¹⁰³ is divided by 25 is ______.",
+      "options": [],
+      "answer": {
+        "value": 18,
+        "tolerance": 0
+      },
+      "explanation": "The correct answer is 18. The remainder is 18.\n\nStep-by-Step Solution\n\n1. Rewrite using a binomial\n7² = 49 = 50 − 1.\n7¹⁰³ = 7 · (7²)⁵¹ = 7(50 − 1)⁵¹\nExpand with the binomial theorem.\n\n2. Expand\nAll terms except the last contain a factor of 50.\n(50 − 1)⁵¹ = 50k + (−1)⁵¹ = 50k − 1\nSo 7¹⁰³ = 350k − 7.\n\n3. Remainder mod 25\n350k is divisible by 25.\n−7 ≡ 25 − 7 (mod 25)\nRemainder = 18",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Basic Mathematics",
+      "topic": "Remainders and cyclicity of powers modulo an integer",
+      "difficulty": "moderate"
+    }
+  ]
+}

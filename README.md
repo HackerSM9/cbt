@@ -48,6 +48,22 @@ reference; a subject score cannot establish JEE Advanced eligibility.
 - [Shiksha: 2026 marks, percentile and rank](https://www.shiksha.com/engineering/articles/jee-main-marks-vs-percentile-blogId-28413) — describes separate subject percentiles and that rank is based on overall percentile.
 - [Indian Express: 2026 results and cutoffs](https://indianexpress.com/article/education/jee-main-2026-results-cut-off-announced-jee-advanced-competition-gets-stiff-cutoff-increases-jeemain-nta-nic-in-10646872/) — reports the 15,38,468 unique candidates and the 93.4123549 UR cutoff from the result announcement.
 
+## Optional topic-analysis metadata
+
+Question objects may include optional `chapter`, `topic`, and `difficulty` fields:
+
+```json
+{
+  "chapter": "Electrostatics",
+  "topic": "Electric potential",
+  "difficulty": "moderate"
+}
+```
+
+`difficulty` accepts `easy`, `moderate`, or `tough`. Existing v1.0 papers remain valid without these fields. The result screen starts with the paper difficulty summary, followed by tabs for each subject. Selecting a subject shows its score and correct/incorrect/skipped doughnut chart, then a question-by-question list with chapter, topic, difficulty, result, marks, and time. It also suggests a starting difficulty curve when at least 60% of the questions are tagged and one difficulty is at least half of the tagged questions. This is based on author-provided tags, not AI recognition; students can still select another curve. Topic analysis runs locally in the browser.
+
+The built-in **Load Sample Paper** button starts the tagged 75-question JEE mock in [`samples/jee-mock-test-set-1.json`](samples/jee-mock-test-set-1.json) (25 questions per subject). A smaller 25-question Physics analysis demo is also available at [`samples/physics-topic-analysis-demo.json`](samples/physics-topic-analysis-demo.json). Submit a test to view the topic analysis.
+
 ## Tests
 
 Run the dependency-free regression tests with Node.js:
