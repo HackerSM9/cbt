@@ -1500,7 +1500,8 @@ button {
   white-space: pre-wrap;
 }
 
-/* Options Area */
+/* Options Area — NTA portal layout:
+   numbered option lines on top, radio button row underneath */
 .options-area {
   display: flex;
   flex-direction: column;
@@ -1508,6 +1509,119 @@ button {
   margin-bottom: 20px;
 }
 
+.options-label {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--exam-stem);
+}
+
+.option-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Display-only like the NTA portal: clicking these does nothing,
+   only the radio row below selects an answer */
+.option-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 6px 8px;
+  border-radius: 4px;
+  color: var(--exam-opt-text);
+  font-size: 15px;
+  line-height: 1.6;
+  user-select: text;
+}
+
+.option-index {
+  min-width: 22px;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+/* Radio / checkbox row: fixed distance between each choice */
+.option-choice-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 40px;
+  padding-top: 14px;
+}
+
+.option-choice {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 4px;
+  background: none;
+  border: none;
+  font: inherit;
+  color: var(--exam-opt-text);
+  cursor: pointer;
+  border-radius: 4px;
+  touch-action: manipulation;
+}
+
+.choice-dot {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 2px solid var(--exam-radio-border);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  transition: border-color var(--transition), background var(--transition);
+}
+
+.option-choice:hover .choice-dot {
+  border-color: var(--exam-opt-selected-border);
+}
+
+.option-choice.selected .choice-dot {
+  border-color: var(--exam-opt-selected-border);
+  background: var(--exam-opt-selected-border);
+}
+
+.option-choice.selected .choice-dot::after {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #fff;
+}
+
+.choice-num {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+/* Multiple-correct questions use checkbox-style squares */
+.options-area.multi .choice-dot {
+  border-radius: 4px;
+}
+
+.options-area.multi .option-choice.selected .choice-dot::after {
+  width: 10px;
+  height: 6px;
+  border-radius: 0;
+  background: transparent;
+  border-left: 2px solid #fff;
+  border-bottom: 2px solid #fff;
+  transform: translateY(-2px) rotate(-45deg);
+}
+
+@media (max-width: 640px) {
+  .option-list {
+    gap: 14px;
+  }
+  .option-choice-row {
+    gap: 10px 22px;
+  }
+}
+
+/* Answer-review option highlights (question detail modal) */
 .option-item {
   display: flex;
   align-items: center;
@@ -1531,7 +1645,6 @@ button {
   background: var(--exam-opt-selected-bg);
 }
 
-/* Answer-review states (question detail modal) */
 .option-item.opt-state-correct {
   border-color: var(--opt-correct);
   background: var(--opt-correct-bg);
@@ -1540,34 +1653,6 @@ button {
 .option-item.opt-state-user {
   border-color: var(--opt-user);
   background: var(--opt-user-bg);
-}
-
-.option-radio {
-  width: 18px;
-  height: 18px;
-  border-radius: 50%;
-  border: 2px solid var(--exam-radio-border);
-  display: grid;
-  place-items: center;
-  flex-shrink: 0;
-}
-
-.option-item.selected .option-radio {
-  border-color: var(--exam-opt-selected-border);
-  background: var(--exam-opt-selected-border);
-}
-
-.option-radio::after {
-  content: "";
-  width: 6px;
-  height: 6px;
-  background: #fff;
-  border-radius: 50%;
-  display: none;
-}
-
-.option-item.selected .option-radio::after {
-  display: block;
 }
 
 .option-key {
@@ -1720,20 +1805,25 @@ button {
   flex-shrink: 0;
 }
 
+/* Two equal columns so the second column of icons stays on a fixed vertical
+   line no matter how wide the first column's label is (space-between made
+   each row's second item drift with its own content width). */
 .legend-row {
-  display: flex;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: 8px;
+  align-items: center;
 }
 
 .legend-row.full {
-  flex-direction: column;
+  grid-template-columns: minmax(0, 1fr);
 }
 
 .leg-item {
   display: flex;
   align-items: center;
   gap: 8px;
+  min-width: 0;
   font-size: 11px;
   color: var(--exam-leg-text);
 }

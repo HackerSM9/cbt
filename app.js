@@ -1471,22 +1471,41 @@
 
     if (q.type === "integer_numerical") {
       optArea.innerHTML = "";
+      optArea.classList.remove("multi");
       numArea.hidden = false;
       const input = $("#num-input");
       input.value = draft.numerical || "";
     } else {
       numArea.hidden = true;
       const selected = new Set(draft.selectedKeys || []);
-      optArea.innerHTML = (q.options || [])
-        .map((opt) => {
-          const sel = selected.has(opt.key) ? "selected" : "";
-          return `<div class="option-item ${sel}" data-key="${escapeHtml(opt.key)}">
-            <div class="option-radio"></div>
-            <span class="option-key">${escapeHtml(opt.key)})</span>
+      const multi = q.type === "multiple_correct";
+      optArea.classList.toggle("multi", multi);
+      const opts = q.options || [];
+
+      // NTA portal layout: "Options :" heading + numbered option lines that are
+      // inert display-only text, then a separate evenly-spaced radio row
+      // underneath — only the radio buttons actually select an answer.
+      const rows = opts
+        .map(
+          (opt, i) => `<div class="option-row">
+            <span class="option-index">${i + 1}.</span>
             <span class="option-text">${escapeHtml(opt.text)}</span>
-          </div>`;
+          </div>`
+        )
+        .join("");
+      const choices = opts
+        .map((opt, i) => {
+          const sel = selected.has(opt.key);
+          return `<button type="button" class="option-choice${sel ? " selected" : ""}" data-key="${escapeHtml(opt.key)}" aria-pressed="${sel}">
+            <span class="choice-dot"></span>
+            <span class="choice-num">${i + 1})</span>
+          </button>`;
         })
         .join("");
+      optArea.innerHTML = `
+        <div class="options-label">Options :</div>
+        <div class="option-list">${rows}</div>
+        <div class="option-choice-row">${choices}</div>`;
     }
 
     renderSectionTabs();
@@ -2092,11 +2111,12 @@
       ensureFullscreenForScreen("exam");
     });
 
-    // Option Selection
+    // Option Selection (NTA behaviour: only the radio buttons are functional —
+    // the numbered option lines above them are display-only)
     $("#options-area").addEventListener("click", (e) => {
-      const item = e.target.closest(".option-item");
-      if (!item) return;
-      selectOption(item.dataset.key);
+      const choice = e.target.closest(".option-choice");
+      if (!choice) return;
+      selectOption(choice.dataset.key);
     });
 
     // Numerical Input Event
