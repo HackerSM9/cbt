@@ -244,7 +244,7 @@
   });
 
   // The sample is kept as one canonical, tagged JSON file and loaded on demand.
-  const SAMPLE_PAPER_URL = "./samples/jee-mock-test-set-1.json";
+  const SAMPLE_PAPER_URL = "./jee-mock-test-rich-set-1.json";
 
   // ─────────────────────────────────────────────────────────────
   // State
@@ -348,6 +348,50 @@
       .replace(/>/g, "&gt;")
       .replace(/"/g, "&quot;")
       .replace(/'/g, "&#39;");
+  }
+
+  function renderRich(str) {
+    const text = String(str ?? "");
+    const katexLib = typeof katex !== "undefined" ? katex : null;
+    const plain = (t) => escapeHtml(t).replace(/\\\$/g, "$");
+    if (!katexLib || text.indexOf("$") === -1) return plain(text);
+    const re = /(?<!\\)\$\$([\s\S]+?)(?<!\\)\$\$|(?<!\\)\$([^$\n]+?)(?<!\\)\$/g;
+    let out = "";
+    let last = 0;
+    let m;
+    while ((m = re.exec(text)) !== null) {
+      out += plain(text.slice(last, m.index));
+      const display = m[1] !== undefined;
+      try {
+        out += katexLib.renderToString((display ? m[1] : m[2]).trim(), {
+          displayMode: display,
+          throwOnError: false,
+          output: "html",
+          strict: "ignore",
+        });
+      } catch (err) {
+        out += escapeHtml(m[0]);
+      }
+      last = m.index + m[0].length;
+    }
+    return out + plain(text.slice(last));
+  }
+
+  // Only image data URIs, https URLs and relative paths are allowed.
+  function safeImageSrc(src) {
+    if (typeof src !== "string") return "";
+    const v = src.trim();
+    if (!v) return "";
+    if (/^data:image\/(png|jpeg|jpg|gif|webp|svg\+xml);base64,[a-z0-9+/=]+$/i.test(v)) return v;
+    if (/^https:\/\//i.test(v)) return v;
+    if (/^(?![a-z][a-z0-9+.-]*:)(?!\/\/)[^\s"'<>]+$/i.test(v)) return v;
+    return "";
+  }
+
+  function figureHtml(src, cls) {
+    const safe = safeImageSrc(src);
+    if (!safe) return "";
+    return `<span class="${cls || "q-figure"}"><img src="${escapeHtml(safe)}" alt="Figure" draggable="false"></span>`;
   }
 
   function formatTime(totalSec) {
@@ -1464,7 +1508,7 @@
     $("#q-num").textContent = `Question ${q.number}`;
     $("#q-type-badge").textContent = TYPE_LABELS[q.type] || q.type;
     $("#q-section-badge").textContent = q.section;
-    $("#q-stem").textContent = q.stem || "";
+    $("#q-stem").innerHTML = renderRich(q.stem) + figureHtml(q.figure);
 
     const optArea = $("#options-area");
     const numArea = $("#numerical-area");
@@ -1489,7 +1533,7 @@
         .map(
           (opt, i) => `<div class="option-row">
             <span class="option-index">${i + 1}.</span>
-            <span class="option-text">${escapeHtml(opt.text)}</span>
+            <span class="option-text">${renderRich(opt.text)}${figureHtml(opt.image, "opt-figure")}</span>
           </div>`
         )
         .join("");
@@ -1927,7 +1971,7 @@
     $("#qd-qnum").textContent = `Question ${q.number}`;
     $("#qd-subject").textContent = q.section;
     $("#qd-type").textContent = TYPE_LABELS[q.type] || q.type;
-    $("#qd-stem").textContent = q.stem || "";
+    $("#qd-stem").innerHTML = renderRich(q.stem) + figureHtml(q.figure);
 
     const optArea = $("#qd-options");
     const numArea = $("#qd-numerical");
@@ -1954,7 +1998,7 @@
 
           return `<div class="option-item" ${borderCls}>
             <span class="option-key">${escapeHtml(opt.key)})</span>
-            <span class="option-text">${escapeHtml(opt.text)}</span>
+            <span class="option-text">${renderRich(opt.text)}${figureHtml(opt.image, "opt-figure")}</span>
             ${isCorrect ? '<span class="txt-green" style="font-weight:bold;">[Correct]</span>' : ''}
             ${isUser && !isCorrect ? '<span class="txt-red" style="font-weight:bold;">[Your Choice]</span>' : ''}
           </div>`;
@@ -1975,7 +2019,7 @@
     const expBox = $("#qd-explanation-box");
     if (q.explanation) {
       expBox.hidden = false;
-      $("#qd-explanation-text").textContent = q.explanation;
+      $("#qd-explanation-text").innerHTML = renderRich(q.explanation) + figureHtml(q.explanationFigure);
     } else {
       expBox.hidden = true;
     }

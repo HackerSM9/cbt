@@ -233,10 +233,23 @@ test("full-paper curve and pool-to-rank conversion retain their original results
   assert.ok(standing.bestRank <= standing.rank && standing.rank <= standing.worstRank);
 });
 
-test("the built-in JEE sample is the tagged 75-question set with equal subject sections", () => {
+test("the built-in sample is the validated 75-question rich mock", () => {
+  const { api } = createHarness();
+  const sample = JSON.parse(fs.readFileSync(path.join(root, "jee-mock-test-rich-set-1.json"), "utf8"));
+  assert.equal(api.SAMPLE_PAPER_URL, "./jee-mock-test-rich-set-1.json");
+  assert.equal(api.validatePaper(sample).ok, true);
+  assert.equal(sample.schemaVersion, "1.0");
+  assert.equal(sample.appName, "SM9 CBT");
+  assert.equal(sample.questions.length, 75);
+  assert.ok(sample.questions.every((question) => question.marks.correct === 4 && question.marks.incorrect === -1));
+  assert.ok(sample.questions.filter((question) => question.figure).length >= 18);
+  assert.ok(sample.questions.filter((question) => question.explanationFigure).length >= 2);
+  assert.ok(sample.questions.filter((question) => question.options.some((option) => option.image)).length >= 3);
+});
+
+test("the JEE mock sample remains the tagged 75-question set with equal subject sections", () => {
   const { api } = createHarness();
   const sample = JSON.parse(fs.readFileSync(path.join(root, "samples/jee-mock-test-set-1.json"), "utf8"));
-  assert.equal(api.SAMPLE_PAPER_URL, "./samples/jee-mock-test-set-1.json");
   const validation = api.validatePaper(sample);
   assert.equal(validation.ok, true, validation.errors.join("; "));
   assert.equal(sample.questions.length, 75);

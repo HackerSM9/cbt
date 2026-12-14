@@ -62,7 +62,7 @@ Question objects may include optional `chapter`, `topic`, and `difficulty` field
 
 `difficulty` accepts `easy`, `moderate`, or `tough`. Existing v1.0 papers remain valid without these fields. The result screen starts with the paper difficulty summary, followed by tabs for each subject. Selecting a subject shows its score and correct/incorrect/skipped doughnut chart, then a question-by-question list with chapter, topic, difficulty, result, marks, and time. It also suggests a starting difficulty curve when at least 60% of the questions are tagged and one difficulty is at least half of the tagged questions. This is based on author-provided tags, not AI recognition; students can still select another curve. Topic analysis runs locally in the browser.
 
-The built-in **Load Sample Paper** button starts the tagged 75-question JEE mock in [`samples/jee-mock-test-set-1.json`](samples/jee-mock-test-set-1.json) (25 questions per subject). A smaller 25-question Physics analysis demo is also available at [`samples/physics-topic-analysis-demo.json`](samples/physics-topic-analysis-demo.json). Submit a test to view the topic analysis.
+The built-in **Load Sample Paper** button starts the 75-question rich mock in [`jee-mock-test-rich-set-1.json`](jee-mock-test-rich-set-1.json). The three-question rich-content demo is available at [`samples/rich-content-demo.json`](samples/rich-content-demo.json); the tagged JEE mock remains at [`samples/jee-mock-test-set-1.json`](samples/jee-mock-test-set-1.json) (25 questions per subject), and a 25-question Physics analysis demo is at [`samples/physics-topic-analysis-demo.json`](samples/physics-topic-analysis-demo.json). Submit a test to view the topic analysis.
 
 ## Tests
 
@@ -71,3 +71,23 @@ Run the dependency-free regression tests with Node.js:
 ```sh
 node --test tests/jee-standing.test.js
 ```
+
+## Optional rich question content
+
+Question stem, option text, and explanation strings may include inline LaTeX wrapped
+in `$...$` or display LaTeX wrapped in `$$...$$`. In JSON, escape every
+backslash by doubling it, for example `"$\\frac{a}{b}$"`. For a literal dollar
+sign, write `\\$` in the JSON string. Plain Unicode text (including symbols such as `½`, `x²⁄³`,
+and `√`) continues to work as before. Math rendering uses KaTeX; if it is not
+available, the source text is shown.
+
+Questions may also include optional image fields:
+
+- `question.figure`: image shown below the question stem.
+- `option.image`: image shown with that option; the option's `text` may be empty.
+- `question.explanationFigure`: image shown with the explanation.
+
+Image values may be a base64 image data URI (`png`, `jpeg`, `gif`, `webp`, or
+`svg+xml`), an `https://` URL, or a relative path. Other schemes such as
+`javascript:` are ignored. See [`samples/rich-content-demo.json`](samples/rich-content-demo.json)
+for examples.
