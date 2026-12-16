@@ -208,11 +208,6 @@
             <div class="q-header">
               <div class="q-header-left">
                 <span class="q-num" id="q-num">Question 1</span>
-                <span class="q-type-badge" id="q-type-badge">Single Correct</span>
-                <span class="q-section-badge" id="q-section-badge">PHYSICS</span>
-              </div>
-              <div class="q-marks">
-                Marks for correct answer <span class="pos">+4</span> | Negative mark <span class="neg">−1</span>
               </div>
             </div>
 
@@ -224,8 +219,16 @@
               <!-- Numerical Area -->
               <div id="numerical-area" class="numerical-area" hidden>
                 <label class="field-label" for="num-input">Enter Answer / Numerical Value:</label>
-                <input type="text" id="num-input" class="num-input" inputmode="decimal" autocomplete="off" placeholder="Type answer..." />
-                <p class="muted tiny">Answer will be saved ONLY when you click SAVE &amp; NEXT or SAVE &amp; MARK FOR REVIEW.</p>
+                <input type="text" id="num-input" class="num-input" inputmode="none" autocomplete="off" placeholder="Enter numerical value" aria-label="Numerical answer" />
+                <div class="num-keypad" id="num-keypad" aria-label="Numerical keypad">
+                  <button type="button" data-key="7">7</button><button type="button" data-key="8">8</button><button type="button" data-key="9">9</button>
+                  <button type="button" data-key="4">4</button><button type="button" data-key="5">5</button><button type="button" data-key="6">6</button>
+                  <button type="button" data-key="1">1</button><button type="button" data-key="2">2</button><button type="button" data-key="3">3</button>
+                  <button type="button" data-key="0">0</button><button type="button" data-key=".">.</button><button type="button" data-key="-">−</button>
+                  <button type="button" data-key="backspace" class="key-backspace" aria-label="Backspace" title="Backspace"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H21V20H9L2 12L9 4ZM11 9L16 14M16 9L11 14"/></svg></button>
+                  <button type="button" data-key="clear" class="key-clear">Clear All</button>
+                </div>
+                <p class="muted tiny">Use the on-screen keypad to enter your answer.</p>
               </div>
             </div>
           </div>

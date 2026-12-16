@@ -1506,8 +1506,6 @@
     const draft = ensureStagedDraft(q.id);
 
     $("#q-num").textContent = `Question ${q.number}`;
-    $("#q-type-badge").textContent = TYPE_LABELS[q.type] || q.type;
-    $("#q-section-badge").textContent = q.section;
     $("#q-stem").innerHTML = renderRich(q.stem) + figureHtml(q.figure);
 
     const optArea = $("#options-area");
@@ -2164,6 +2162,17 @@
     });
 
     // Numerical Input Event
+    $("#num-keypad").addEventListener("click", (e) => {
+      const button = e.target.closest("button[data-key]");
+      if (!button) return;
+      const input = $("#num-input");
+      const key = button.dataset.key;
+      if (key === "clear") input.value = "";
+      else if (key === "backspace") input.value = input.value.slice(0, -1);
+      else input.value += key;
+      input.dispatchEvent(new Event("input", { bubbles: true }));
+    });
+
     $("#num-input").addEventListener("input", (e) => {
       const q = questions[currentIndex];
       if (!q) return;

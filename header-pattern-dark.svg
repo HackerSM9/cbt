@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 180" preserveAspectRatio="none">
+  <defs>
+    <filter id="soft" x="-5%" y="-20%" width="110%" height="140%"><feGaussianBlur stdDeviation="1"/></filter>
+  </defs>
+  <rect width="1600" height="180" fill="#1a1132"/>
+  <g fill="none" stroke="#a99fd0" stroke-width="2" opacity=".24" stroke-linecap="round" filter="url(#soft)">
+    <path d="M8 112 Q43 139 75 166"/>
+    <path d="M228 42 Q405 65 612 79"/>
+    <path d="M438 179 Q466 124 503 69 Q554 120 611 174"/>
+    <path d="M750 171 Q918 101 1110 7"/>
+    <path d="M789 198 Q811 98 826 4 Q836 104 853 170"/>
+    <path d="M1177 8 Q1181 93 1188 180"/>
+    <path d="M1200 3 Q1281 65 1357 169"/>
+    <path d="M1534 170 Q1554 125 1576 84"/>
+  </g>
+</svg>

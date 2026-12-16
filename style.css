@@ -1263,17 +1263,26 @@ button {
 
 /* ---------- NTA Exam Screen Styling ---------- */
 .nta-exam-topbar {
-  background: var(--exam-topbar-bg);
+  background-color: var(--exam-topbar-bg);
+  background-image: none;
   color: var(--exam-topbar-text);
   border-bottom: 2px solid var(--exam-topbar-border);
-  padding: 5.1px 17px;
-  padding-right: 48px; /* room for the floating theme toggle */
+  padding: 5.1px 30px;
+  padding-right: 58px; /* room for the floating theme toggle */
   display: flex;
   justify-content: flex-start;
   align-items: center;
   gap: 16px;
   flex-wrap: wrap;
   flex-shrink: 0;
+}
+
+:root[data-theme="light"] .nta-exam-topbar {
+  background: #f7f7f7 url("header-pattern.svg") center / 100% 100% no-repeat;
+}
+
+:root[data-theme="dark"] .nta-exam-topbar {
+  background: var(--exam-topbar-bg) url("header-pattern-dark.svg") center / 100% 100% no-repeat;
 }
 
 /* Candidate identification is the only content in the exam masthead, aligned
@@ -1676,6 +1685,37 @@ button {
 .num-input:focus {
   border-color: var(--exam-opt-selected-border);
 }
+
+.num-keypad {
+  display: grid;
+  grid-template-columns: repeat(3, 72px);
+  gap: 7px;
+  width: max-content;
+  margin-top: 10px;
+}
+
+.num-keypad button {
+  min-height: 48px;
+  border: 1px solid var(--exam-input-border);
+  border-radius: 5px;
+  background: var(--exam-input-bg);
+  color: var(--exam-input-text);
+  font: 600 18px var(--sans, Arial, sans-serif);
+  cursor: pointer;
+}
+
+.num-keypad button:active { transform: translateY(1px); }
+.num-keypad .key-backspace svg {
+  width: 25px;
+  height: 25px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vertical-align: middle;
+}
+.num-keypad .key-clear { grid-column: span 2; }
 
 /* NTA Bottom Action Buttons */
 .nta-bottom-actions {
