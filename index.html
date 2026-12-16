@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <title>SM9 CBT</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
-  <link rel="stylesheet" href="style.css?v=1.9.3" />
+  <link rel="stylesheet" href="style.css?v=1.9.8" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -181,15 +181,6 @@
     <section id="screen-exam" class="screen">
       <!-- NTA Header Bar -->
       <header class="nta-exam-topbar">
-        <div class="nta-topbar-brand">
-          <div class="nta-emblem">
-            <img src="logo.jpg" alt="SM9 CBT logo" />
-          </div>
-          <div class="nta-gov-title">
-            <span class="main-txt">SM9 CBT Exam</span>
-            <span class="sub-txt">Be a Perfectionist.</span>
-          </div>
-        </div>
         <div class="nta-topbar-candidate">
           <div class="cand-avatar-box">
             <svg viewBox="0 0 24 24" fill="currentColor" class="cand-svg"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
@@ -213,27 +204,29 @@
       <div class="exam-layout" id="exam-layout-container">
         <!-- Question Content Pane -->
         <main class="question-pane">
-          <div class="q-header">
-            <div class="q-header-left">
-              <span class="q-num" id="q-num">Question 1</span>
-              <span class="q-type-badge" id="q-type-badge">Single Correct</span>
-              <span class="q-section-badge" id="q-section-badge">PHYSICS</span>
+          <div class="question-scroll-area">
+            <div class="q-header">
+              <div class="q-header-left">
+                <span class="q-num" id="q-num">Question 1</span>
+                <span class="q-type-badge" id="q-type-badge">Single Correct</span>
+                <span class="q-section-badge" id="q-section-badge">PHYSICS</span>
+              </div>
+              <div class="q-marks">
+                Marks for correct answer <span class="pos">+4</span> | Negative mark <span class="neg">−1</span>
+              </div>
             </div>
-            <div class="q-marks">
-              Marks for correct answer <span class="pos">+4</span> | Negative mark <span class="neg">−1</span>
-            </div>
-          </div>
 
-          <div class="q-stem-wrapper">
-            <div class="q-stem" id="q-stem"></div>
-            <!-- Options Area -->
-            <div class="options-area" id="options-area"></div>
+            <div class="q-stem-wrapper">
+              <div class="q-stem" id="q-stem"></div>
+              <!-- Options Area -->
+              <div class="options-area" id="options-area"></div>
 
-            <!-- Numerical Area -->
-            <div id="numerical-area" class="numerical-area" hidden>
-              <label class="field-label" for="num-input">Enter Answer / Numerical Value:</label>
-              <input type="text" id="num-input" class="num-input" inputmode="decimal" autocomplete="off" placeholder="Type answer..." />
-              <p class="muted tiny">Answer will be saved ONLY when you click SAVE &amp; NEXT or SAVE &amp; MARK FOR REVIEW.</p>
+              <!-- Numerical Area -->
+              <div id="numerical-area" class="numerical-area" hidden>
+                <label class="field-label" for="num-input">Enter Answer / Numerical Value:</label>
+                <input type="text" id="num-input" class="num-input" inputmode="decimal" autocomplete="off" placeholder="Type answer..." />
+                <p class="muted tiny">Answer will be saved ONLY when you click SAVE &amp; NEXT or SAVE &amp; MARK FOR REVIEW.</p>
+              </div>
             </div>
           </div>
 
@@ -525,6 +518,6 @@
   </div>
 
   <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
-  <script src="app.js?v=1.9.3"></script>
+  <script src="app.js?v=1.9.4"></script>
 </body>
 </html>

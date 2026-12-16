@@ -282,7 +282,7 @@
   --exam-avatar-bg: #cbd5e1;
   --exam-avatar-text: #475569;
   --exam-cand-text: #334155;
-  --exam-cand-lbl: #64748b;
+  --exam-cand-lbl: #5b6066;
   --exam-timer-bg: #0284c7;
   --exam-secbar-bg: #edf2f7;
   --exam-secbar-border: #cbd5e0;
@@ -1266,97 +1266,68 @@ button {
   background: var(--exam-topbar-bg);
   color: var(--exam-topbar-text);
   border-bottom: 2px solid var(--exam-topbar-border);
-  padding: 8px 16px;
-  padding-right: 70px; /* room for the floating theme toggle */
+  padding: 5.1px 17px;
+  padding-right: 48px; /* room for the floating theme toggle */
   display: flex;
-  justify-content: space-between;
+  justify-content: flex-start;
   align-items: center;
   gap: 16px;
   flex-wrap: wrap;
   flex-shrink: 0;
 }
 
-.nta-topbar-brand {
+/* Candidate identification is the only content in the exam masthead, aligned
+   to the left like the NTA portal. */
+.nta-topbar-candidate {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 9.5px;
+  background: transparent;
+  border: 0;
+  padding: 0;
+  border-radius: 0;
 }
 
-.nta-emblem {
-  width: 44px;
-  height: 44px;
-  border-radius: 50%;
-  overflow: hidden;
-  background: var(--exam-emblem-gradient);
-  color: #fff;
+.cand-avatar-box {
+  width: 58px;
+  height: 58px;
+  border: 1.7px solid var(--exam-cand-border);
+  border-radius: 2px;
+  background: var(--exam-cand-bg);
+  color: var(--exam-avatar-text);
   display: grid;
   place-items: center;
   flex: 0 0 auto;
 }
 
-.nta-emblem img {
-  width: 100%;
-  height: 100%;
-  display: block;
-  object-fit: cover;
-}
-
-.nta-gov-title {
-  display: flex;
-  flex-direction: column;
-}
-
-.nta-gov-title .main-txt {
-  font-weight: 700;
-  font-size: 15px;
-  color: var(--exam-title);
-}
-
-.nta-gov-title .sub-txt {
-  font-size: 11px;
-  color: var(--exam-subtitle);
-}
-
-.nta-topbar-candidate {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  background: var(--exam-cand-bg);
-  border: 1px solid var(--exam-cand-border);
-  padding: 6px 12px;
-  border-radius: 6px;
-}
-
-.cand-avatar-box {
-  width: 38px;
-  height: 38px;
-  border-radius: 4px;
-  background: var(--exam-avatar-bg);
-  color: var(--exam-avatar-text);
-  display: grid;
-  place-items: center;
-}
-
 .cand-svg {
-  width: 28px;
-  height: 28px;
+  width: 43px;
+  height: 43px;
 }
 
 .cand-details {
-  font-size: 11.5px;
+  font-size: 12.35px;
   color: var(--exam-cand-text);
   line-height: 1.35;
+  min-width: 0;
 }
 
 .cand-details .lbl {
+  display: inline-block;
+  width: 137px;
   color: var(--exam-cand-lbl);
+}
+
+.cand-details strong,
+.cand-details div > span:not(.lbl):not(.nta-timer-badge) {
+  color: #d88724;
 }
 
 .nta-timer-badge {
   display: inline-block;
   background: var(--exam-timer-bg);
   color: #ffffff;
-  padding: 1px 6px;
+  padding: 1px 4.3px;
   border-radius: 3px;
   font-family: var(--mono);
   font-weight: 700;
@@ -1439,12 +1410,22 @@ button {
   padding: 16px 20px;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  min-height: 0;
+  overflow: hidden;
+  border-right: 1px solid var(--exam-pane-border);
+  background: var(--exam-pane-bg);
+}
+
+/* The prompt and answers are the only part of the question pane that scrolls.
+   Keeping the action bar as a sibling makes its divider and controls stay in
+   view, even when a question has a long stem or many options. */
+.question-scroll-area {
+  flex: 1 1 auto;
+  min-height: 0;
   overflow-y: auto;
   -webkit-overflow-scrolling: touch;
   overscroll-behavior: contain;
-  border-right: 1px solid var(--exam-pane-border);
-  background: var(--exam-pane-bg);
+  scrollbar-gutter: stable;
 }
 
 .q-header {
@@ -1699,6 +1680,7 @@ button {
 /* NTA Bottom Action Buttons */
 .nta-bottom-actions {
   display: flex;
+  flex: 0 0 auto;
   justify-content: space-between;
   align-items: center;
   gap: 10px;
