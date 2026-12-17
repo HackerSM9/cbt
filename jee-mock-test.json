@@ -1,0 +1,2625 @@
+{
+  "schemaVersion": "1.0",
+  "appName": "SM9 CBT",
+  "exam": {
+    "examId": "JEE_MAIN_FULL_MOCK_PCM_75",
+    "examTitle": "JEE Main Full-Length Part-Syllabus Mock Test (PCM - 75 Questions)",
+    "examPattern": "JEE_MAIN",
+    "createdAt": "2026-12-17T00:00:00.000Z",
+    "durationMinutes": 150,
+    "sectionOrder": [
+      "PHYSICS",
+      "CHEMISTRY",
+      "MATHEMATICS"
+    ],
+    "markingScheme": {
+      "correct": 4,
+      "incorrect": -1,
+      "unattempted": 0
+    }
+  },
+  "questions": [
+    {
+      "id": "P1",
+      "section": "PHYSICS",
+      "type": "single_correct",
+      "number": 1,
+      "stem": "Match List - I with List - II:\n\nChoose the correct answer from the options given below:",
+      "options": [
+        {
+          "key": "A",
+          "text": "A-(I), B-(II), C-(III), D-(IV)"
+        },
+        {
+          "key": "B",
+          "text": "A-(IV), B-(III), C-(II), D-(I)"
+        },
+        {
+          "key": "C",
+          "text": "A-(III), B-(IV), C-(II), D-(I)"
+        },
+        {
+          "key": "D",
+          "text": "A-(II), B-(I), C-(IV), D-(III)"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "C"
+        ]
+      },
+      "explanation": "The correct answer is (C): A-(III), B-(IV), C-(II), D-(I).\n\n- (A) Boltzmann constant ($k_B = E/T$): $[ML^2T^{-2}K^{-1}] \\to$ (III)\n- (B) Stefan's constant ($\\sigma = P/(AT^4)$): $[ML^0T^{-3}K^{-4}] \\to$ (IV)\n- (C) Planck's constant ($h = E/\\nu$): $[ML^2T^{-1}] \\to$ (II)\n- (D) Gravitational constant ($G = Fr^2/m^2$): $[M^{-1}L^3T^{-2}] \\to$ (I)",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Units & Measurements",
+      "topic": "Dimensional Analysis",
+      "difficulty": "easy",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NDAiIGhlaWdodD0iMjE4IiB2aWV3Qm94PSIwIDAgNjQwIDIxOCI+CiAgPHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0iI2ZmZmZmZiIvPgogIDxyZWN0IHg9IjIwIiB5PSIxNCIgd2lkdGg9IjYwMCIgaGVpZ2h0PSIxOTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzFmMjkzNyIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICA8cmVjdCB4PSIyMCIgeT0iMTQiIHdpZHRoPSI2MDAiIGhlaWdodD0iMzYiIGZpbGw9IiNmM2Y0ZjYiIHN0cm9rZT0iIzFmMjkzNyIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICA8bGluZSB4MT0iMzIwIiB5MT0iMTQiIHgyPSIzMjAiIHkyPSIyMDQiIHN0cm9rZT0iIzFmMjkzNyIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICA8dGV4dCB4PSIxNzAiIHk9IjM4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjMTExODI3Ij5MaXN0IC0gSTwvdGV4dD4KICA8dGV4dCB4PSI0NzAiIHk9IjM4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjMTExODI3Ij5MaXN0IC0gSUk8L3RleHQ+CgogIDxsaW5lIHgxPSIyMCIgeTE9Ijg4IiB4Mj0iNjIwIiB5Mj0iODgiIHN0cm9rZT0iIzljYTNhZiIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iMzYiIHk9Ijc0IiBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiMxMTE4MjciPihBKSAgQm9sdHptYW5uIGNvbnN0YW50PC90ZXh0PgogIDx0ZXh0IHg9IjMzNiIgeT0iNzQiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZmlsbD0iIzExMTgyNyI+KEkpICAgW03igbvCuSBMwrMgVOKBu8KyXTwvdGV4dD4KCiAgPGxpbmUgeDE9IjIwIiB5MT0iMTI2IiB4Mj0iNjIwIiB5Mj0iMTI2IiBzdHJva2U9IiM5Y2EzYWYiIHN0cm9rZS13aWR0aD0iMSIvPgogIDx0ZXh0IHg9IjM2IiB5PSIxMTIiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZmlsbD0iIzExMTgyNyI+KEIpICBTdGVmYW4ncyBjb25zdGFudDwvdGV4dD4KICA8dGV4dCB4PSIzMzYiIHk9IjExMiIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiBmaWxsPSIjMTExODI3Ij4oSUkpICBbTSBMwrIgVOKBu8K5XTwvdGV4dD4KCiAgPGxpbmUgeDE9IjIwIiB5MT0iMTY0IiB4Mj0iNjIwIiB5Mj0iMTY0IiBzdHJva2U9IiM5Y2EzYWYiIHN0cm9rZS13aWR0aD0iMSIvPgogIDx0ZXh0IHg9IjM2IiB5PSIxNTAiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZmlsbD0iIzExMTgyNyI+KEMpICBQbGFuY2sncyBjb25zdGFudDwvdGV4dD4KICA8dGV4dCB4PSIzMzYiIHk9IjE1MCIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiBmaWxsPSIjMTExODI3Ij4oSUlJKSBbTSBMwrIgVOKBu8KyIEvigbvCuV08L3RleHQ+CgogIDx0ZXh0IHg9IjM2IiB5PSIxODgiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZmlsbD0iIzExMTgyNyI+KEQpICBHcmF2aXRhdGlvbmFsIGNvbnN0YW50PC90ZXh0PgogIDx0ZXh0IHg9IjMzNiIgeT0iMTg4IiBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiMxMTE4MjciPihJVikgIFtNIEzigbAgVOKBu8KzIEvigbvigbRdPC90ZXh0Pgo8L3N2Zz4="
+    },
+    {
+      "id": "P2",
+      "section": "PHYSICS",
+      "type": "single_correct",
+      "number": 2,
+      "stem": "The velocity of a particle is given by $v = At^2 + \\frac{Bt}{C + t}$. The dimension of $ABC$ is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "$[M^0L^1T^{-2}]$"
+        },
+        {
+          "key": "B",
+          "text": "$[M^0L^2T^{-3}]$"
+        },
+        {
+          "key": "C",
+          "text": "$[M^0L^2T^{-2}]$"
+        },
+        {
+          "key": "D",
+          "text": "$[M^0L^1T^{-3}]$"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "B"
+        ]
+      },
+      "explanation": "The correct answer is (B) $[M^0L^2T^{-3}]$.\n\nBy dimensional homogeneity:\n$[C] = [T]$, $[A] = [v]/[T^2] = [LT^{-3}]$, $[B] = [v] = [LT^{-1}]$.\nTherefore, $[ABC] = [LT^{-3}][LT^{-1}][T] = [M^0L^2T^{-3}]$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Units & Measurements",
+      "topic": "Dimensional Homogeneity",
+      "difficulty": "easy"
+    },
+    {
+      "id": "P3",
+      "section": "PHYSICS",
+      "type": "single_correct",
+      "number": 3,
+      "stem": "The diagram represents the straight line motion of a car from $t = 0$ to $t = 9\\text{ sec}$. Which of the following statements is true?",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNjAiIGhlaWdodD0iMjQwIiB2aWV3Qm94PSIwIDAgMzYwIDI0MCI+CiAgPHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0iI2ZmZiIvPgogIDxsaW5lIHgxPSI1NSIgeTE9IjE5MCIgeDI9IjMzMCIgeTI9IjE5MCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiLz4KICA8bGluZSB4MT0iNTUiIHkxPSIxOTAiIHgyPSI1NSIgeTI9IjMwIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIvPgogIDwhLS0gR3JpZC9kYXNoZWQgbGluZXMgLS0+CiAgPGxpbmUgeDE9IjU1IiB5MT0iNzAiIHgyPSIyMTUiIHkyPSI3MCIgc3Ryb2tlPSIjYmJiIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1kYXNoYXJyYXk9IjQgNCIvPgogIDxsaW5lIHgxPSIxMTUiIHkxPSI3MCIgeDI9IjExNSIgeTI9IjE5MCIgc3Ryb2tlPSIjYmJiIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1kYXNoYXJyYXk9IjQgNCIvPgogIDxsaW5lIHgxPSIyMTUiIHkxPSI3MCIgeDI9IjIxNSIgeTI9IjE5MCIgc3Ryb2tlPSIjYmJiIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1kYXNoYXJyYXk9IjQgNCIvPgogIDwhLS0gTWFpbiBncmFwaCBsaW5lIC0tPgogIDxwb2x5bGluZSBwb2ludHM9IjU1LDE5MCAxMTUsNzAgMjE1LDcwIDMwNSwxOTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE2NGY4NiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8IS0tIEF4ZXMgbGFiZWxzIC0tPgogIDx0ZXh0IHg9IjMzNSIgeT0iMTk0IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTMiIGZpbGw9IiMxMTEiPnQocyk8L3RleHQ+CiAgPHRleHQgeD0iMzUiIHk9IjI1IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTMiIGZpbGw9IiMxMTEiPnYobS9zKTwvdGV4dD4KICA8IS0tIFRpY2tzIC0tPgogIDx0ZXh0IHg9IjUwIiB5PSIyMDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzExMSI+MDwvdGV4dD4KICA8dGV4dCB4PSIxMTUiIHk9IjIwOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMTExIj4yPC90ZXh0PgogIDx0ZXh0IHg9IjIxNSIgeT0iMjA4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMxMTEiPjU8L3RleHQ+CiAgPHRleHQgeD0iMzA1IiB5PSIyMDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzExMSI+OTwvdGV4dD4KICA8dGV4dCB4PSI0MiIgeT0iNzQiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzExMSI+MTI8L3RleHQ+CiAgPHRleHQgeD0iNDIiIHk9IjEzNCIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMTExIj42PC90ZXh0PgogIDxsaW5lIHgxPSI1MSIgeTE9IjEzMCIgeDI9IjU1IiB5Mj0iMTMwIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMS41Ii8+Cjwvc3ZnPg==",
+      "options": [
+        {
+          "key": "A",
+          "text": "The car accelerates at $6\\text{ m/s}^2$ for the first $2\\text{ s}$"
+        },
+        {
+          "key": "B",
+          "text": "The car accelerates, stops, and reverses"
+        },
+        {
+          "key": "C",
+          "text": "The car is moving uniformly for a total time of $9\\text{ s}$"
+        },
+        {
+          "key": "D",
+          "text": "The car decelerates at $12\\text{ m/s}^2$ for the last $4\\text{ s}$"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "A"
+        ]
+      },
+      "explanation": "The correct answer is (A) The car accelerates at 6 m/s² for the first 2 s.\n\nStep-by-Step Solution\n\n1. Find the acceleration for the first $2\\text{ s}$\nThe slope of the $v$-$t$ graph gives acceleration:\n$a = \\frac{\\Delta v}{\\Delta t} = \\frac{12 - 0}{2 - 0} = 6\\text{ m/s}^2$.\n\n2. Check the last $4\\text{ s}$ ($t=5$ to $9\\text{ s}$)\nDeceleration $= \\frac{12 - 0}{9 - 5} = 3\\text{ m/s}^2$, so (D) is false.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Motion in a Straight Line",
+      "topic": "Velocity-Time Graphs",
+      "difficulty": "easy"
+    },
+    {
+      "id": "P4",
+      "section": "PHYSICS",
+      "type": "single_correct",
+      "number": 4,
+      "stem": "On the position-time graph, two straight lines make angles $53^{\\circ}$ and $37^{\\circ}$ with the time axis as shown in the figure. If both axes have equal scales, the ratio of speeds represented respectively is:",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNjAiIGhlaWdodD0iMjQwIiB2aWV3Qm94PSIwIDAgMzYwIDI0MCI+CiAgPHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0iI2ZmZiIvPgogIDxsaW5lIHgxPSI2MCIgeTE9IjE5NSIgeDI9IjMyMCIgeTI9IjE5NSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiLz4KICA8bGluZSB4MT0iNjAiIHkxPSIxOTUiIHgyPSI2MCIgeTI9IjI1IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIvPgogIDwhLS0gNTMgZGVnIGxpbmUgLS0+CiAgPGxpbmUgeDE9IjYwIiB5MT0iMTk1IiB4Mj0iMTcwIiB5Mj0iNDkiIHN0cm9rZT0iIzE2NGY4NiIgc3Ryb2tlLXdpZHRoPSIyLjUiLz4KICA8IS0tIDM3IGRlZyBsaW5lIC0tPgogIDxsaW5lIHgxPSI2MCIgeTE9IjE5NSIgeDI9IjI1MCIgeTI9IjUyIiBzdHJva2U9IiNjMDM5MmIiIHN0cm9rZS13aWR0aD0iMi41Ii8+CiAgPCEtLSBBbmdsZSBhcmNzIC0tPgogIDxwYXRoIGQ9Ik0gMTA1IDE5NSBBIDQ1IDQ1IDAgMCAwIDg3IDE1OSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTY0Zjg2IiBzdHJva2Utd2lkdGg9IjEuNSIvPgogIDxwYXRoIGQ9Ik0gMTM1IDE5NSBBIDc1IDc1IDAgMCAwIDEyMCAxNTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2MwMzkyYiIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICA8dGV4dCB4PSI5OCIgeT0iMTYyIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMxNjRmODYiPjUzwrA8L3RleHQ+CiAgPHRleHQgeD0iMTQyIiB5PSIxNzYiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2MwMzkyYiI+MzfCsDwvdGV4dD4KICA8dGV4dCB4PSIzMjUiIHk9IjE5OSIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEzIiBmaWxsPSIjMTExIj5UaW1lICh0KTwvdGV4dD4KICA8dGV4dCB4PSIyMCIgeT0iMjUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMyIgZmlsbD0iIzExMSI+UG9zaXRpb24gKHgpPC90ZXh0PgogIDx0ZXh0IHg9IjQ4IiB5PSIyMDkiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzExMSI+TzwvdGV4dD4KPC9zdmc+",
+      "options": [
+        {
+          "key": "A",
+          "text": "$\\frac{4}{3}$"
+        },
+        {
+          "key": "B",
+          "text": "$\\frac{3}{4}$"
+        },
+        {
+          "key": "C",
+          "text": "$\\frac{9}{16}$"
+        },
+        {
+          "key": "D",
+          "text": "$\\frac{16}{9}$"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "D"
+        ]
+      },
+      "explanation": "The correct answer is (D) 16/9.\n\nStep-by-Step Solution\n\n1. Slope of position-time graph equals speed\n$v_1 = \\tan 53^{\\circ} = \\frac{4}{3}$ and $v_2 = \\tan 37^{\\circ} = \\frac{3}{4}$.\n\n2. Take the ratio\n$\\frac{v_1}{v_2} = \\frac{4/3}{3/4} = \\frac{16}{9}$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Motion in a Straight Line",
+      "topic": "Position-Time Graphs",
+      "difficulty": "easy"
+    },
+    {
+      "id": "P5",
+      "section": "PHYSICS",
+      "type": "single_correct",
+      "number": 5,
+      "stem": "Three particles have masses $435.42\\text{ g}$, $226.3\\text{ g}$, and $0.125\\text{ g}$. Their total mass reported to the correct number of significant figures is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "$661.845\\text{ g}$"
+        },
+        {
+          "key": "B",
+          "text": "$661.84\\text{ g}$"
+        },
+        {
+          "key": "C",
+          "text": "$662\\text{ g}$"
+        },
+        {
+          "key": "D",
+          "text": "$661.8\\text{ g}$"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "D"
+        ]
+      },
+      "explanation": "The correct answer is (D) $661.8\\text{ g}$.\n\nSum $= 435.42 + 226.3 + 0.125 = 661.845\\text{ g}$. In addition, round to the fewest decimal places ($1$ decimal place from $226.3$), giving $661.8\\text{ g}$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Units & Measurements",
+      "topic": "Significant Figures",
+      "difficulty": "easy"
+    },
+    {
+      "id": "P6",
+      "section": "PHYSICS",
+      "type": "single_correct",
+      "number": 6,
+      "stem": "Three particles $P$, $Q$ and $R$ are situated at point $A$ on a circular path of radius $10\\text{ m}$. All three particles move along different paths and reach point $B$ as shown in the figure. Then the ratio of distance traversed by particle $P$ and $Q$ is:",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNjAiIGhlaWdodD0iMjQwIiB2aWV3Qm94PSIwIDAgMzYwIDI0MCI+CiAgPHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0iI2ZmZiIvPgogIDxjaXJjbGUgY3g9IjE4MCIgY3k9IjEyMCIgcj0iNzgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzQ0NCIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPCEtLSBQb2ludHMgQSBhbmQgQiAoc2VtaWNpcmNsZSBkaWFtZXRlciBvciBjaG9yZCkgLS0+CiAgPGNpcmNsZSBjeD0iMTAyIiBjeT0iMTIwIiByPSI0IiBmaWxsPSIjMTExIi8+CiAgPGNpcmNsZSBjeD0iMjU4IiBjeT0iMTIwIiByPSI0IiBmaWxsPSIjMTExIi8+CiAgPHRleHQgeD0iODUiIHk9IjEyNSIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzExMSI+QTwvdGV4dD4KICA8dGV4dCB4PSIyNjgiIHk9IjEyNSIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzExMSI+QjwvdGV4dD4KICA8IS0tIFBhdGggUTogc3RyYWlnaHQgbGluZSBkaWFtZXRlciAtLT4KICA8bGluZSB4MT0iMTAyIiB5MT0iMTIwIiB4Mj0iMjU4IiB5Mj0iMTIwIiBzdHJva2U9IiMxNjRmODYiIHN0cm9rZS13aWR0aD0iMi41Ii8+CiAgPHRleHQgeD0iMTgwIiB5PSIxMTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMxNjRmODYiPlE8L3RleHQ+CiAgPCEtLSBQYXRoIFA6IHVwcGVyIGFyYyBsYWJlbCAtLT4KICA8cGF0aCBkPSJNIDEwMiAxMjAgQSA3OCA3OCAwIDAgMSAyNTggMTIwIiBmaWxsPSJub25lIiBzdHJva2U9IiNjMDM5MmIiIHN0cm9rZS13aWR0aD0iMi41Ii8+CiAgPHRleHQgeD0iMTgwIiB5PSIzNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iI2MwMzkyYiI+UDwvdGV4dD4KICA8IS0tIFBhdGggUjogbG93ZXIgY3VydmVkIHBhdGggLS0+CiAgPHBhdGggZD0iTSAxMDIgMTIwIFEgMTgwIDE4NSAyNTggMTIwIiBmaWxsPSJub25lIiBzdHJva2U9IiMyN2FlNjAiIHN0cm9rZS13aWR0aD0iMi41IiBzdHJva2UtZGFzaGFycmF5PSI1IDMiLz4KICA8dGV4dCB4PSIxODAiIHk9IjE3MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzI3YWU2MCI+UjwvdGV4dD4KICA8dGV4dCB4PSIxODAiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjNTU1Ij5SYWRpdXMgPSAxMCBtPC90ZXh0Pgo8L3N2Zz4=",
+      "options": [
+        {
+          "key": "A",
+          "text": "$\\frac{3}{4}$"
+        },
+        {
+          "key": "B",
+          "text": "$\\frac{1}{3}$"
+        },
+        {
+          "key": "C",
+          "text": "$\\frac{3\\pi}{4}$"
+        },
+        {
+          "key": "D",
+          "text": "$\\frac{\\pi}{2}$"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "D"
+        ]
+      },
+      "explanation": "The correct answer is (D) π/2.\n\nStep-by-Step Solution\n\n1. Find distance travelled by $P$ and $Q$\nParticle $P$ moves along the semicircular arc from $A$ to $B$: $d_P = \\pi R$.\nParticle $Q$ moves straight along the diameter $AB$: $d_Q = 2R$.\n\n2. Take the ratio\n$\\frac{d_P}{d_Q} = \\frac{\\pi R}{2R} = \\frac{\\pi}{2}$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Motion in a Straight Line",
+      "topic": "Distance and Displacement",
+      "difficulty": "easy"
+    },
+    {
+      "id": "P7",
+      "section": "PHYSICS",
+      "type": "single_correct",
+      "number": 7,
+      "stem": "The displacement-time graph of two moving particles makes angles of $30^{\\circ}$ and $45^{\\circ}$ with the time-axis as shown in the figure. The ratio of their velocities is:",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNjAiIGhlaWdodD0iMjQwIiB2aWV3Qm94PSIwIDAgMzYwIDI0MCI+CiAgPHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0iI2ZmZiIvPgogIDxsaW5lIHgxPSI2MCIgeTE9IjE5NSIgeDI9IjMyMCIgeTI9IjE5NSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiLz4KICA8bGluZSB4MT0iNjAiIHkxPSIxOTUiIHgyPSI2MCIgeTI9IjI1IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIvPgogIDwhLS0gNDUgZGVnIGxpbmUgLS0+CiAgPGxpbmUgeDE9IjYwIiB5MT0iMTk1IiB4Mj0iMjE1IiB5Mj0iNDAiIHN0cm9rZT0iIzE2NGY4NiIgc3Ryb2tlLXdpZHRoPSIyLjUiLz4KICA8IS0tIDMwIGRlZyBsaW5lIC0tPgogIDxsaW5lIHgxPSI2MCIgeTE9IjE5NSIgeDI9IjI4NSIgeTI9IjY1IiBzdHJva2U9IiNjMDM5MmIiIHN0cm9rZS13aWR0aD0iMi41Ii8+CiAgPCEtLSBBbmdsZSBhcmNzIC0tPgogIDxwYXRoIGQ9Ik0gMTEwIDE5NSBBIDUwIDUwIDAgMCAwIDk1IDE2MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTY0Zjg2IiBzdHJva2Utd2lkdGg9IjEuNSIvPgogIDxwYXRoIGQ9Ik0gMTQwIDE5NSBBIDgwIDgwIDAgMCAwIDEyOSAxNTUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2MwMzkyYiIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICA8dGV4dCB4PSI5OCIgeT0iMTUyIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMxNjRmODYiPjQ1wrA8L3RleHQ+CiAgPHRleHQgeD0iMTQ4IiB5PSIxNzgiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2MwMzkyYiI+MzDCsDwvdGV4dD4KICA8dGV4dCB4PSIzMTUiIHk9IjIxNSIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEzIiBmaWxsPSIjMTExIj5UaW1lPC90ZXh0PgogIDx0ZXh0IHg9IjE1IiB5PSIyNSIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEzIiBmaWxsPSIjMTExIj5EaXNwbGFjZW1lbnQ8L3RleHQ+CiAgPHRleHQgeD0iNDgiIHk9IjIwOSIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMTExIj4wPC90ZXh0Pgo8L3N2Zz4=",
+      "options": [
+        {
+          "key": "A",
+          "text": "$\\sqrt{3}:2$"
+        },
+        {
+          "key": "B",
+          "text": "$1:\\sqrt{3}$"
+        },
+        {
+          "key": "C",
+          "text": "$1:1$"
+        },
+        {
+          "key": "D",
+          "text": "$1:2$"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "B"
+        ]
+      },
+      "explanation": "The correct answer is (B) 1:√3.\n\nStep-by-Step Solution\n\n1. Calculate slopes\n$v_1 = \\tan 30^{\\circ} = \\frac{1}{\\sqrt{3}}$ and $v_2 = \\tan 45^{\\circ} = 1$.\n\n2. Take the ratio\n$v_1 : v_2 = \\frac{1}{\\sqrt{3}} : 1 = 1 : \\sqrt{3}$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Motion in a Straight Line",
+      "topic": "Position-Time Graphs",
+      "difficulty": "easy"
+    },
+    {
+      "id": "P8",
+      "section": "PHYSICS",
+      "type": "single_correct",
+      "number": 8,
+      "stem": "The velocity of a particle moving in a straight line depends on time $t$ as given by the graph shown here. Then its acceleration is best represented by:",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNjAiIGhlaWdodD0iMjIwIiB2aWV3Qm94PSIwIDAgMzYwIDIyMCI+CiAgPHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0iI2ZmZiIvPgogIDxsaW5lIHgxPSI2MCIgeTE9IjE4MCIgeDI9IjMxMCIgeTI9IjE4MCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiLz4KICA8bGluZSB4MT0iNjAiIHkxPSIxODAiIHgyPSI2MCIgeTI9IjMwIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIvPgogIDwhLS0gU3RyYWlnaHQgbGluZSB2IHZzIHQgZnJvbSBvcmlnaW4/IE9yIHRyYXBlem9pZC90cmlhbmdsZSAtLT4KICA8cG9seWxpbmUgcG9pbnRzPSI2MCwxODAgMTgwLDYwIDMwMCwxODAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE2NGY4NiIgc3Ryb2tlLXdpZHRoPSIzIi8+CiAgPHRleHQgeD0iMzE1IiB5PSIxODQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMyIgZmlsbD0iIzExMSI+dDwvdGV4dD4KICA8dGV4dCB4PSI0NSIgeT0iMzQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMyIgZmlsbD0iIzExMSI+djwvdGV4dD4KICA8dGV4dCB4PSI0OCIgeT0iMTk1IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMxMTEiPjA8L3RleHQ+Cjwvc3ZnPg==",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNDAiIGhlaWdodD0iMTYwIiB2aWV3Qm94PSIwIDAgMjQwIDE2MCI+CiAgPHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0iI2ZmZiIvPgogIDxsaW5lIHgxPSI0MCIgeTE9IjgwIiB4Mj0iMjIwIiB5Mj0iODAiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICA8bGluZSB4MT0iNDAiIHkxPSIxNDAiIHgyPSI0MCIgeTI9IjIwIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgPGxpbmUgeDE9IjQwIiB5MT0iNDAiIHgyPSIyMDAiIHkyPSIxMjAiIHN0cm9rZT0iIzE2NGY4NiIgc3Ryb2tlLXdpZHRoPSIyLjUiLz4KICA8dGV4dCB4PSIyMjUiIHk9Ijg0IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMxMTEiPnQ8L3RleHQ+CiAgPHRleHQgeD0iMjYiIHk9IjI1IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMxMTEiPmE8L3RleHQ+Cjwvc3ZnPg=="
+        },
+        {
+          "key": "B",
+          "text": "",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNDAiIGhlaWdodD0iMTYwIiB2aWV3Qm94PSIwIDAgMjQwIDE2MCI+CiAgPHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0iI2ZmZiIvPgogIDxsaW5lIHgxPSI0MCIgeTE9IjgwIiB4Mj0iMjIwIiB5Mj0iODAiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICA8bGluZSB4MT0iNDAiIHkxPSIxNDAiIHgyPSI0MCIgeTI9IjIwIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgPGxpbmUgeDE9IjQwIiB5MT0iNDAiIHgyPSIxMjAiIHkyPSI0MCIgc3Ryb2tlPSIjMTY0Zjg2IiBzdHJva2Utd2lkdGg9IjIuNSIvPgogIDxsaW5lIHgxPSIxMjAiIHkxPSI0MCIgeDI9IjEyMCIgeTI9IjEyMCIgc3Ryb2tlPSIjMTY0Zjg2IiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWRhc2hhcnJheT0iMyAzIi8+CiAgPGxpbmUgeDE9IjEyMCIgeTE9IjEyMCIgeDI9IjIwMCIgeTI9IjEyMCIgc3Ryb2tlPSIjMTY0Zjg2IiBzdHJva2Utd2lkdGg9IjIuNSIvPgogIDx0ZXh0IHg9IjIyNSIgeT0iODQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzExMSI+dDwvdGV4dD4KICA8dGV4dCB4PSIyNiIgeT0iMjUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzExMSI+YTwvdGV4dD4KPC9zdmc+"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNDAiIGhlaWdodD0iMTYwIiB2aWV3Qm94PSIwIDAgMjQwIDE2MCI+CiAgPHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0iI2ZmZiIvPgogIDxsaW5lIHgxPSI0MCIgeTE9IjgwIiB4Mj0iMjIwIiB5Mj0iODAiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICA8bGluZSB4MT0iNDAiIHkxPSIxNDAiIHgyPSI0MCIgeTI9IjIwIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgPHBvbHlsaW5lIHBvaW50cz0iNDAsMTIwIDEyMCw0MCAyMDAsMTIwIiBmaWxsPSJub25lIiBzdHJva2U9IiMxNjRmODYiIHN0cm9rZS13aWR0aD0iMi41Ii8+CiAgPHRleHQgeD0iMjI1IiB5PSI4NCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMTExIj50PC90ZXh0PgogIDx0ZXh0IHg9IjI2IiB5PSIyNSIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMTExIj5hPC90ZXh0Pgo8L3N2Zz4="
+        },
+        {
+          "key": "D",
+          "text": "",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNDAiIGhlaWdodD0iMTYwIiB2aWV3Qm94PSIwIDAgMjQwIDE2MCI+CiAgPHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0iI2ZmZiIvPgogIDxsaW5lIHgxPSI0MCIgeTE9IjgwIiB4Mj0iMjIwIiB5Mj0iODAiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICA8bGluZSB4MT0iNDAiIHkxPSIxNDAiIHgyPSI0MCIgeTI9IjIwIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgPGxpbmUgeDE9IjQwIiB5MT0iNDUiIHgyPSIyMDAiIHkyPSI0NSIgc3Ryb2tlPSIjMTY0Zjg2IiBzdHJva2Utd2lkdGg9IjIuNSIvPgogIDx0ZXh0IHg9IjIyNSIgeT0iODQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzExMSI+dDwvdGV4dD4KICA8dGV4dCB4PSIyNiIgeT0iMjUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzExMSI+YTwvdGV4dD4KPC9zdmc+"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "B"
+        ]
+      },
+      "explanation": "The correct answer is (B).\n\nStep-by-Step Solution\n\n1. Analyze the slope of the $v$-$t$ graph\nIn the first half, the slope is constant and positive, meaning constant positive acceleration.\nIn the second half, the slope is constant and negative, meaning constant negative acceleration.\n\n2. Match with the $a$-$t$ graph\nThe correct graph shows a constant positive value followed by a constant negative value.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Motion in a Straight Line",
+      "topic": "Graph Conversion (v-t to a-t)",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "P9",
+      "section": "PHYSICS",
+      "type": "single_correct",
+      "number": 9,
+      "stem": "A projectile is fired at an angle $\\theta$ with the horizontal such that its maximum height is equal to its horizontal range. The value of $\\tan\\theta$ is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "$1$"
+        },
+        {
+          "key": "B",
+          "text": "$2$"
+        },
+        {
+          "key": "C",
+          "text": "$\\frac{1}{4}$"
+        },
+        {
+          "key": "D",
+          "text": "$4$"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "D"
+        ]
+      },
+      "explanation": "The correct answer is (D) $4$.\n\n$H = \\frac{u^2\\sin^2\\theta}{2g}$, $R = \\frac{u^2\\sin 2\\theta}{g}$.\nEquating $H = R$: $\\frac{\\sin^2\\theta}{2} = 2\\sin\\theta\\cos\\theta \\implies \\tan\\theta = 4$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Motion in 2D",
+      "topic": "Projectile Motion",
+      "difficulty": "easy"
+    },
+    {
+      "id": "P10",
+      "section": "PHYSICS",
+      "type": "single_correct",
+      "number": 10,
+      "stem": "A swimmer can swim at $5\\text{ km/h}$ in still water. He wishes to cross a river $1\\text{ km}$ wide flowing at $3\\text{ km/h}$ along the shortest path. The time taken to cross the river is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "$12\\text{ min}$"
+        },
+        {
+          "key": "B",
+          "text": "$15\\text{ min}$"
+        },
+        {
+          "key": "C",
+          "text": "$20\\text{ min}$"
+        },
+        {
+          "key": "D",
+          "text": "$25\\text{ min}$"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "B"
+        ]
+      },
+      "explanation": "The correct answer is (B) $15\\text{ min}$.\n\nFor shortest path, net velocity across the river $v = \\sqrt{5^2 - 3^2} = 4\\text{ km/h}$.\nTime $t = \\frac{1}{4}\\text{ h} = 15\\text{ min}$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Motion in 2D",
+      "topic": "River-Swimmer Problem",
+      "difficulty": "easy"
+    },
+    {
+      "id": "P11",
+      "section": "PHYSICS",
+      "type": "single_correct",
+      "number": 11,
+      "stem": "As shown in the figure, a particle is moving with constant speed $\\pi\\text{ m/s}$. Considering its motion from $A$ to $B$, the magnitude of the average velocity is:",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNjAiIGhlaWdodD0iMjQwIiB2aWV3Qm94PSIwIDAgMzYwIDI0MCI+CiAgPHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0iI2ZmZiIvPgogIDxjaXJjbGUgY3g9IjE4MCIgY3k9IjEyNSIgcj0iNzgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2NjYyIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1kYXNoYXJyYXk9IjQgNCIvPgogIDwhLS0gQ2VudGVyIE8gLS0+CiAgPGNpcmNsZSBjeD0iMTgwIiBjeT0iMTI1IiByPSIzIiBmaWxsPSIjMTExIi8+CiAgPHRleHQgeD0iMTcyIiB5PSIxNDIiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzExMSI+TzwvdGV4dD4KICA8IS0tIFBvaW50cyBBIChhdCBib3R0b20gb3IgMjEwIGRlZykgYW5kIEIgKGF0IDMzMCBkZWcpIC0+IDEyMCBkZWcgY2VudHJhbCBhbmdsZSAtLT4KICA8bGluZSB4MT0iMTgwIiB5MT0iMTI1IiB4Mj0iMTEyIiB5Mj0iMTY0IiBzdHJva2U9IiM1NTUiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgPGxpbmUgeDE9IjE4MCIgeTE9IjEyNSIgeDI9IjI0OCIgeTI9IjE2NCIgc3Ryb2tlPSIjNTU1IiBzdHJva2Utd2lkdGg9IjEuNSIvPgogIDxwYXRoIGQ9Ik0gMTEyIDE2NCBBIDc4IDc4IDAgMCAwIDI0OCAxNjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE2NGY4NiIgc3Ryb2tlLXdpZHRoPSIzIi8+CiAgPGNpcmNsZSBjeD0iMTEyIiBjeT0iMTY0IiByPSI0IiBmaWxsPSIjYzAzOTJiIi8+CiAgPGNpcmNsZSBjeD0iMjQ4IiBjeT0iMTY0IiByPSI0IiBmaWxsPSIjYzAzOTJiIi8+CiAgPHRleHQgeD0iOTUiIHk9IjE3NSIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzExMSI+QTwvdGV4dD4KICA8dGV4dCB4PSIyNTgiIHk9IjE3NSIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzExMSI+QjwvdGV4dD4KICA8dGV4dCB4PSIxODAiIHk9IjE1MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMTExIj4xMjDCsDwvdGV4dD4KICA8dGV4dCB4PSIxODAiIHk9IjIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMTY0Zjg2Ij5Db25zdGFudCBzcGVlZCB2ID0gz4AgbS9zPC90ZXh0Pgo8L3N2Zz4=",
+      "options": [
+        {
+          "key": "A",
+          "text": "$\\sqrt{3}\\text{ m/s}$"
+        },
+        {
+          "key": "B",
+          "text": "$\\pi\\text{ m/s}$"
+        },
+        {
+          "key": "C",
+          "text": "$2\\sqrt{3}\\text{ m/s}$"
+        },
+        {
+          "key": "D",
+          "text": "$1.5\\sqrt{3}\\text{ m/s}$"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "D"
+        ]
+      },
+      "explanation": "The correct answer is (D) 1.5√3 m/s.\n\nStep-by-Step Solution\n\n1. Express displacement and time\nCentral angle $\\theta = 120^{\\circ} = \\frac{2\\pi}{3}\\text{ rad}$.\nDisplacement (chord length) $= 2R\\sin\\left(\\frac{\\theta}{2}\\right) = 2R\\sin 60^{\\circ} = R\\sqrt{3}$.\nArc length $= R\\theta = \\frac{2\\pi R}{3}$.\nTime $t = \\frac{\\text{Arc length}}{v} = \\frac{2\\pi R / 3}{\\pi} = \\frac{2R}{3}$.\n\n2. Compute average velocity\n$v_{\\text{avg}} = \\frac{R\\sqrt{3}}{2R/3} = \\frac{3\\sqrt{3}}{2} = 1.5\\sqrt{3}\\text{ m/s}$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Motion in a Straight Line",
+      "topic": "Average Velocity",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "P12",
+      "section": "PHYSICS",
+      "type": "single_correct",
+      "number": 12,
+      "stem": "A block of mass $5\\text{ kg}$ rests on a rough horizontal surface with coefficient of static friction $\\mu_s = 0.4$. If a horizontal force of $15\\text{ N}$ is applied to the block, the frictional force acting on it is ($g = 10\\text{ m/s}^2$):",
+      "options": [
+        {
+          "key": "A",
+          "text": "$15\\text{ N}$"
+        },
+        {
+          "key": "B",
+          "text": "$20\\text{ N}$"
+        },
+        {
+          "key": "C",
+          "text": "$5\\text{ N}$"
+        },
+        {
+          "key": "D",
+          "text": "$0\\text{ N}$"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "A"
+        ]
+      },
+      "explanation": "The correct answer is (A) $15\\text{ N}$.\n\nMaximum static friction $f_{\\max} = \\mu_s mg = 0.4 \\times 5 \\times 10 = 20\\text{ N}$.\nSince applied force $15\\text{ N} < 20\\text{ N}$, the block stays at rest and friction equals $15\\text{ N}$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Laws of Motion",
+      "topic": "Friction",
+      "difficulty": "easy"
+    },
+    {
+      "id": "P13",
+      "section": "PHYSICS",
+      "type": "single_correct",
+      "number": 13,
+      "stem": "Two blocks $A$ ($100\\text{ g}$) and $B$ ($200\\text{ g}$) are suspended from ideal springs of spring constants $k_A$ and $k_B$ respectively as shown. If the ratio of elastic potential energies stored is $E_A : E_B = 1 : 3$ when $k_A = 3k_B$, wait—if $k_B = 4k_A / 3$ so that $U_B = 3U_A$, then for the same force constant $k$ and block masses $m$ and $2m$, the ratio of elastic energy stored is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "$1:4$"
+        },
+        {
+          "key": "B",
+          "text": "$1:2$"
+        },
+        {
+          "key": "C",
+          "text": "$2:1$"
+        },
+        {
+          "key": "D",
+          "text": "$4:1$"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "A"
+        ]
+      },
+      "explanation": "The correct answer is (A) $1:4$.\n\n$U = \\frac{(mg)^2}{2k} \\propto m^2$. Thus $U_A / U_B = (100/200)^2 = 1/4$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Laws of Motion",
+      "topic": "Springs & Equilibrium",
+      "difficulty": "moderate",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMjAiIGhlaWdodD0iMjIwIiB2aWV3Qm94PSIwIDAgMzIwIDIyMCI+CiAgPHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0iI2ZmZiIvPgogIDxsaW5lIHgxPSI1MCIgeTE9IjMwIiB4Mj0iMjcwIiB5Mj0iMzAiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIzIi8+CiAgPHBhdGggZD0iTTU1LDMwIEw2NSwyMCBNNzUsMzAgTDg1LDIwIE05NSwzMCBMMTA1LDIwIE0xMTUsMzAgTDEyNSwyMCBNMTM1LDMwIEwxNDUsMjAgTTE1NSwzMCBMMTY1LDIwIE0xNzUsMzAgTDE4NSwyMCBNMTk1LDMwIEwyMDUsMjAgTTIxNSwzMCBMMjI1LDIwIE0yMzUsMzAgTDI0NSwyMCBNMjU1LDMwIEwyNjUsMjAiIHN0cm9rZT0iIzU1NSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICA8cG9seWxpbmUgcG9pbnRzPSIxMDUsMzAgMTA1LDQ1IDk1LDUyIDExNSw2MiA5NSw3MiAxMTUsODIgOTUsOTIgMTA1LDEwMCAxMDUsMTIwIiBmaWxsPSJub25lIiBzdHJva2U9IiMxNjRmODYiIHN0cm9rZS13aWR0aD0iMi41Ii8+CiAgPHJlY3QgeD0iODAiIHk9IjEyMCIgd2lkdGg9IjUwIiBoZWlnaHQ9IjQwIiBmaWxsPSIjZThmMGZlIiBzdHJva2U9IiMxNjRmODYiIHN0cm9rZS13aWR0aD0iMiIgcng9IjQiLz4KICA8dGV4dCB4PSIxMDUiIHk9IjE0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzExMSI+MTAwIGc8L3RleHQ+CiAgPHRleHQgeD0iMTA1IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMyIgZmlsbD0iIzExMSI+QmxvY2sgQTwvdGV4dD4KICA8dGV4dCB4PSI3MiIgeT0iNzUiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzE2NGY4NiI+a19BPC90ZXh0PgogIDxwb2x5bGluZSBwb2ludHM9IjIxNSwzMCAyMTUsNDUgMjA1LDUyIDIyNSw2MiAyMDUsNzIgMjI1LDgyIDIwNSw5MiAyMTUsMTAwIDIxNSwxMjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2MwMzkyYiIgc3Ryb2tlLXdpZHRoPSIyLjUiLz4KICA8cmVjdCB4PSIxOTAiIHk9IjEyMCIgd2lkdGg9IjUwIiBoZWlnaHQ9IjQwIiBmaWxsPSIjZmNlOGU2IiBzdHJva2U9IiNjMDM5MmIiIHN0cm9rZS13aWR0aD0iMiIgcng9IjQiLz4KICA8dGV4dCB4PSIyMTUiIHk9IjE0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzExMSI+MjAwIGc8L3RleHQ+CiAgPHRleHQgeD0iMjE1IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMyIgZmlsbD0iIzExMSI+QmxvY2sgQjwvdGV4dD4KICA8dGV4dCB4PSIyNDgiIHk9Ijc1IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2MwMzkyYiI+a19CPC90ZXh0Pgo8L3N2Zz4="
+    },
+    {
+      "id": "P14",
+      "section": "PHYSICS",
+      "type": "single_correct",
+      "number": 14,
+      "stem": "Two masses $3\\text{ kg}$ and $2\\text{ kg}$ are connected by a light inextensible string passing over a smooth frictionless pulley as shown. The magnitude of acceleration of the system is ($g = 10\\text{ m/s}^2$):",
+      "options": [
+        {
+          "key": "A",
+          "text": "$2\\text{ m/s}^2$"
+        },
+        {
+          "key": "B",
+          "text": "$1\\text{ m/s}^2$"
+        },
+        {
+          "key": "C",
+          "text": "$4\\text{ m/s}^2$"
+        },
+        {
+          "key": "D",
+          "text": "$5\\text{ m/s}^2$"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "A"
+        ]
+      },
+      "explanation": "The correct answer is (A) $2\\text{ m/s}^2$.\n\n$a = \\frac{(m_1 - m_2)g}{m_1 + m_2} = \\frac{(3 - 2)10}{3 + 2} = 2\\text{ m/s}^2$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Laws of Motion",
+      "topic": "Pulley Systems",
+      "difficulty": "easy",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMjQwIiB2aWV3Qm94PSIwIDAgMzAwIDI0MCI+CiAgPHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0iI2ZmZiIvPgogIDxsaW5lIHgxPSI4MCIgeTE9IjI1IiB4Mj0iMjIwIiB5Mj0iMjUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIzIi8+CiAgPGxpbmUgeDE9IjE1MCIgeTE9IjI1IiB4Mj0iMTUwIiB5Mj0iNjUiIHN0cm9rZT0iIzQ0NCIgc3Ryb2tlLXdpZHRoPSIzIi8+CiAgPGNpcmNsZSBjeD0iMTUwIiBjeT0iNzAiIHI9IjI4IiBmaWxsPSIjZjFmNWY5IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMi41Ii8+CiAgPGNpcmNsZSBjeD0iMTUwIiBjeT0iNzAiIHI9IjQiIGZpbGw9IiMyMjIiLz4KICA8bGluZSB4MT0iMTIyIiB5MT0iNzAiIHgyPSIxMjIiIHkyPSIxNTUiIHN0cm9rZT0iIzE2NGY4NiIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPGxpbmUgeDE9IjE3OCIgeTE9IjcwIiB4Mj0iMTc4IiB5Mj0iMTM1IiBzdHJva2U9IiMxNjRmODYiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxyZWN0IHg9Ijk3IiB5PSIxNTUiIHdpZHRoPSI1MCIgaGVpZ2h0PSI0MiIgZmlsbD0iI2U4ZjBmZSIgc3Ryb2tlPSIjMTY0Zjg2IiBzdHJva2Utd2lkdGg9IjIiIHJ4PSIzIi8+CiAgPHRleHQgeD0iMTIyIiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMxMTEiPjMga2c8L3RleHQ+CiAgPHJlY3QgeD0iMTUzIiB5PSIxMzUiIHdpZHRoPSI1MCIgaGVpZ2h0PSI0MiIgZmlsbD0iI2ZjZThlNiIgc3Ryb2tlPSIjYzAzOTJiIiBzdHJva2Utd2lkdGg9IjIiIHJ4PSIzIi8+CiAgPHRleHQgeD0iMTc4IiB5PSIxNjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMxMTEiPjIga2c8L3RleHQ+CiAgPHRleHQgeD0iMTUwIiB5PSIyMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzU1NSI+ZyA9IDEwIG0vc8KyIChJZGVhbCBwdWxsZXkgJmFtcDsgc3RyaW5nKTwvdGV4dD4KPC9zdmc+"
+    },
+    {
+      "id": "P15",
+      "section": "PHYSICS",
+      "type": "single_correct",
+      "number": 15,
+      "stem": "The position, velocity and acceleration of a particle moving with a constant acceleration can be represented by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMjAiIGhlaWdodD0iMTEwIiB2aWV3Qm94PSIwIDAgMzIwIDExMCI+CiAgPHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0iI2ZmZiIvPgogIDxsaW5lIHgxPSIxNSIgeTE9IjgwIiB4Mj0iOTUiIHkyPSI4MCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDxsaW5lIHgxPSIxNSIgeTE9IjgwIiB4Mj0iMTUiIHkyPSIxNSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDxwYXRoIGQ9Ik0gMTUgMjAgUSA1MCA3OCA4NSA4MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTY0Zjg2IiBzdHJva2Utd2lkdGg9IjIiLz4KICA8dGV4dCB4PSI1NSIgeT0iOTgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzExMSI+eCh0KTwvdGV4dD4KICA8bGluZSB4MT0iMTIwIiB5MT0iODAiIHgyPSIyMDAiIHkyPSI4MCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDxsaW5lIHgxPSIxMjAiIHkxPSI4MCIgeDI9IjEyMCIgeTI9IjE1IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMS4yIi8+CiAgPHBhdGggZD0iTSAxMjAgODAgUSAxNTUgMjUgMTkwIDIwIiBmaWxsPSJub25lIiBzdHJva2U9IiMxNjRmODYiIHN0cm9rZS13aWR0aD0iMiIvPgogIDx0ZXh0IHg9IjE2MCIgeT0iOTgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzExMSI+dih0KTwvdGV4dD4KICA8bGluZSB4MT0iMjI1IiB5MT0iODAiIHgyPSIzMDUiIHkyPSI4MCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDxsaW5lIHgxPSIyMjUiIHkxPSI4MCIgeDI9IjIyNSIgeTI9IjE1IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMS4yIi8+CiAgPGxpbmUgeDE9IjIyNSIgeTE9IjQ1IiB4Mj0iMjk1IiB5Mj0iNDUiIHN0cm9rZT0iIzE2NGY4NiIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPHRleHQgeD0iMjY1IiB5PSI5OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjExIiBmaWxsPSIjMTExIj5hKHQpPC90ZXh0Pgo8L3N2Zz4="
+        },
+        {
+          "key": "B",
+          "text": "",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMjAiIGhlaWdodD0iMTEwIiB2aWV3Qm94PSIwIDAgMzIwIDExMCI+CiAgPHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0iI2ZmZiIvPgogIDwhLS0geCh0KSBsaW5lYXIgLS0+CiAgPGxpbmUgeDE9IjE1IiB5MT0iODAiIHgyPSI5NSIgeTI9IjgwIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMS4yIi8+CiAgPGxpbmUgeDE9IjE1IiB5MT0iODAiIHgyPSIxNSIgeTI9IjE1IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMS4yIi8+CiAgPGxpbmUgeDE9IjE1IiB5MT0iODAiIHgyPSI4NSIgeTI9IjIwIiBzdHJva2U9IiMxNjRmODYiIHN0cm9rZS13aWR0aD0iMiIvPgogIDx0ZXh0IHg9IjU1IiB5PSI5OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjExIiBmaWxsPSIjMTExIj54KHQpPC90ZXh0PgogIDwhLS0gdih0KSBjb25zdGFudCAtLT4KICA8bGluZSB4MT0iMTIwIiB5MT0iODAiIHgyPSIyMDAiIHkyPSI4MCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDxsaW5lIHgxPSIxMjAiIHkxPSI4MCIgeDI9IjEyMCIgeTI9IjE1IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMS4yIi8+CiAgPGxpbmUgeDE9IjEyMCIgeTE9IjQ1IiB4Mj0iMTkwIiB5Mj0iNDUiIHN0cm9rZT0iIzE2NGY4NiIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPHRleHQgeD0iMTYwIiB5PSI5OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjExIiBmaWxsPSIjMTExIj52KHQpPC90ZXh0PgogIDwhLS0gYSh0KSB6ZXJvL2xpbmVhciAtLT4KICA8bGluZSB4MT0iMjI1IiB5MT0iODAiIHgyPSIzMDUiIHkyPSI4MCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDxsaW5lIHgxPSIyMjUiIHkxPSI4MCIgeDI9IjIyNSIgeTI9IjE1IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMS4yIi8+CiAgPGxpbmUgeDE9IjIyNSIgeTE9IjgwIiB4Mj0iMjk1IiB5Mj0iMjAiIHN0cm9rZT0iIzE2NGY4NiIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPHRleHQgeD0iMjY1IiB5PSI5OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjExIiBmaWxsPSIjMTExIj5hKHQpPC90ZXh0Pgo8L3N2Zz4="
+        },
+        {
+          "key": "C",
+          "text": "",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMjAiIGhlaWdodD0iMTEwIiB2aWV3Qm94PSIwIDAgMzIwIDExMCI+CiAgPHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0iI2ZmZiIvPgogIDwhLS0geCh0KSBwYXJhYm9sYSAtLT4KICA8bGluZSB4MT0iMTUiIHkxPSI4MCIgeDI9Ijk1IiB5Mj0iODAiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIxLjIiLz4KICA8bGluZSB4MT0iMTUiIHkxPSI4MCIgeDI9IjE1IiB5Mj0iMTUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIxLjIiLz4KICA8cGF0aCBkPSJNIDE1IDgwIFEgNTAgNzggODUgMjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE2NGY4NiIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPHRleHQgeD0iNTUiIHk9Ijk4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMxMTEiPngodCk8L3RleHQ+CiAgPCEtLSB2KHQpIHN0cmFpZ2h0IGxpbmUgc2xvcGluZyB1cCAtLT4KICA8bGluZSB4MT0iMTIwIiB5MT0iODAiIHgyPSIyMDAiIHkyPSI4MCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDxsaW5lIHgxPSIxMjAiIHkxPSI4MCIgeDI9IjEyMCIgeTI9IjE1IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMS4yIi8+CiAgPGxpbmUgeDE9IjEyMCIgeTE9IjcwIiB4Mj0iMTkwIiB5Mj0iMjAiIHN0cm9rZT0iIzE2NGY4NiIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPHRleHQgeD0iMTYwIiB5PSI5OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjExIiBmaWxsPSIjMTExIj52KHQpPC90ZXh0PgogIDwhLS0gYSh0KSBjb25zdGFudCBwb3NpdGl2ZSAtLT4KICA8bGluZSB4MT0iMjI1IiB5MT0iODAiIHgyPSIzMDUiIHkyPSI4MCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDxsaW5lIHgxPSIyMjUiIHkxPSI4MCIgeDI9IjIyNSIgeTI9IjE1IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMS4yIi8+CiAgPGxpbmUgeDE9IjIyNSIgeTE9IjQ1IiB4Mj0iMjk1IiB5Mj0iNDUiIHN0cm9rZT0iIzE2NGY4NiIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPHRleHQgeD0iMjY1IiB5PSI5OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjExIiBmaWxsPSIjMTExIj5hKHQpPC90ZXh0Pgo8L3N2Zz4="
+        },
+        {
+          "key": "D",
+          "text": "",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMjAiIGhlaWdodD0iMTEwIiB2aWV3Qm94PSIwIDAgMzIwIDExMCI+CiAgPHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0iI2ZmZiIvPgogIDxsaW5lIHgxPSIxNSIgeTE9IjgwIiB4Mj0iOTUiIHkyPSI4MCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDxsaW5lIHgxPSIxNSIgeTE9IjgwIiB4Mj0iMTUiIHkyPSIxNSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDxsaW5lIHgxPSIxNSIgeTE9IjQ1IiB4Mj0iODUiIHkyPSI0NSIgc3Ryb2tlPSIjMTY0Zjg2IiBzdHJva2Utd2lkdGg9IjIiLz4KICA8dGV4dCB4PSI1NSIgeT0iOTgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzExMSI+eCh0KTwvdGV4dD4KICA8bGluZSB4MT0iMTIwIiB5MT0iODAiIHgyPSIyMDAiIHkyPSI4MCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDxsaW5lIHgxPSIxMjAiIHkxPSI4MCIgeDI9IjEyMCIgeTI9IjE1IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMS4yIi8+CiAgPGxpbmUgeDE9IjEyMCIgeTE9IjgwIiB4Mj0iMTkwIiB5Mj0iMjAiIHN0cm9rZT0iIzE2NGY4NiIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPHRleHQgeD0iMTYwIiB5PSI5OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjExIiBmaWxsPSIjMTExIj52KHQpPC90ZXh0PgogIDxsaW5lIHgxPSIyMjUiIHkxPSI4MCIgeDI9IjMwNSIgeTI9IjgwIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMS4yIi8+CiAgPGxpbmUgeDE9IjIyNSIgeTE9IjgwIiB4Mj0iMjI1IiB5Mj0iMTUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIxLjIiLz4KICA8bGluZSB4MT0iMjI1IiB5MT0iNDUiIHgyPSIyOTUiIHkyPSI0NSIgc3Ryb2tlPSIjMTY0Zjg2IiBzdHJva2Utd2lkdGg9IjIiLz4KICA8dGV4dCB4PSIyNjUiIHk9Ijk4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMxMTEiPmEodCk8L3RleHQ+Cjwvc3ZnPg=="
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "C"
+        ]
+      },
+      "explanation": "The correct answer is (C).\n\nStep-by-Step Solution\n\n1. Analyze constant positive acceleration\n$a(t) = \\text{constant}$ (horizontal line).\n$v(t) = u + at$ (straight line with constant positive slope).\n$x(t) = x_0 + ut + \\frac{1}{2}at^2$ (upward opening parabola).\n\n2. Match with the given triples\nThe correct set represents all three graphs simultaneously.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Motion in a Straight Line",
+      "topic": "Kinematic Graphs",
+      "difficulty": "easy"
+    },
+    {
+      "id": "P16",
+      "section": "PHYSICS",
+      "type": "single_correct",
+      "number": 16,
+      "stem": "A particle starts moving with initial velocity $3\\text{ m/s}$ always along $x$-axis from origin. Its acceleration is varying with position $x$ in parabolic nature as shown. A tangent to the graph is drawn at $x = \\sqrt{3}\\text{ m}$. The tangent makes an angle of $60^{\\circ}$ with $x$-axis. At this position velocity of particle is (in $\\text{m/s}$):",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNjAiIGhlaWdodD0iMjQwIiB2aWV3Qm94PSIwIDAgMzYwIDI0MCI+CiAgPHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0iI2ZmZiIvPgogIDxsaW5lIHgxPSI1NSIgeTE9IjE5NSIgeDI9IjMyNSIgeTI9IjE5NSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiLz4KICA8bGluZSB4MT0iNTUiIHkxPSIxOTUiIHgyPSI1NSIgeTI9IjI1IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIvPgogIDwhLS0gUGFyYWJvbGEgYSA9IGMqeF4yIHBhc3NpbmcgdGhyb3VnaCBvcmlnaW4gLS0+CiAgPHBhdGggZD0iTSA1NSAxOTUgUSAxNTUgMTkwIDI1MCAzMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTY0Zjg2IiBzdHJva2Utd2lkdGg9IjIuNSIvPgogIDwhLS0gVGFuZ2VudCBhdCB4ID0gc3FydCgzKSAoc2F5IHg9MTc1LCB5PTEyNSkgbWFraW5nIDYwIGRlZyB3aXRoIHgtYXhpcyAtLT4KICA8bGluZSB4MT0iMTM1IiB5MT0iMTk1IiB4Mj0iMjMwIiB5Mj0iMzAiIHN0cm9rZT0iI2MwMzkyYiIgc3Ryb2tlLXdpZHRoPSIxLjgiIHN0cm9rZS1kYXNoYXJyYXk9IjUgMyIvPgogIDxsaW5lIHgxPSIxNzUiIHkxPSIxMjUiIHgyPSIxNzUiIHkyPSIxOTUiIHN0cm9rZT0iIzg4OCIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtZGFzaGFycmF5PSIzIDMiLz4KICA8dGV4dCB4PSIxNzUiIHk9IjIxMyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMTExIj7iiJozPC90ZXh0PgogIDx0ZXh0IHg9IjE1MCIgeT0iMTg1IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNjMDM5MmIiPjYwwrA8L3RleHQ+CiAgPHRleHQgeD0iMzMwIiB5PSIxOTkiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMyIgZmlsbD0iIzExMSI+eChtKTwvdGV4dD4KICA8dGV4dCB4PSIxNSIgeT0iMjUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMyIgZmlsbD0iIzExMSI+YShtL3PCsik8L3RleHQ+Cjwvc3ZnPg==",
+      "options": [
+        {
+          "key": "A",
+          "text": "$\\sqrt{3}$"
+        },
+        {
+          "key": "B",
+          "text": "$\\sqrt{\\sqrt{3}+6}$"
+        },
+        {
+          "key": "C",
+          "text": "$\\sqrt{\\sqrt{3}+9}$"
+        },
+        {
+          "key": "D",
+          "text": "$\\sqrt{6}$"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "C"
+        ]
+      },
+      "explanation": "The correct answer is (C) √(√3 + 9).\n\nStep-by-Step Solution\n\n1. Find the equation of the parabola $a = kx^2$\nAt $x = \\sqrt{3}$, the slope of the tangent is $\\frac{da}{dx} = 2kx = \\tan 60^{\\circ} = \\sqrt{3}$.\n$2k(\\sqrt{3}) = \\sqrt{3} \\implies k = \\frac{1}{2}$.\nThus, $a = \\frac{x^2}{2}$.\n\n2. Integrate $v\\,dv = a\\,dx$\n$\\int_3^v v\\,dv = \\int_0^{\\sqrt{3}} \\frac{x^2}{2}\\,dx \\implies \\frac{v^2 - 9}{2} = \\left[\\frac{x^3}{6}\\right]_0^{\\sqrt{3}} = \\frac{3\\sqrt{3}}{6} = \\frac{\\sqrt{3}}{2}$.\n$v^2 - 9 = \\sqrt{3} \\implies v = \\sqrt{\\sqrt{3} + 9}\\text{ m/s}$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Motion in a Straight Line",
+      "topic": "Calculus in Kinematics",
+      "difficulty": "tough"
+    },
+    {
+      "id": "P17",
+      "section": "PHYSICS",
+      "type": "single_correct",
+      "number": 17,
+      "stem": "A ball of mass $m$ moving with speed $u$ collides head-on elastically with an identical stationary ball. After the collision, the velocities of the first and second balls are respectively:",
+      "options": [
+        {
+          "key": "A",
+          "text": "$u, 0$"
+        },
+        {
+          "key": "B",
+          "text": "$0, u$"
+        },
+        {
+          "key": "C",
+          "text": "$u/2, u/2$"
+        },
+        {
+          "key": "D",
+          "text": "$-u, u$"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "B"
+        ]
+      },
+      "explanation": "The correct answer is (B) $0, u$.\n\nIn a head-on elastic collision between equal masses, velocities are exchanged.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Work, Energy & Power",
+      "topic": "Collisions",
+      "difficulty": "easy"
+    },
+    {
+      "id": "P18",
+      "section": "PHYSICS",
+      "type": "single_correct",
+      "number": 18,
+      "stem": "The moment of inertia of a uniform solid sphere of mass $M$ and radius $R$ about a tangent to its surface is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "$\\frac{7}{5}MR^2$"
+        },
+        {
+          "key": "B",
+          "text": "$\\frac{2}{5}MR^2$"
+        },
+        {
+          "key": "C",
+          "text": "$\\frac{5}{3}MR^2$"
+        },
+        {
+          "key": "D",
+          "text": "$\\frac{3}{2}MR^2$"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "A"
+        ]
+      },
+      "explanation": "The correct answer is (A) $\\frac{7}{5}MR^2$.\n\nBy Parallel Axis Theorem: $I = I_{\\text{cm}} + MR^2 = \\frac{2}{5}MR^2 + MR^2 = \\frac{7}{5}MR^2$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Rotational Motion",
+      "topic": "Moment of Inertia",
+      "difficulty": "easy"
+    },
+    {
+      "id": "P19",
+      "section": "PHYSICS",
+      "type": "single_correct",
+      "number": 19,
+      "stem": "A solid cylinder rolls down an inclined plane of height $h$ without slipping starting from rest. Its linear speed at the bottom of the incline is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "$\\sqrt{2gh}$"
+        },
+        {
+          "key": "B",
+          "text": "$\\sqrt{gh}$"
+        },
+        {
+          "key": "C",
+          "text": "$\\sqrt{\\frac{4}{3}gh}$"
+        },
+        {
+          "key": "D",
+          "text": "$\\sqrt{\\frac{10}{7}gh}$"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "C"
+        ]
+      },
+      "explanation": "The correct answer is (C) $\\sqrt{\\frac{4}{3}gh}$.\n\nFor a solid cylinder, $K^2/R^2 = 1/2$.\n$v = \\sqrt{\\frac{2gh}{1 + K^2/R^2}} = \\sqrt{\\frac{2gh}{3/2}} = \\sqrt{\\frac{4}{3}gh}$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Rotational Motion",
+      "topic": "Rolling Motion",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "P20",
+      "section": "PHYSICS",
+      "type": "single_correct",
+      "number": 20,
+      "stem": "If the radius of the Earth shrinks to half of its present value without any change in mass, the duration of a day will become:",
+      "options": [
+        {
+          "key": "A",
+          "text": "$24\\text{ h}$"
+        },
+        {
+          "key": "B",
+          "text": "$12\\text{ h}$"
+        },
+        {
+          "key": "C",
+          "text": "$6\\text{ h}$"
+        },
+        {
+          "key": "D",
+          "text": "$3\\text{ h}$"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "C"
+        ]
+      },
+      "explanation": "The correct answer is (C) $6\\text{ h}$.\n\nBy conservation of angular momentum: $I\\omega = \\text{const} \\implies R^2/T = \\text{const}$.\n$T' = T/4 = 24/4 = 6\\text{ h}$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Rotational Motion",
+      "topic": "Angular Momentum Conservation",
+      "difficulty": "easy"
+    },
+    {
+      "id": "P21",
+      "section": "PHYSICS",
+      "type": "integer_numerical",
+      "number": 21,
+      "stem": "The least count of a screw gauge is $0.01\\text{ mm}$. If the pitch is increased by $75\\%$ and the number of divisions on the circular scale is reduced by $50\\%$, the new least count is $x \\times 10^{-3}\\text{ mm}$. The value of $x$ is:",
+      "options": [],
+      "answer": {
+        "value": 35,
+        "tolerance": 0
+      },
+      "explanation": "The correct answer is 35.\n\n$\\text{LC}' = \\frac{1.75p}{0.5n} = 3.5 \\times 0.01\\text{ mm} = 0.035\\text{ mm} = 35 \\times 10^{-3}\\text{ mm}$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Units & Measurements",
+      "topic": "Screw Gauge",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "P22",
+      "section": "PHYSICS",
+      "type": "integer_numerical",
+      "number": 22,
+      "stem": "In the following graph, variation with time ($t$) in velocity ($v$) of a particle moving rectilinearly is shown. What is the average velocity (in $\\text{m/s}$) of the particle in the time interval from $0\\text{ s}$ to $4\\text{ s}$?",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNjAiIGhlaWdodD0iMjQwIiB2aWV3Qm94PSIwIDAgMzYwIDI0MCI+CiAgPHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0iI2ZmZiIvPgogIDxsaW5lIHgxPSI1NSIgeTE9IjE5MCIgeDI9IjMyMCIgeTI9IjE5MCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiLz4KICA8bGluZSB4MT0iNTUiIHkxPSIxOTAiIHgyPSI1NSIgeTI9IjMwIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxsaW5lIHgxPSI1NSIgeTE9IjcwIiB4Mj0iMTc1IiB5Mj0iNzAiIHN0cm9rZT0iI2JiYiIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtZGFzaGFycmF5PSI0IDQiLz4KICA8bGluZSB4MT0iMTc1IiB5MT0iNzAiIHgyPSIxNzUiIHkyPSIxOTAiIHN0cm9rZT0iI2JiYiIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtZGFzaGFycmF5PSI0IDQiLz4KICA8cG9seWxpbmUgcG9pbnRzPSI1NSwxOTAgMTc1LDcwIDI5NSwxOTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE2NGY4NiIgc3Ryb2tlLXdpZHRoPSIzIi8+CiAgPHRleHQgeD0iNTUiIHk9IjIwOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMTExIj4wPC90ZXh0PgogIDx0ZXh0IHg9IjE3NSIgeT0iMjA4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMxMTEiPjI8L3RleHQ+CiAgPHRleHQgeD0iMjk1IiB5PSIyMDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzExMSI+NDwvdGV4dD4KICA8dGV4dCB4PSI0MiIgeT0iNzQiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzExMSI+NjwvdGV4dD4KICA8dGV4dCB4PSIxOTAiIHk9IjIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEzIiBmaWxsPSIjMTExIj5UaW1lIChzKTwvdGV4dD4KICA8dGV4dCB4PSIxOCIgeT0iMTEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMxMTEiIHRyYW5zZm9ybT0icm90YXRlKC05MCAxOCAxMTApIj5WZWxvY2l0eSAobS9zKTwvdGV4dD4KPC9zdmc+",
+      "options": [],
+      "answer": {
+        "value": 3,
+        "tolerance": 0
+      },
+      "explanation": "The correct answer is 3.\n\nStep-by-Step Solution\n\n1. Find total displacement (area under the $v$-$t$ graph)\nThe area is a triangle with base $4\\text{ s}$ and height $6\\text{ m/s}$.\n$\\text{Area} = \\frac{1}{2} \\times 4 \\times 6 = 12\\text{ m}$.\n\n2. Compute average velocity\n$v_{\\text{avg}} = \\frac{\\text{Displacement}}{\\text{Time}} = \\frac{12}{4} = 3\\text{ m/s}$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Motion in a Straight Line",
+      "topic": "Velocity-Time Graphs",
+      "difficulty": "easy"
+    },
+    {
+      "id": "P23",
+      "section": "PHYSICS",
+      "type": "integer_numerical",
+      "number": 23,
+      "stem": "The figure shows the graph of velocity-time for a particle moving in a straight line. If the average speed for $6\\text{ sec}$ is $b$ and the average acceleration from $0\\text{ sec}$ to $4\\text{ sec}$ is $c$, find the magnitude of $bc$ (in $\\text{m}^2/\\text{s}^3$).",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNjAiIGhlaWdodD0iMjQwIiB2aWV3Qm94PSIwIDAgMzYwIDI0MCI+CiAgPHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0iI2ZmZiIvPgogIDxsaW5lIHgxPSI1NSIgeTE9IjEyMCIgeDI9IjMyNSIgeTI9IjEyMCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiLz4KICA8bGluZSB4MT0iNTUiIHkxPSIyMTUiIHgyPSI1NSIgeTI9IjI1IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxwb2x5bGluZSBwb2ludHM9IjU1LDEyMCAxMzUsNDAgMjE1LDIwMCAyOTUsMTIwIiBmaWxsPSJub25lIiBzdHJva2U9IiMxNjRmODYiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgogIDxsaW5lIHgxPSIxMzUiIHkxPSI0MCIgeDI9IjEzNSIgeTI9IjEyMCIgc3Ryb2tlPSIjYmJiIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1kYXNoYXJyYXk9IjMgMyIvPgogIDxsaW5lIHgxPSIyMTUiIHkxPSIxMjAiIHgyPSIyMTUiIHkyPSIyMDAiIHN0cm9rZT0iI2JiYiIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtZGFzaGFycmF5PSIzIDMiLz4KICA8dGV4dCB4PSIxMzUiIHk9IjEzNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMTExIj4yPC90ZXh0PgogIDx0ZXh0IHg9IjE3NSIgeT0iMTM2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMxMTEiPjM8L3RleHQ+CiAgPHRleHQgeD0iMjE1IiB5PSIxMTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzExMSI+NDwvdGV4dD4KICA8dGV4dCB4PSIyOTUiIHk9IjEzNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMTExIj42PC90ZXh0PgogIDx0ZXh0IHg9IjQ1IiB5PSI0NCIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMTExIj4xMDwvdGV4dD4KICA8dGV4dCB4PSI0NSIgeT0iODQiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzExMSI+NTwvdGV4dD4KICA8dGV4dCB4PSI0NSIgeT0iMTY0IiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMxMTEiPi01PC90ZXh0PgogIDx0ZXh0IHg9IjQ1IiB5PSIyMDQiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzExMSI+LTEwPC90ZXh0PgogIDx0ZXh0IHg9IjMzMCIgeT0iMTI0IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTMiIGZpbGw9IiMxMTEiPnQoc2VjKTwvdGV4dD4KICA8dGV4dCB4PSIyMCIgeT0iMjUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMyIgZmlsbD0iIzExMSI+VihtL3MpPC90ZXh0Pgo8L3N2Zz4=",
+      "options": [],
+      "answer": {
+        "value": 12.5,
+        "tolerance": 0.1
+      },
+      "explanation": "The correct answer is 12.5.\n\nStep-by-Step Solution\n\n1. Find average speed $b$ for $6\\text{ s}$\nTotal distance $=$ sum of absolute areas of both triangles:\n$A_1 = \\frac{1}{2}(3)(10) = 15\\text{ m}$, $A_2 = \\frac{1}{2}(3)(10) = 15\\text{ m}$.\nTotal distance $= 15 + 15 = 30\\text{ m} \\implies b = \\frac{30}{6} = 5\\text{ m/s}$.\n\n2. Find average acceleration $c$ from $0\\text{ s}$ to $4\\text{ s}$\nAt $t=0$, $v=0$; at $t=4$, $v=-10\\text{ m/s}$.\n$c = \\frac{-10 - 0}{4 - 0} = -2.5\\text{ m/s}^2$.\n\n3. Magnitude of $bc$\n$|bc| = |5 \\times (-2.5)| = 12.5\\text{ m}^2/\\text{s}^3$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Motion in a Straight Line",
+      "topic": "Velocity-Time Graphs",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "P24",
+      "section": "PHYSICS",
+      "type": "integer_numerical",
+      "number": 24,
+      "stem": "The coordinates of three point masses $1\\text{ kg}$, $2\\text{ kg}$, and $3\\text{ kg}$ are $(0,0)$, $(3,0)$, and $(0,4)$ metres respectively. The distance of their centre of mass from the origin (in $\\text{m}$) is (round to nearest integer):",
+      "options": [],
+      "answer": {
+        "value": 2,
+        "tolerance": 0
+      },
+      "explanation": "The correct answer is 2.\n\n$x_{\\text{cm}} = \\frac{2(3)}{6} = 1\\text{ m}$, $y_{\\text{cm}} = \\frac{3(4)}{6} = 2\\text{ m}$. $r = \\sqrt{1^2+2^2} = \\sqrt{5} \\approx 2.23 \\to 2$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Rotational Motion",
+      "topic": "Centre of Mass",
+      "difficulty": "easy"
+    },
+    {
+      "id": "P25",
+      "section": "PHYSICS",
+      "type": "integer_numerical",
+      "number": 25,
+      "stem": "The figure shows the velocity-time graph for a particle travelling along a straight line. What is the magnitude of average velocity (in $\\text{m/s}$) of the particle during the time interval $t = 0$ to $t = 6\\text{ sec}$?",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNjAiIGhlaWdodD0iMjQwIiB2aWV3Qm94PSIwIDAgMzYwIDI0MCI+CiAgPHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0iI2ZmZiIvPgogIDxsaW5lIHgxPSI1NSIgeTE9IjEyMCIgeDI9IjMyNSIgeTI9IjEyMCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiLz4KICA8bGluZSB4MT0iNTUiIHkxPSIyMTUiIHgyPSI1NSIgeTI9IjI1IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIvPgogIDwhLS0gMCB0byAyOiB2PTIwOyAyIHRvIDQ6IGxpbmUgZnJvbSAyMCB0byAtMjA7IDQgdG8gNjogdj0tMjAgLS0+CiAgPHBvbHlsaW5lIHBvaW50cz0iNTUsNDAgMTM1LDQwIDIxNSwyMDAgMjk1LDIwMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTY0Zjg2IiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICA8bGluZSB4MT0iMTM1IiB5MT0iNDAiIHgyPSIxMzUiIHkyPSIxMjAiIHN0cm9rZT0iI2JiYiIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtZGFzaGFycmF5PSIzIDMiLz4KICA8bGluZSB4MT0iMjE1IiB5MT0iMTIwIiB4Mj0iMjE1IiB5Mj0iMjAwIiBzdHJva2U9IiNiYmIiIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWRhc2hhcnJheT0iMyAzIi8+CiAgPGxpbmUgeDE9IjI5NSIgeTE9IjEyMCIgeDI9IjI5NSIgeTI9IjIwMCIgc3Ryb2tlPSIjYmJiIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1kYXNoYXJyYXk9IjMgMyIvPgogIDx0ZXh0IHg9Ijk1IiB5PSIxMzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzExMSI+MTwvdGV4dD4KICA8dGV4dCB4PSIxMzUiIHk9IjEzNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMTExIj4yPC90ZXh0PgogIDx0ZXh0IHg9IjE3NSIgeT0iMTM2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMxMTEiPjM8L3RleHQ+CiAgPHRleHQgeD0iMjE1IiB5PSIxMTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzExMSI+NDwvdGV4dD4KICA8dGV4dCB4PSIyNTUiIHk9IjExNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMTExIj41PC90ZXh0PgogIDx0ZXh0IHg9IjI5NSIgeT0iMTE0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMxMTEiPjY8L3RleHQ+CiAgPHRleHQgeD0iNDUiIHk9IjQ0IiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMxMTEiPjIwPC90ZXh0PgogIDx0ZXh0IHg9IjQ1IiB5PSIyMDQiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzExMSI+LTIwPC90ZXh0PgogIDx0ZXh0IHg9IjMzMCIgeT0iMTI0IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTMiIGZpbGw9IiMxMTEiPnQ8L3RleHQ+CiAgPHRleHQgeD0iMjAiIHk9IjI1IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTMiIGZpbGw9IiMxMTEiPnYobS9zKTwvdGV4dD4KPC9zdmc+",
+      "options": [],
+      "answer": {
+        "value": 0,
+        "tolerance": 0
+      },
+      "explanation": "The correct answer is 0.\n\nStep-by-Step Solution\n\n1. Calculate net displacement (signed area under $v$-$t$ graph)\nFrom $t=0$ to $3\\text{ s}$: positive trapezium area $= \\frac{1}{2}(2 + 3)(20) = +50\\text{ m}$.\nFrom $t=3$ to $6\\text{ s}$: negative trapezium area $= -\\frac{1}{2}(2 + 3)(20) = -50\\text{ m}$.\n\n2. Compute average velocity\nNet displacement $= 50 - 50 = 0\\text{ m} \\implies v_{\\text{avg}} = \\frac{0}{6} = 0\\text{ m/s}$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Motion in a Straight Line",
+      "topic": "Velocity-Time Graphs",
+      "difficulty": "easy"
+    },
+    {
+      "id": "C1",
+      "section": "CHEMISTRY",
+      "type": "single_correct",
+      "number": 26,
+      "stem": "If $C(\\text{diamond}) \\to C(\\text{graphite}) + X\\text{ kJ mol}^{-1}$, $C(\\text{diamond}) + O_2(g) \\to CO_2(g) + Y\\text{ kJ mol}^{-1}$, and $C(\\text{graphite}) + O_2(g) \\to CO_2(g) + Z\\text{ kJ mol}^{-1}$ at constant temperature, then:",
+      "options": [
+        {
+          "key": "A",
+          "text": "$-X = Y + Z$"
+        },
+        {
+          "key": "B",
+          "text": "$X = Y + Z$"
+        },
+        {
+          "key": "C",
+          "text": "$X = -Y + Z$"
+        },
+        {
+          "key": "D",
+          "text": "$X = Y - Z$"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "D"
+        ]
+      },
+      "explanation": "The correct answer is (D) $X = Y - Z$.\n\nSubtracting equation (3) from equation (2) gives $C(\\text{diamond}) \\to C(\\text{graphite}) + (Y - Z)\\text{ kJ mol}^{-1}$. Thus $X = Y - Z$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Thermodynamics",
+      "topic": "Hess's Law",
+      "difficulty": "easy"
+    },
+    {
+      "id": "C2",
+      "section": "CHEMISTRY",
+      "type": "single_correct",
+      "number": 27,
+      "stem": "The heat of atomisation of methane ($CH_4$) is $x\\text{ kJ mol}^{-1}$ and the enthalpy of sublimation of carbon is $y\\text{ kJ mol}^{-1}$. If the bond enthalpy of $H-H$ is $z\\text{ kJ mol}^{-1}$, the $C-H$ bond enthalpy in methane (in $\\text{kJ mol}^{-1}$) is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "$\\frac{x + y + 2z}{4}$"
+        },
+        {
+          "key": "B",
+          "text": "$\\frac{x + y + 4z}{2}$"
+        },
+        {
+          "key": "C",
+          "text": "$\\frac{-x + y + z}{4}$"
+        },
+        {
+          "key": "D",
+          "text": "$x + y + z$"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "A"
+        ]
+      },
+      "explanation": "The correct answer is (A) $\\frac{x + y + 2z}{4}$.\n\nFor $C(s) + 2H_2(g) \\to CH_4(g)$ with $\\Delta H = -x$: $-x = y + 2z - 4(\\text{BE}_{C-H}) \\implies \\text{BE}_{C-H} = \\frac{x + y + 2z}{4}$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Thermodynamics",
+      "topic": "Bond Enthalpy",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "C3",
+      "section": "CHEMISTRY",
+      "type": "single_correct",
+      "number": 28,
+      "stem": "Work done in reversible, isothermal expansion of $2\\text{ mol}$ of an ideal gas from $2\\text{ dm}^3$ to $20\\text{ dm}^3$ at $300\\text{ K}$ has magnitude closest to:",
+      "options": [
+        {
+          "key": "A",
+          "text": "$4\\text{ kJ}$"
+        },
+        {
+          "key": "B",
+          "text": "$7\\text{ kJ}$"
+        },
+        {
+          "key": "C",
+          "text": "$6\\text{ kJ}$"
+        },
+        {
+          "key": "D",
+          "text": "$11.5\\text{ kJ}$"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "D"
+        ]
+      },
+      "explanation": "The correct answer is (D) $11.5\\text{ kJ}$.\n\n$|w| = nRT\\ln(V_2/V_1) = 2 \\times 8.314 \\times 300 \\times 2.303 \\times 1 \\approx 11.49\\text{ kJ} \\approx 11.5\\text{ kJ}$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Thermodynamics",
+      "topic": "Isothermal Work",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "C4",
+      "section": "CHEMISTRY",
+      "type": "single_correct",
+      "number": 29,
+      "stem": "For an ideal gas undergoing free expansion into an evacuated vessel placed in a constant-temperature water bath (no temperature change observed in thermometer), which statement is true?",
+      "options": [
+        {
+          "key": "A",
+          "text": "$q = 0, w = 0, \\Delta U = 0$"
+        },
+        {
+          "key": "B",
+          "text": "$q > 0, w < 0, \\Delta U = 0$"
+        },
+        {
+          "key": "C",
+          "text": "$q = 0, w < 0, \\Delta U < 0$"
+        },
+        {
+          "key": "D",
+          "text": "$q < 0, w > 0, \\Delta U > 0$"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "A"
+        ]
+      },
+      "explanation": "The correct answer is (A) $q = 0, w = 0, \\Delta U = 0$.\n\nIn isothermal free expansion against $P_{\\text{ext}} = 0$, $w = 0$, $\\Delta T = 0 \\implies \\Delta U = 0$, hence $q = 0$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Thermodynamics",
+      "topic": "Free Expansion",
+      "difficulty": "easy",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNjAiIGhlaWdodD0iMjIwIiB2aWV3Qm94PSIwIDAgMzYwIDIyMCI+CiAgPHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0iI2ZmZiIvPgogIDxyZWN0IHg9IjQwIiB5PSI1NSIgd2lkdGg9IjI4MCIgaGVpZ2h0PSIxNDAiIGZpbGw9IiNlMGYyZmUiIHN0cm9rZT0iIzAyODRjNyIgc3Ryb2tlLXdpZHRoPSIyIiByeD0iNCIvPgogIDxjaXJjbGUgY3g9IjEyMCIgY3k9IjEzMCIgcj0iMzYiIGZpbGw9IiNmZWYzYzciIHN0cm9rZT0iI2I0NTMwOSIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPHRleHQgeD0iMTIwIiB5PSIxMzUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiM5MjQwMGUiPkEgKEdhcyk8L3RleHQ+CiAgPGNpcmNsZSBjeD0iMjQwIiBjeT0iMTMwIiByPSIzNiIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjNDc1NTY5IiBzdHJva2Utd2lkdGg9IjIiLz4KICA8dGV4dCB4PSIyNDAiIHk9IjEzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzQ3NTU2OSI+QiAoVmFjLik8L3RleHQ+CiAgPGxpbmUgeDE9IjE1NiIgeTE9IjEzMCIgeDI9IjIwNCIgeTI9IjEzMCIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjYiLz4KICA8cmVjdCB4PSIxNzQiIHk9IjExNCIgd2lkdGg9IjEyIiBoZWlnaHQ9IjMyIiBmaWxsPSIjZGMyNjI2IiByeD0iMiIvPgogIDx0ZXh0IHg9IjE4MCIgeT0iMTA2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiNkYzI2MjYiPlN0b3Bjb2NrPC90ZXh0PgogIDxyZWN0IHg9IjI5MCIgeT0iMjAiIHdpZHRoPSI4IiBoZWlnaHQ9IjEwNSIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjEuNSIgcng9IjQiLz4KICA8Y2lyY2xlIGN4PSIyOTQiIGN5PSIxMjgiIHI9IjciIGZpbGw9IiNkYzI2MjYiLz4KICA8bGluZSB4MT0iMjk0IiB5MT0iODAiIHgyPSIyOTQiIHkyPSIxMjgiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIzIi8+CiAgPHRleHQgeD0iMjgyIiB5PSIzNCIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjExIiBmaWxsPSIjMTExIj5UaGVybW9tZXRlcjwvdGV4dD4KICA8bGluZSB4MT0iNzAiIHkxPSIyNSIgeDI9IjcwIiB5Mj0iMTY1IiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxsaW5lIHgxPSI1OCIgeTE9IjE2NSIgeDI9IjgyIiB5Mj0iMTY1IiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMyIvPgogIDx0ZXh0IHg9IjcwIiB5PSIxOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjExIiBmaWxsPSIjMTExIj5TdGlycmVyPC90ZXh0Pgo8L3N2Zz4="
+    },
+    {
+      "id": "C5",
+      "section": "CHEMISTRY",
+      "type": "single_correct",
+      "number": 30,
+      "stem": "In a hydrogen atom, which of the following orbitals are degenerate?\n(A) $4s$ (B) $3p_x$ (C) $3d_{x^2-y^2}$ (D) $3d_{z^2}$ (E) $4p_z$",
+      "options": [
+        {
+          "key": "A",
+          "text": "(A) only"
+        },
+        {
+          "key": "B",
+          "text": "(B) only"
+        },
+        {
+          "key": "C",
+          "text": "(B), (C) and (D) only"
+        },
+        {
+          "key": "D",
+          "text": "(A) and (E) only"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "C"
+        ]
+      },
+      "explanation": "The correct answer is (C).\n\nIn a hydrogen atom, energy depends only on principal quantum number $n$, so all $n=3$ orbitals ($3p_x, 3d_{x^2-y^2}, 3d_{z^2}$) are degenerate.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Atomic Structure",
+      "topic": "Quantum Numbers & Degeneracy",
+      "difficulty": "easy"
+    },
+    {
+      "id": "C6",
+      "section": "CHEMISTRY",
+      "type": "single_correct",
+      "number": 31,
+      "stem": "In a multielectron atom, which of the following orbitals described by quantum numbers have the same energy in absence of electric and magnetic fields?\n(A) $n=1, l=0, m_l=0$  (B) $n=2, l=0, m_l=0$  (C) $n=2, l=1, m_l=1$  (D) $n=3, l=2, m_l=1$  (E) $n=3, l=2, m_l=0$",
+      "options": [
+        {
+          "key": "A",
+          "text": "(B) and (C) only"
+        },
+        {
+          "key": "B",
+          "text": "(C) and (D) only"
+        },
+        {
+          "key": "C",
+          "text": "(A) and (B) only"
+        },
+        {
+          "key": "D",
+          "text": "(D) and (E) only"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "D"
+        ]
+      },
+      "explanation": "The correct answer is (D).\n\nBoth (D) and (E) represent $3d$ orbitals ($n=3, l=2$), which are degenerate in the absence of external fields.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Atomic Structure",
+      "topic": "Quantum Numbers",
+      "difficulty": "easy"
+    },
+    {
+      "id": "C7",
+      "section": "CHEMISTRY",
+      "type": "single_correct",
+      "number": 32,
+      "stem": "Two metals $A$ and $B$ have work functions in the ratio $1:2$. When light of photon energy $6\\text{ eV}$ falls on them, the ratio of maximum kinetic energies $K_A/K_B$ is $2.642$. Their work functions $\\phi_A$ and $\\phi_B$ (in $\\text{eV}$) are respectively:",
+      "options": [
+        {
+          "key": "A",
+          "text": "$3.1, 6.2$"
+        },
+        {
+          "key": "B",
+          "text": "$1.5, 3.0$"
+        },
+        {
+          "key": "C",
+          "text": "$1.4, 2.8$"
+        },
+        {
+          "key": "D",
+          "text": "$2.3, 4.6$"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "D"
+        ]
+      },
+      "explanation": "The correct answer is (D) $2.3, 4.6$.\n\n$\\frac{6 - \\phi_A}{6 - 2\\phi_A} = 2.642 \\implies 6 - \\phi_A = 15.852 - 5.284\\phi_A \\implies 4.284\\phi_A = 9.852 \\implies \\phi_A \\approx 2.3\\text{ eV}$, $\\phi_B = 4.6\\text{ eV}$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Atomic Structure",
+      "topic": "Photoelectric Effect",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "C8",
+      "section": "CHEMISTRY",
+      "type": "single_correct",
+      "number": 33,
+      "stem": "The de Broglie wavelength of an electron accelerated from rest through a potential difference of $100\\text{ V}$ is approximately:",
+      "options": [
+        {
+          "key": "A",
+          "text": "$0.123\\text{ \\AA}$"
+        },
+        {
+          "key": "B",
+          "text": "$12.3\\text{ \\AA}$"
+        },
+        {
+          "key": "C",
+          "text": "$1.23\\text{ \\AA}$"
+        },
+        {
+          "key": "D",
+          "text": "$1.23\\text{ nm}$"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "C"
+        ]
+      },
+      "explanation": "The correct answer is (C) $1.23\\text{ \\AA}$.\n\n$\\lambda = \\frac{12.27}{\\sqrt{V}}\\text{ \\AA} = \\frac{12.27}{10} \\approx 1.23\\text{ \\AA}$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Atomic Structure",
+      "topic": "de Broglie Wavelength",
+      "difficulty": "easy"
+    },
+    {
+      "id": "C9",
+      "section": "CHEMISTRY",
+      "type": "single_correct",
+      "number": 34,
+      "stem": "A hydrocarbon $A$ contains $85.8\\%$ carbon and has a molar mass of $84\\text{ g mol}^{-1}$. The number of hydrogen atoms per molecule of $A$ is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "$10$"
+        },
+        {
+          "key": "B",
+          "text": "$16$"
+        },
+        {
+          "key": "C",
+          "text": "$14$"
+        },
+        {
+          "key": "D",
+          "text": "$12$"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "D"
+        ]
+      },
+      "explanation": "The correct answer is (D) $12$.\n\nEmpirical formula is $CH_2$ (mass $14$). $n = 84/14 = 6 \\implies C_6H_{12}$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Some Basic Concepts of Chemistry",
+      "topic": "Empirical & Molecular Formula",
+      "difficulty": "easy"
+    },
+    {
+      "id": "C10",
+      "section": "CHEMISTRY",
+      "type": "single_correct",
+      "number": 35,
+      "stem": "The molality of a $10\\%$ (w/w) aqueous solution of NaOH is (molar mass of NaOH $= 40\\text{ g mol}^{-1}$):",
+      "options": [
+        {
+          "key": "A",
+          "text": "$2.50\\text{ m}$"
+        },
+        {
+          "key": "B",
+          "text": "$2.78\\text{ m}$"
+        },
+        {
+          "key": "C",
+          "text": "$3.12\\text{ m}$"
+        },
+        {
+          "key": "D",
+          "text": "$1.85\\text{ m}$"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "B"
+        ]
+      },
+      "explanation": "The correct answer is (B) $2.78\\text{ m}$.\n\n$m = \\frac{10/40}{90/1000} = \\frac{0.25}{0.09} = 2.78\\text{ m}$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Some Basic Concepts of Chemistry",
+      "topic": "Concentration Terms",
+      "difficulty": "easy"
+    },
+    {
+      "id": "C11",
+      "section": "CHEMISTRY",
+      "type": "single_correct",
+      "number": 36,
+      "stem": "For the balanced redox reaction $5I^- + IO_3^- + 6H^+ \\to 3I_2 + 3H_2O$, the equivalent weight of $KIO_3$ (molecular weight $M$) is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "$M/3$"
+        },
+        {
+          "key": "B",
+          "text": "$M/5$"
+        },
+        {
+          "key": "C",
+          "text": "$M/6$"
+        },
+        {
+          "key": "D",
+          "text": "$M/2$"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "B"
+        ]
+      },
+      "explanation": "The correct answer is (B) $M/5$.\n\nOxidation state of iodine in $IO_3^-$ drops from $+5$ to $0$ in $I_2$, so $n$-factor $= 5$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Redox Reactions",
+      "topic": "Equivalent Weight",
+      "difficulty": "easy"
+    },
+    {
+      "id": "C12",
+      "section": "CHEMISTRY",
+      "type": "single_correct",
+      "number": 37,
+      "stem": "The oxidation number of Cr in $CrO_5$ (butterfly structure) is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "$+6$"
+        },
+        {
+          "key": "B",
+          "text": "$+10$"
+        },
+        {
+          "key": "C",
+          "text": "$+4$"
+        },
+        {
+          "key": "D",
+          "text": "$+5$"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "A"
+        ]
+      },
+      "explanation": "The correct answer is (A) $+6$.\n\nFour oxygen atoms are in two peroxo ($-1$) linkages and one is oxo ($-2$). Thus $x + 4(-1) + 1(-2) = 0 \\implies x = +6$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Redox Reactions",
+      "topic": "Oxidation Number",
+      "difficulty": "easy"
+    },
+    {
+      "id": "C13",
+      "section": "CHEMISTRY",
+      "type": "single_correct",
+      "number": 38,
+      "stem": "In which of the following reactions is $H_2O_2$ acting as a reducing agent?",
+      "options": [
+        {
+          "key": "A",
+          "text": "$2KI + H_2O_2 \\to 2KOH + I_2$"
+        },
+        {
+          "key": "B",
+          "text": "$PbS + 4H_2O_2 \\to PbSO_4 + 4H_2O$"
+        },
+        {
+          "key": "C",
+          "text": "$2KMnO_4 + 3H_2SO_4 + 5H_2O_2 \\to K_2SO_4 + 2MnSO_4 + 8H_2O + 5O_2$"
+        },
+        {
+          "key": "D",
+          "text": "$FeSO_4 + H_2SO_4 + H_2O_2 \\to Fe_2(SO_4)_3 + H_2O$"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "C"
+        ]
+      },
+      "explanation": "The correct answer is (C).\n\nIn (C), $H_2O_2$ reduces $MnO_4^-$ ($+7$) to $Mn^{2+}$ ($+2$) while itself being oxidized to $O_2$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Redox Reactions",
+      "topic": "Oxidising & Reducing Agents",
+      "difficulty": "easy"
+    },
+    {
+      "id": "C14",
+      "section": "CHEMISTRY",
+      "type": "single_correct",
+      "number": 39,
+      "stem": "For the equilibrium $N_2(g) + 3H_2(g) \\rightleftharpoons 2NH_3(g)$, the relation between $K_p$ and $K_c$ is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "$K_p = K_c(RT)^2$"
+        },
+        {
+          "key": "B",
+          "text": "$K_p = K_c(RT)^{-1}$"
+        },
+        {
+          "key": "C",
+          "text": "$K_p = K_c(RT)^{-2}$"
+        },
+        {
+          "key": "D",
+          "text": "$K_p = K_c$"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "C"
+        ]
+      },
+      "explanation": "The correct answer is (C) $K_p = K_c(RT)^{-2}$.\n\n$\\Delta n_g = 2 - (1 + 3) = -2$. Since $K_p = K_c(RT)^{\\Delta n_g}$, $K_p = K_c(RT)^{-2}$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Chemical Equilibrium",
+      "topic": "Equilibrium Constants",
+      "difficulty": "easy"
+    },
+    {
+      "id": "C15",
+      "section": "CHEMISTRY",
+      "type": "single_correct",
+      "number": 40,
+      "stem": "An increase in pressure at constant temperature favours the forward reaction in:",
+      "options": [
+        {
+          "key": "A",
+          "text": "$H_2(g) + I_2(g) \\rightleftharpoons 2HI(g)$"
+        },
+        {
+          "key": "B",
+          "text": "$PCl_5(g) \\rightleftharpoons PCl_3(g) + Cl_2(g)$"
+        },
+        {
+          "key": "C",
+          "text": "$2SO_2(g) + O_2(g) \\rightleftharpoons 2SO_3(g)$"
+        },
+        {
+          "key": "D",
+          "text": "$N_2O_4(g) \\rightleftharpoons 2NO_2(g)$"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "C"
+        ]
+      },
+      "explanation": "The correct answer is (C).\n\nBy Le Chatelier's principle, higher pressure shifts equilibrium toward fewer gaseous moles ($\\Delta n_g = 2 - 3 = -1 < 0$).",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Chemical Equilibrium",
+      "topic": "Le Chatelier's Principle",
+      "difficulty": "easy"
+    },
+    {
+      "id": "C16",
+      "section": "CHEMISTRY",
+      "type": "single_correct",
+      "number": 41,
+      "stem": "For the reaction $A(g) \\rightleftharpoons 2B(g)$, if the reaction quotient $Q_p > K_p$, the reaction will:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Proceed in the backward direction"
+        },
+        {
+          "key": "B",
+          "text": "Proceed in the forward direction"
+        },
+        {
+          "key": "C",
+          "text": "Remain at equilibrium"
+        },
+        {
+          "key": "D",
+          "text": "Stop immediately"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "A"
+        ]
+      },
+      "explanation": "The correct answer is (A).\n\nWhen $Q_p > K_p$, products are in excess relative to equilibrium, so the reaction proceeds backward.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Chemical Equilibrium",
+      "topic": "Reaction Quotient",
+      "difficulty": "easy"
+    },
+    {
+      "id": "C17",
+      "section": "CHEMISTRY",
+      "type": "single_correct",
+      "number": 42,
+      "stem": "The pH of a $10^{-8}\\text{ M}$ aqueous HCl solution at $25^{\\circ}C$ is closest to:",
+      "options": [
+        {
+          "key": "A",
+          "text": "$8.00$"
+        },
+        {
+          "key": "B",
+          "text": "$6.98$"
+        },
+        {
+          "key": "C",
+          "text": "$7.02$"
+        },
+        {
+          "key": "D",
+          "text": "$6.00$"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "B"
+        ]
+      },
+      "explanation": "The correct answer is (B) $6.98$.\n\nTotal $[H^+] = 10^{-8} + 10^{-7} = 1.1 \\times 10^{-7}\\text{ M} \\implies \\text{pH} = 7 - \\log(1.1) \\approx 6.96 \\approx 6.98$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Ionic Equilibrium",
+      "topic": "pH Calculations",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "C18",
+      "section": "CHEMISTRY",
+      "type": "single_correct",
+      "number": 43,
+      "stem": "The conjugate base of $H_2PO_4^-$ is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "$H_3PO_4$"
+        },
+        {
+          "key": "B",
+          "text": "$HPO_4^{2-}$"
+        },
+        {
+          "key": "C",
+          "text": "$PO_4^{3-}$"
+        },
+        {
+          "key": "D",
+          "text": "$H_3O^+$"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "B"
+        ]
+      },
+      "explanation": "The correct answer is (B) $HPO_4^{2-}$.\n\nRemoving one proton ($H^+$) from $H_2PO_4^-$ yields $HPO_4^{2-}$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Ionic Equilibrium",
+      "topic": "Acids & Bases",
+      "difficulty": "easy"
+    },
+    {
+      "id": "C19",
+      "section": "CHEMISTRY",
+      "type": "single_correct",
+      "number": 44,
+      "stem": "The solubility product expression for $Ca_3(PO_4)_2$ in terms of its molar solubility $s$ is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "$108s^5$"
+        },
+        {
+          "key": "B",
+          "text": "$27s^4$"
+        },
+        {
+          "key": "C",
+          "text": "$4s^3$"
+        },
+        {
+          "key": "D",
+          "text": "$36s^5$"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "A"
+        ]
+      },
+      "explanation": "The correct answer is (A) $108s^5$.\n\n$K_{sp} = (3s)^3(2s)^2 = 27s^3 \\cdot 4s^2 = 108s^5$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Ionic Equilibrium",
+      "topic": "Solubility Product",
+      "difficulty": "easy"
+    },
+    {
+      "id": "C20",
+      "section": "CHEMISTRY",
+      "type": "single_correct",
+      "number": 45,
+      "stem": "An acidic buffer solution can be prepared by mixing:",
+      "options": [
+        {
+          "key": "A",
+          "text": "HCl and NaCl"
+        },
+        {
+          "key": "B",
+          "text": "$CH_3COOH$ and $CH_3COONa$"
+        },
+        {
+          "key": "C",
+          "text": "$NH_4OH$ and $NH_4Cl$"
+        },
+        {
+          "key": "D",
+          "text": "NaOH and HCl"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "B"
+        ]
+      },
+      "explanation": "The correct answer is (B).\n\nA weak acid ($CH_3COOH$) with its salt of a strong base ($CH_3COONa$) forms an acidic buffer.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Ionic Equilibrium",
+      "topic": "Buffer Solutions",
+      "difficulty": "easy"
+    },
+    {
+      "id": "C21",
+      "section": "CHEMISTRY",
+      "type": "integer_numerical",
+      "number": 46,
+      "stem": "In a bomb calorimeter of heat capacity $5\\text{ kJ K}^{-1}$, combustion of $1.14\\text{ g}$ of octane ($M = 114\\text{ g mol}^{-1}$) raises the temperature by $5\\text{ K}$. The magnitude of heat of combustion of octane (in $\\text{kJ mol}^{-1}$) is:",
+      "options": [],
+      "answer": {
+        "value": 2500,
+        "tolerance": 0
+      },
+      "explanation": "The correct answer is 2500.\n\nMoles $= 1.14/114 = 0.01\\text{ mol}$. Heat evolved $= 5 \\times 5 = 25\\text{ kJ}$. Per mole $= 25/0.01 = 2500\\text{ kJ mol}^{-1}$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Thermodynamics",
+      "topic": "Calorimetry",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "C22",
+      "section": "CHEMISTRY",
+      "type": "integer_numerical",
+      "number": 47,
+      "stem": "The number of moles of water formed when $2\\text{ moles}$ of butane ($C_4H_{10}$) undergo complete combustion is:",
+      "options": [],
+      "answer": {
+        "value": 10,
+        "tolerance": 0
+      },
+      "explanation": "The correct answer is 10.\n\n$C_4H_{10} + \\frac{13}{2}O_2 \\to 4CO_2 + 5H_2O$. For $2$ moles butane, $10$ moles of $H_2O$ are formed.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Some Basic Concepts of Chemistry",
+      "topic": "Stoichiometry",
+      "difficulty": "easy"
+    },
+    {
+      "id": "C23",
+      "section": "CHEMISTRY",
+      "type": "integer_numerical",
+      "number": 48,
+      "stem": "The maximum number of electrons that can be accommodated in a subshell with $n = 3, l = 2$ is:",
+      "options": [],
+      "answer": {
+        "value": 10,
+        "tolerance": 0
+      },
+      "explanation": "The correct answer is 10.\n\n$l = 2$ corresponds to the $3d$ subshell, which has $2l + 1 = 5$ orbitals holding $10$ electrons.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Atomic Structure",
+      "topic": "Quantum Numbers",
+      "difficulty": "easy"
+    },
+    {
+      "id": "C24",
+      "section": "CHEMISTRY",
+      "type": "integer_numerical",
+      "number": 49,
+      "stem": "At $298\\text{ K}$, for a weak acid $HA$ with $pK_a = 4.74$, the pH of a buffer solution containing $[HA] = [A^-] = 0.1\\text{ M}$ (rounded to nearest integer) is:",
+      "options": [],
+      "answer": {
+        "value": 5,
+        "tolerance": 0
+      },
+      "explanation": "The correct answer is 5.\n\nBy Henderson-Hasselbalch: $\\text{pH} = pK_a + \\log(1) = 4.74 \\approx 5$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Ionic Equilibrium",
+      "topic": "Buffer Solutions",
+      "difficulty": "easy"
+    },
+    {
+      "id": "C25",
+      "section": "CHEMISTRY",
+      "type": "integer_numerical",
+      "number": 50,
+      "stem": "At a certain temperature, the equilibrium constant $K_c$ for $A \\rightleftharpoons B$ is $4$. If we start with $1\\text{ M}$ of $A$ and $0\\text{ M}$ of $B$, the equilibrium concentration of $B$ (in $\\text{M}$, multiplied by $10$) is:",
+      "options": [],
+      "answer": {
+        "value": 8,
+        "tolerance": 0
+      },
+      "explanation": "The correct answer is 8.\n\n$K_c = x/(1-x) = 4 \\implies x = 0.8\\text{ M}$. Multiplying by $10$ gives $8$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Chemical Equilibrium",
+      "topic": "Equilibrium Concentrations",
+      "difficulty": "easy"
+    },
+    {
+      "id": "M1",
+      "section": "MATHEMATICS",
+      "type": "single_correct",
+      "number": 51,
+      "stem": "The solution set of the inequality $\\frac{x - 1}{x + 2} < 0$ is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "$(-\\infty, -2) \\cup (1, \\infty)$"
+        },
+        {
+          "key": "B",
+          "text": "$(-2, 1)$"
+        },
+        {
+          "key": "C",
+          "text": "$[-2, 1]$"
+        },
+        {
+          "key": "D",
+          "text": "$(-1, 2)$"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "B"
+        ]
+      },
+      "explanation": "The correct answer is (B) $(-2, 1)$.\n\nBy the wavy curve method, the expression changes sign at $-2$ and $1$, and is negative strictly between $-2$ and $1$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Basic Maths",
+      "topic": "Inequalities",
+      "difficulty": "easy"
+    },
+    {
+      "id": "M2",
+      "section": "MATHEMATICS",
+      "type": "single_correct",
+      "number": 52,
+      "stem": "If $\\log_2(x - 1) + \\log_2(x + 1) = 3$, then the value of $x$ is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "$2$"
+        },
+        {
+          "key": "B",
+          "text": "$3$"
+        },
+        {
+          "key": "C",
+          "text": "$4$"
+        },
+        {
+          "key": "D",
+          "text": "$-3$"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "B"
+        ]
+      },
+      "explanation": "The correct answer is (B) $3$.\n\n$\\log_2(x^2 - 1) = 3 \\implies x^2 - 1 = 8 \\implies x^2 = 9 \\implies x = 3$ (since domain requires $x > 1$).",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Basic Maths",
+      "topic": "Logarithms",
+      "difficulty": "easy"
+    },
+    {
+      "id": "M3",
+      "section": "MATHEMATICS",
+      "type": "single_correct",
+      "number": 53,
+      "stem": "The number of real solutions of $|x - 2| + |x - 5| = 3$ is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "$0$"
+        },
+        {
+          "key": "B",
+          "text": "$1$"
+        },
+        {
+          "key": "C",
+          "text": "$2$"
+        },
+        {
+          "key": "D",
+          "text": "Infinitely many"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "D"
+        ]
+      },
+      "explanation": "The correct answer is (D) Infinitely many.\n\n$|x - 2| + |x - 5| = 3$ holds for every $x \\in [2, 5]$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Basic Maths",
+      "topic": "Modulus Equations",
+      "difficulty": "easy"
+    },
+    {
+      "id": "M4",
+      "section": "MATHEMATICS",
+      "type": "single_correct",
+      "number": 54,
+      "stem": "Let $f(x) = 6 + 16\\left(\\frac{1}{4}\\cos 3x\\right)\\sin 3x\\cos 6x$. If the range of $f(x)$ is $[\\alpha, \\beta]$, then the distance of $(\\alpha, \\beta)$ from the line $3x + 4y + 12 = 0$ is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "$8$"
+        },
+        {
+          "key": "B",
+          "text": "$10$"
+        },
+        {
+          "key": "C",
+          "text": "$11$"
+        },
+        {
+          "key": "D",
+          "text": "$9$"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "C"
+        ]
+      },
+      "explanation": "The correct answer is (C) $11$.\n\n$f(x) = 6 + 4\\sin 3x\\cos 3x\\cos 6x = 6 + \\sin 12x$. Range is $[5, 7]$, so $(\\alpha, \\beta) = (5, 7)$.\nDistance $= \\frac{|15 + 28 + 12|}{5} = 11$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Trigonometric Ratios & Identities",
+      "topic": "Range of Trig Functions",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "M5",
+      "section": "MATHEMATICS",
+      "type": "single_correct",
+      "number": 55,
+      "stem": "The value of $\\sin 15^{\\circ} + \\cos 15^{\\circ}$ is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "$\\frac{1}{\\sqrt{2}}$"
+        },
+        {
+          "key": "B",
+          "text": "$\\frac{\\sqrt{3}}{2}$"
+        },
+        {
+          "key": "C",
+          "text": "$\\sqrt{2}$"
+        },
+        {
+          "key": "D",
+          "text": "$\\sqrt{\\frac{3}{2}}$"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "D"
+        ]
+      },
+      "explanation": "The correct answer is (D) $\\sqrt{\\frac{3}{2}}$.\n\n$(\\sin 15^{\\circ} + \\cos 15^{\\circ})^2 = 1 + \\sin 30^{\\circ} = \\frac{3}{2}$. Since both are positive, the sum is $\\sqrt{\\frac{3}{2}}$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Trigonometric Ratios & Identities",
+      "topic": "Compound Angles",
+      "difficulty": "easy"
+    },
+    {
+      "id": "M6",
+      "section": "MATHEMATICS",
+      "type": "single_correct",
+      "number": 56,
+      "stem": "If $\\tan A = \\frac{1}{2}$ and $\\tan B = \\frac{1}{3}$, then the value of $A + B$ (for acute $A, B$) is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "$\\frac{\\pi}{4}$"
+        },
+        {
+          "key": "B",
+          "text": "$\\frac{\\pi}{6}$"
+        },
+        {
+          "key": "C",
+          "text": "$\\frac{\\pi}{3}$"
+        },
+        {
+          "key": "D",
+          "text": "$\\frac{\\pi}{2}$"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "A"
+        ]
+      },
+      "explanation": "The correct answer is (A) $\\frac{\\pi}{4}$.\n\n$\\tan(A+B) = \\frac{1/2 + 1/3}{1 - 1/6} = 1 \\implies A + B = \\frac{\\pi}{4}$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Trigonometric Ratios & Identities",
+      "topic": "Compound Angles",
+      "difficulty": "easy"
+    },
+    {
+      "id": "M7",
+      "section": "MATHEMATICS",
+      "type": "single_correct",
+      "number": 57,
+      "stem": "If $\\alpha, \\beta$ are the roots of $x^2 - 5x + 6 = 0$, the quadratic equation whose roots are $\\alpha^2$ and $\\beta^2$ is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "$x^2 - 25x + 36 = 0$"
+        },
+        {
+          "key": "B",
+          "text": "$x^2 + 13x + 36 = 0$"
+        },
+        {
+          "key": "C",
+          "text": "$x^2 - 13x + 36 = 0$"
+        },
+        {
+          "key": "D",
+          "text": "$x^2 - 13x - 36 = 0$"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "C"
+        ]
+      },
+      "explanation": "The correct answer is (C).\n\nRoots are $2, 3$, so squares are $4, 9$. Sum $= 13$, Product $= 36 \\implies x^2 - 13x + 36 = 0$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Quadratic Equations",
+      "topic": "Sum & Product of Roots",
+      "difficulty": "easy"
+    },
+    {
+      "id": "M8",
+      "section": "MATHEMATICS",
+      "type": "single_correct",
+      "number": 58,
+      "stem": "The set of values of $k$ for which the equation $x^2 - 2kx + (k + 2) = 0$ has real and equal roots is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "$\\{2, 3\\}$"
+        },
+        {
+          "key": "B",
+          "text": "$\\{1, -2\\}$"
+        },
+        {
+          "key": "C",
+          "text": "$\\{-1, 2\\}$"
+        },
+        {
+          "key": "D",
+          "text": "$\\{-2, 2\\}$"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "C"
+        ]
+      },
+      "explanation": "The correct answer is (C).\n\n$D = 0 \\implies 4k^2 - 4(k + 2) = 0 \\implies k^2 - k - 2 = 0 \\implies (k - 2)(k + 1) = 0 \\implies k \\in \\{-1, 2\\}$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Quadratic Equations",
+      "topic": "Nature of Roots",
+      "difficulty": "easy"
+    },
+    {
+      "id": "M9",
+      "section": "MATHEMATICS",
+      "type": "single_correct",
+      "number": 59,
+      "stem": "If the sum of $n$ terms of an A.P. is $3n^2 + 5n$, then its $10$-th term is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "$62$"
+        },
+        {
+          "key": "B",
+          "text": "$60$"
+        },
+        {
+          "key": "C",
+          "text": "$58$"
+        },
+        {
+          "key": "D",
+          "text": "$65$"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "A"
+        ]
+      },
+      "explanation": "The correct answer is (A) $62$.\n\n$T_{10} = S_{10} - S_9 = (300 + 50) - (243 + 45) = 350 - 288 = 62$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Sequence & Series",
+      "topic": "Arithmetic Progression",
+      "difficulty": "easy"
+    },
+    {
+      "id": "M10",
+      "section": "MATHEMATICS",
+      "type": "single_correct",
+      "number": 60,
+      "stem": "The sum of the infinite G.P. $1 + \\frac{1}{3} + \\frac{1}{9} + \\frac{1}{27} + \\dots$ is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "$\\frac{3}{2}$"
+        },
+        {
+          "key": "B",
+          "text": "$\\frac{4}{3}$"
+        },
+        {
+          "key": "C",
+          "text": "$2$"
+        },
+        {
+          "key": "D",
+          "text": "$3$"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "A"
+        ]
+      },
+      "explanation": "The correct answer is (A) $\\frac{3}{2}$.\n\n$S_\\infty = \\frac{a}{1 - r} = \\frac{1}{1 - 1/3} = \\frac{3}{2}$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Sequence & Series",
+      "topic": "Geometric Progression",
+      "difficulty": "easy"
+    },
+    {
+      "id": "M11",
+      "section": "MATHEMATICS",
+      "type": "single_correct",
+      "number": 61,
+      "stem": "If $\\omega$ is a non-real cube root of unity, then the value of $(1 + \\omega - \\omega^2)^3 - (1 - \\omega + \\omega^2)^3$ is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "$0$"
+        },
+        {
+          "key": "B",
+          "text": "$1$"
+        },
+        {
+          "key": "C",
+          "text": "$16$"
+        },
+        {
+          "key": "D",
+          "text": "$-16$"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "A"
+        ]
+      },
+      "explanation": "The correct answer is (A) $0$.\n\n$1 + \\omega = -\\omega^2 \\implies (-2\\omega^2)^3 = -8$. Similarly $1 + \\omega^2 = -\\omega \\implies (-2\\omega)^3 = -8$. Difference $= 0$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Complex Numbers",
+      "topic": "Cube Roots of Unity",
+      "difficulty": "easy"
+    },
+    {
+      "id": "M12",
+      "section": "MATHEMATICS",
+      "type": "single_correct",
+      "number": 62,
+      "stem": "The modulus of the complex number $z = \\frac{1 + i}{1 - i}$ is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "$0$"
+        },
+        {
+          "key": "B",
+          "text": "$\\sqrt{2}$"
+        },
+        {
+          "key": "C",
+          "text": "$2$"
+        },
+        {
+          "key": "D",
+          "text": "$1$"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "D"
+        ]
+      },
+      "explanation": "The correct answer is (D) $1$.\n\n$|z| = \\frac{|1+i|}{|1-i|} = \\frac{\\sqrt{2}}{\\sqrt{2}} = 1$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Complex Numbers",
+      "topic": "Modulus",
+      "difficulty": "easy"
+    },
+    {
+      "id": "M13",
+      "section": "MATHEMATICS",
+      "type": "single_correct",
+      "number": 63,
+      "stem": "The principal argument of the complex number $z = -1 - i\\sqrt{3}$ is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "$\\frac{2\\pi}{3}$"
+        },
+        {
+          "key": "B",
+          "text": "$-\\frac{\\pi}{3}$"
+        },
+        {
+          "key": "C",
+          "text": "$\\frac{\\pi}{3}$"
+        },
+        {
+          "key": "D",
+          "text": "$-\\frac{2\\pi}{3}$"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "D"
+        ]
+      },
+      "explanation": "The correct answer is (D) $-\\frac{2\\pi}{3}$.\n\nPoint lies in 3rd quadrant with $\\tan\\alpha = \\sqrt{3} \\implies \\alpha = \\pi/3$. Principal argument $= -(\\pi - \\pi/3) = -\\frac{2\\pi}{3}$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Complex Numbers",
+      "topic": "Argument",
+      "difficulty": "easy"
+    },
+    {
+      "id": "M14",
+      "section": "MATHEMATICS",
+      "type": "single_correct",
+      "number": 64,
+      "stem": "The number of ways of arranging the letters of the word 'APPLE' is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "$120$"
+        },
+        {
+          "key": "B",
+          "text": "$30$"
+        },
+        {
+          "key": "C",
+          "text": "$60$"
+        },
+        {
+          "key": "D",
+          "text": "$24$"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "C"
+        ]
+      },
+      "explanation": "The correct answer is (C) $60$.\n\nTotal letters $= 5$ with 'P' repeated twice: $\\frac{5!}{2!} = 60$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Permutation & Combination",
+      "topic": "Permutations with Repetition",
+      "difficulty": "easy"
+    },
+    {
+      "id": "M15",
+      "section": "MATHEMATICS",
+      "type": "single_correct",
+      "number": 65,
+      "stem": "If $^{n}C_{8} = {}^{n}C_{2}$, then $^{n}C_{2}$ is equal to:",
+      "options": [
+        {
+          "key": "A",
+          "text": "$55$"
+        },
+        {
+          "key": "B",
+          "text": "$45$"
+        },
+        {
+          "key": "C",
+          "text": "$90$"
+        },
+        {
+          "key": "D",
+          "text": "$36$"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "B"
+        ]
+      },
+      "explanation": "The correct answer is (B) $45$.\n\n$n = 8 + 2 = 10 \\implies {}^{10}C_2 = \\frac{10 \\times 9}{2} = 45$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Permutation & Combination",
+      "topic": "Combinations",
+      "difficulty": "easy"
+    },
+    {
+      "id": "M16",
+      "section": "MATHEMATICS",
+      "type": "single_correct",
+      "number": 66,
+      "stem": "The number of $3$-digit even numbers that can be formed using the digits $1, 2, 3, 4, 5$ without repetition is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "$12$"
+        },
+        {
+          "key": "B",
+          "text": "$24$"
+        },
+        {
+          "key": "C",
+          "text": "$36$"
+        },
+        {
+          "key": "D",
+          "text": "$48$"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "B"
+        ]
+      },
+      "explanation": "The correct answer is (B) $24$.\n\nUnits place: $2$ choices ($2, 4$). Remaining two places: $4 \\times 3 = 12$ ways. Total $= 12 \\times 2 = 24$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Permutation & Combination",
+      "topic": "Fundamental Counting Principle",
+      "difficulty": "easy"
+    },
+    {
+      "id": "M17",
+      "section": "MATHEMATICS",
+      "type": "single_correct",
+      "number": 67,
+      "stem": "The term independent of $x$ in the expansion of $\\left(x^2 + \\frac{1}{x}\\right)^9$ is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "$84$"
+        },
+        {
+          "key": "B",
+          "text": "$36$"
+        },
+        {
+          "key": "C",
+          "text": "$126$"
+        },
+        {
+          "key": "D",
+          "text": "$9$"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "A"
+        ]
+      },
+      "explanation": "The correct answer is (A) $84$.\n\nPower of $x$ is $2(9 - r) - r = 18 - 3r = 0 \\implies r = 6$. Coefficient $= {}^9C_6 = {}^9C_3 = 84$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Binomial Theorem",
+      "topic": "General Term",
+      "difficulty": "easy"
+    },
+    {
+      "id": "M18",
+      "section": "MATHEMATICS",
+      "type": "single_correct",
+      "number": 68,
+      "stem": "The sum of all binomial coefficients in the expansion of $(1 + x)^8$ is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "$128$"
+        },
+        {
+          "key": "B",
+          "text": "$256$"
+        },
+        {
+          "key": "C",
+          "text": "$512$"
+        },
+        {
+          "key": "D",
+          "text": "$64$"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "B"
+        ]
+      },
+      "explanation": "The correct answer is (B) $256$.\n\nPut $x = 1$: $2^8 = 256$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Binomial Theorem",
+      "topic": "Properties of Binomial Coefficients",
+      "difficulty": "easy"
+    },
+    {
+      "id": "M19",
+      "section": "MATHEMATICS",
+      "type": "single_correct",
+      "number": 69,
+      "stem": "The middle term in the expansion of $\\left(x + \\frac{1}{x}\\right)^6$ is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "$15$"
+        },
+        {
+          "key": "B",
+          "text": "$6$"
+        },
+        {
+          "key": "C",
+          "text": "$20$"
+        },
+        {
+          "key": "D",
+          "text": "$10$"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "C"
+        ]
+      },
+      "explanation": "The correct answer is (C) $20$.\n\n$n = 6$ (even), so middle term is $T_4 = {}^6C_3 x^3 (1/x)^3 = 20$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Binomial Theorem",
+      "topic": "Middle Term",
+      "difficulty": "easy"
+    },
+    {
+      "id": "M20",
+      "section": "MATHEMATICS",
+      "type": "single_correct",
+      "number": 70,
+      "stem": "If the quadratic equation $x^2 + bx + c = 0$ has both roots positive and equal, then:",
+      "options": [
+        {
+          "key": "A",
+          "text": "$b > 0, c < 0$"
+        },
+        {
+          "key": "B",
+          "text": "$b > 0, c > 0$"
+        },
+        {
+          "key": "C",
+          "text": "$b < 0, c < 0$"
+        },
+        {
+          "key": "D",
+          "text": "$b < 0, c > 0$"
+        }
+      ],
+      "answer": {
+        "correctKeys": [
+          "D"
+        ]
+      },
+      "explanation": "The correct answer is (D).\n\nSum $-b > 0 \\implies b < 0$, and product $c > 0$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Quadratic Equations",
+      "topic": "Location of Roots",
+      "difficulty": "easy"
+    },
+    {
+      "id": "M21",
+      "section": "MATHEMATICS",
+      "type": "integer_numerical",
+      "number": 71,
+      "stem": "Let $a_1 = 1$ and for $n \\ge 1$, $a_{n+1} = \\frac{1}{2}a_n + \\frac{n^2 - 2n - 1}{n^2(n+1)^2}$. Then the absolute value of $\\sum_{n=1}^{\\infty}\\left(a_n - \\frac{2}{n^2}\\right)$ is:",
+      "options": [],
+      "answer": {
+        "value": 2,
+        "tolerance": 0
+      },
+      "explanation": "The correct answer is 2.\n\nRewriting gives $a_{n+1} - \\frac{2}{(n+1)^2} = \\frac{1}{2}\\left(a_n - \\frac{2}{n^2}\\right)$.\nLet $b_n = a_n - \\frac{2}{n^2}$, so $b_1 = 1 - 2 = -1$ and $r = \\frac{1}{2}$.\nSum $= \\frac{-1}{1 - 1/2} = -2$, absolute value $= 2$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Sequence & Series",
+      "topic": "Infinite Series",
+      "difficulty": "tough"
+    },
+    {
+      "id": "M22",
+      "section": "MATHEMATICS",
+      "type": "integer_numerical",
+      "number": 72,
+      "stem": "The number of diagonals in a regular octagon is:",
+      "options": [],
+      "answer": {
+        "value": 20,
+        "tolerance": 0
+      },
+      "explanation": "The correct answer is 20.\n\nNumber of diagonals $= \\frac{n(n-3)}{2} = \\frac{8 \\times 5}{2} = 20$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Permutation & Combination",
+      "topic": "Geometry Counting",
+      "difficulty": "easy"
+    },
+    {
+      "id": "M23",
+      "section": "MATHEMATICS",
+      "type": "integer_numerical",
+      "number": 73,
+      "stem": "The coefficient of $x^3$ in the expansion of $(1 + 2x)^5$ is:",
+      "options": [],
+      "answer": {
+        "value": 80,
+        "tolerance": 0
+      },
+      "explanation": "The correct answer is 80.\n\n${}^5C_3 (2)^3 = 10 \\times 8 = 80$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Binomial Theorem",
+      "topic": "General Term",
+      "difficulty": "easy"
+    },
+    {
+      "id": "M24",
+      "section": "MATHEMATICS",
+      "type": "integer_numerical",
+      "number": 74,
+      "stem": "If $|z - 2| = 0$ and $z = x + iy$, then the value of $x^2 + y^2$ is:",
+      "options": [],
+      "answer": {
+        "value": 4,
+        "tolerance": 0
+      },
+      "explanation": "The correct answer is 4.\n\n$z = 2 + 0i \\implies x = 2, y = 0 \\implies x^2 + y^2 = 4$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Complex Numbers",
+      "topic": "Modulus",
+      "difficulty": "easy"
+    },
+    {
+      "id": "M25",
+      "section": "MATHEMATICS",
+      "type": "integer_numerical",
+      "number": 75,
+      "stem": "If $\\sum_{k=1}^{10} (2k - 1) = m$, then the value of $\\frac{m}{10}$ is:",
+      "options": [],
+      "answer": {
+        "value": 10,
+        "tolerance": 0
+      },
+      "explanation": "The correct answer is 10.\n\nSum of first $10$ odd natural numbers $= 10^2 = 100$. Thus $m/10 = 10$.",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1
+      },
+      "chapter": "Sequence & Series",
+      "topic": "Sum of Special Series",
+      "difficulty": "easy"
+    }
+  ]
+}
