@@ -244,7 +244,7 @@
   });
 
   // The sample is kept as one canonical, tagged JSON file and loaded on demand.
-  const SAMPLE_PAPER_URL = "./jee-mock-test-rich-set-1.json";
+  const SAMPLE_PAPER_URL = "./jee-mock-test.json";
 
   // ─────────────────────────────────────────────────────────────
   // State
