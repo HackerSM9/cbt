@@ -1347,6 +1347,12 @@ button {
   background: var(--exam-secbar-bg);
   border-bottom: 1px solid var(--exam-secbar-border);
   padding: 6px 16px;
+  /* This bar now sits at the top of .question-pane, so only spans the
+     question column and the palette fills the corner to its right.
+     The negative margins cancel .question-pane's padding (16px 20px —
+     keep these in sync) so the bar stays edge-to-edge in its column and
+     keeps the same 16px breathing room above the question below it. */
+  margin: -16px -20px 16px;
   display: flex;
   align-items: center;
   gap: 12px;
@@ -1869,7 +1875,9 @@ button {
 
 .palette-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  /* Five per row in the same 310px palette: cells get closer together
+     (buttons keep their existing size — only the spacing shrinks). */
+  grid-template-columns: repeat(5, 1fr);
   gap: 8px;
 }
 
