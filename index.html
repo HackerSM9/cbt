@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <title>SM9 CBT</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
-  <link rel="stylesheet" href="style.css?v=1.9.8" />
+  <link rel="stylesheet" href="style.css?v=1.9.11" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -194,16 +194,19 @@
         </div>
       </header>
 
-      <!-- Section Tabs Bar -->
-      <div class="nta-section-bar">
-        <div class="sec-label-txt">Sections:</div>
-        <div class="section-tabs" id="section-tabs"></div>
-      </div>
-
       <!-- Main Layout Pane -->
       <div class="exam-layout" id="exam-layout-container">
         <!-- Question Content Pane -->
         <main class="question-pane">
+          <!-- Section Tabs Bar: lives at the top of the question column only,
+               so the palette beside it starts at the same height (level with
+               the topbar) and fills the corner right of the tabs instead of
+               leaving that strip empty above the palette. -->
+          <div class="nta-section-bar">
+            <div class="sec-label-txt">Sections:</div>
+            <div class="section-tabs" id="section-tabs"></div>
+          </div>
+
           <div class="question-scroll-area">
             <div class="q-header">
               <div class="q-header-left">
