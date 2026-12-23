@@ -1147,15 +1147,31 @@ button {
   flex-shrink: 0;
 }
 
+/* ---------- Question Palette Scale ---------- */
+/* One multiplier for the whole question palette: pane width, legend box,
+   icons, current-question ring, fonts, borders and every gap. All of them are
+   written as calc(<base px> * var(--palette-scale)), so changing this value
+   zooms the palette as a single unit and its proportions never drift.
+   To resize the palette change ONLY the number below. */
+:root {
+  --palette-scale: 1; /* instructions screen and the phone overlay palette */
+}
+
+@media (min-width: 769px) {
+  .exam-layout {
+    --palette-scale: 1.2; /* side-by-side palette: 310px → 372px */
+  }
+}
+
 /* ---------- NTA Standard Question Marking Icons ---------- */
 .nta-icon {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 32px;
-  height: 32px;
+  width: calc(32px * var(--palette-scale));
+  height: calc(32px * var(--palette-scale));
   font-weight: 700;
-  font-size: 13px;
+  font-size: calc(13px * var(--palette-scale));
   color: #fff;
   user-select: none;
   position: relative;
@@ -1165,16 +1181,16 @@ button {
 
 /* Not Visited: Square grey box */
 .icon-not-visited {
-  width: 40px;
+  width: calc(40px * var(--palette-scale));
   background: var(--st-not-visited-bg);
   color: var(--st-not-visited-text);
-  border: 1px solid var(--st-not-visited-border);
-  border-radius: 4px;
+  border: calc(1px * var(--palette-scale)) solid var(--st-not-visited-border);
+  border-radius: calc(4px * var(--palette-scale));
 }
 
 /* Not Answered: Red flag-like trapezoid, tapering to the right */
 .icon-not-answered {
-  width: 36px;
+  width: calc(36px * var(--palette-scale));
   background: linear-gradient(to bottom, #b83200 0%, #e54400 50%, #ff5a0a 100%);
   clip-path: polygon(0% 0%, 100% 20%, 100% 80%, 0% 100%);
   border-radius: 0;
@@ -1182,7 +1198,7 @@ button {
 
 /* Answered: Green flag-like trapezoid, matching the red shape */
 .icon-answered {
-  width: 36px;
+  width: calc(36px * var(--palette-scale));
   background: linear-gradient(to bottom, #247d00 0%, #2fbc00 50%, #3be600 100%);
   clip-path: polygon(0% 0%, 100% 20%, 100% 80%, 0% 100%);
   border-radius: 0;
@@ -1203,25 +1219,26 @@ button {
 .icon-answered-marked::after {
   content: "✓";
   position: absolute;
-  bottom: -2px;
-  right: -2px;
-  width: 14px;
-  height: 14px;
+  bottom: calc(-2px * var(--palette-scale));
+  right: calc(-2px * var(--palette-scale));
+  width: calc(14px * var(--palette-scale));
+  height: calc(14px * var(--palette-scale));
   background: var(--st-answered);
   color: #ffffff;
-  font-size: 9px;
+  font-size: calc(9px * var(--palette-scale));
   font-weight: bold;
   border-radius: 50%;
   display: grid;
   place-items: center;
-  border: 1px solid #ffffff;
+  border: calc(1px * var(--palette-scale)) solid #ffffff;
 }
 
 /* Current question: highlight ring that mirrors the exact shape of the
    question's status icon (square, flag-like trapezoid or circle).
    The old `outline` approach was invisible on clip-path icons (the outline
    is clipped away) and was always rectangular. The ring is a 40×40 layer
-   stacked behind the 32×32 icon, leaving a uniform 4px band all around. */
+   stacked behind the 32×32 icon, leaving a uniform 4px band all around
+   (sizes quoted at --palette-scale: 1). */
 .palette-btn .nta-icon {
   grid-area: 1 / 1; /* stacked over the current-question ring layer */
 }
@@ -1229,30 +1246,30 @@ button {
 .palette-btn.is-current::before {
   content: "";
   grid-area: 1 / 1; /* same grid cell → ring stays perfectly centred on the icon */
-  width: 40px;
-  height: 40px;
+  width: calc(40px * var(--palette-scale));
+  height: calc(40px * var(--palette-scale));
   background: var(--st-current);
   /* Slim dark halo hugs the ring's shape no matter the clip-path (filters are
      applied after clipping), keeping the ring readable against every status
      colour (grey/red/green/purple) in both themes. */
-  filter: drop-shadow(0 0 2px rgba(0, 0, 0, 0.5));
+  filter: drop-shadow(0 0 calc(2px * var(--palette-scale)) rgba(0, 0, 0, 0.5));
 }
 
 /* Not Visited — square (icon has 4px corners → ring corners grow to 8px) */
 .palette-btn.is-current.ring-square::before {
-  width: 48px;
-  border-radius: 8px;
+  width: calc(48px * var(--palette-scale));
+  border-radius: calc(8px * var(--palette-scale));
 }
 
 /* Not Answered — red flag-like trapezoid */
 .palette-btn.is-current.ring-ribbon::before {
-  width: 44px;
+  width: calc(44px * var(--palette-scale));
   clip-path: polygon(0% 0%, 100% 20%, 100% 80%, 0% 100%);
 }
 
 /* Answered — matching green flag-like trapezoid */
 .palette-btn.is-current.ring-pentagon::before {
-  width: 44px;
+  width: calc(44px * var(--palette-scale));
   clip-path: polygon(0% 0%, 100% 20%, 100% 80%, 0% 100%);
 }
 
@@ -1397,7 +1414,7 @@ button {
 /* Exam Main Content Area */
 .exam-layout {
   display: grid;
-  grid-template-columns: 1fr 310px;
+  grid-template-columns: 1fr calc(310px * var(--palette-scale));
   grid-template-rows: minmax(0, 1fr); /* keep panes inside the flex area; they scroll internally */
   flex: 1;
   min-height: 0; /* let the panes scroll internally instead of pushing the footer away */
@@ -1799,7 +1816,7 @@ button {
 /* Question Palette Side Pane */
 .palette-pane {
   background: var(--exam-palette-bg);
-  padding: 12px;
+  padding: calc(12px * var(--palette-scale));
   position: relative;
   display: flex;
   flex-direction: column;
@@ -1823,13 +1840,13 @@ button {
 
 .palette-legend-box {
   background: var(--exam-legend-bg);
-  border: 2px dotted var(--exam-legend-border);
-  padding: 10px;
-  border-radius: 4px;
-  margin-bottom: 12px;
+  border: calc(2px * var(--palette-scale)) dotted var(--exam-legend-border);
+  padding: calc(10px * var(--palette-scale));
+  border-radius: calc(4px * var(--palette-scale));
+  margin-bottom: calc(12px * var(--palette-scale));
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: calc(8px * var(--palette-scale));
   flex-shrink: 0;
 }
 
@@ -1839,7 +1856,7 @@ button {
 .legend-row {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  gap: 8px;
+  gap: calc(8px * var(--palette-scale));
   align-items: center;
 }
 
@@ -1850,9 +1867,9 @@ button {
 .leg-item {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: calc(8px * var(--palette-scale));
   min-width: 0;
-  font-size: 11px;
+  font-size: calc(11px * var(--palette-scale));
   color: var(--exam-leg-text);
 }
 
@@ -1866,19 +1883,18 @@ button {
 }
 
 .palette-section-title {
-  font-size: 11px;
+  font-size: calc(11px * var(--palette-scale));
   font-weight: 700;
   color: var(--exam-pal-title);
-  margin: 10px 0 6px;
+  margin: calc(10px * var(--palette-scale)) 0 calc(6px * var(--palette-scale));
   text-transform: uppercase;
 }
 
 .palette-grid {
   display: grid;
-  /* Five per row in the same 310px palette: cells get closer together
-     (buttons keep their existing size — only the spacing shrinks). */
+  /* Five per row at every palette scale. */
   grid-template-columns: repeat(5, 1fr);
-  gap: 8px;
+  gap: calc(8px * var(--palette-scale));
 }
 
 .palette-btn {
