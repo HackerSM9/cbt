@@ -16,9 +16,9 @@
   --mono: "IBM Plex Mono", monospace;
   --transition: 150ms ease;
 
-  /* NTA question-status semantics — identical in both themes, except
-     --st-current (the current-question ring colour), which is overridden
-     per theme below to keep it clearly visible against each palette bg. */
+  /* NTA question-status semantics — light-theme defaults. The dark theme
+     overrides the neutral Not Visited colors and current-question ring below
+     to keep them clearly visible against the dark palette background. */
   --st-not-visited-bg: #edf2f7;
   --st-not-visited-text: #2d3748;
   --st-not-visited-border: #cbd5e0;
@@ -154,6 +154,11 @@
   --exam-actions-divider: #6d5c9e;
   --exam-leg-text: #cfc4e6;
   --exam-pal-title: #a99fd0;
+
+  /* Not Visited — muted purple-gray instead of a white box on dark screens. */
+  --st-not-visited-bg: #2d204e;
+  --st-not-visited-text: #efeaf9;
+  --st-not-visited-border: #6d5c9e;
 
   /* Report / results dashboard */
   --rep-nav-bg: #1a1132;
